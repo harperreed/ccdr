@@ -8,3 +8,5 @@ pub use error::{CcdrError, Result};
 
 pub mod config;
 pub use config::Config;
+
+pub mod cli;
