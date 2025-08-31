@@ -2,8 +2,8 @@
 
 ## Executive Summary
 
-**Project**: `ccdr` (Contact Corruption DetectoR)  
-**Purpose**: High-performance Rust CLI tool for detecting corruption, cross-contamination, and data quality issues in VCF (vCard) contact files  
+**Project**: `ccdr` (Contact Corruption DetectoR)
+**Purpose**: High-performance Rust CLI tool for detecting corruption, cross-contamination, and data quality issues in VCF (vCard) contact files
 **Target**: Production-ready replacement for existing Python implementation with enhanced features
 
 ## 1. Architecture Overview
@@ -139,19 +139,19 @@ use indexmap::IndexMap;
 pub struct Contact {
     /// Source file information
     pub source: SourceInfo,
-    
+
     /// Core identity fields
     pub identity: ContactIdentity,
-    
+
     /// Communication details
     pub communications: Communications,
-    
+
     /// Raw properties for advanced analysis
     pub raw_properties: PropertyBag,
-    
+
     /// Computed stable ID for deduplication
     pub id: ContactId,
-    
+
     /// Metadata
     pub metadata: ContactMetadata,
 }
@@ -282,7 +282,7 @@ pub enum IssueType {
         field: String,
         reason: String,
     },
-    
+
     // High Severity
     EmailCrossContamination {
         email: String,
@@ -292,7 +292,7 @@ pub enum IssueType {
         pattern_id: String,
         confidence: f32,
     },
-    
+
     // Medium Severity
     DuplicateContacts {
         dedup_key: DedupKey,
@@ -306,7 +306,7 @@ pub enum IssueType {
         issue_type: PhotoIssueType,
         size_bytes: Option<usize>,
     },
-    
+
     // Low Severity
     EncodingInconsistency {
         expected: String,
@@ -316,7 +316,7 @@ pub enum IssueType {
         field: String,
         vcard_version: VCardVersion,
     },
-    
+
     // Informational
     ParseWarning {
         warning: String,
@@ -366,15 +366,15 @@ use clap::{Parser, Subcommand};
 pub struct Cli {
     #[command(subcommand)]
     pub command: Commands,
-    
+
     /// Verbosity level (-v, -vv, -vvv)
     #[arg(short, long, action = clap::ArgAction::Count)]
     pub verbose: u8,
-    
+
     /// Suppress all output except errors
     #[arg(short, long)]
     pub quiet: bool,
-    
+
     /// Disable colored output
     #[arg(long)]
     pub no_color: bool,
@@ -386,84 +386,84 @@ pub enum Commands {
     Scan {
         /// Directory to scan
         path: PathBuf,
-        
+
         /// Scan recursively
         #[arg(short, long)]
         recursive: bool,
-        
+
         /// File glob patterns
         #[arg(long, default_value = "*.vcf")]
         glob: Vec<String>,
-        
+
         /// Output format
         #[arg(short, long, value_enum, default_value = "text")]
         output: OutputFormat,
-        
+
         /// Output file (stdout if not specified)
         #[arg(long)]
         out_file: Option<PathBuf>,
-        
+
         /// Configuration file
         #[arg(short, long)]
         config: Option<PathBuf>,
-        
+
         /// Number of parallel threads
         #[arg(short, long)]
         threads: Option<usize>,
-        
+
         /// Legacy mode: one contact per file
         #[arg(long)]
         one_per_file: bool,
-        
+
         /// Exit with error code on high severity issues
         #[arg(long)]
         fail_on_high: bool,
-        
+
         /// Stream issues as JSONL
         #[arg(long)]
         json_lines: bool,
-        
+
         /// Show performance statistics
         #[arg(long)]
         stats: bool,
-        
+
         /// Skip photo analysis for speed
         #[arg(long)]
         skip_photos: bool,
-        
+
         /// Strict vCard parsing mode
         #[arg(long)]
         strict: bool,
     },
-    
+
     /// Analyze and suggest repairs for issues
     Repair {
         /// Input report file (JSON format)
         report: PathBuf,
-        
+
         /// Output directory for cleaned contacts
         #[arg(short, long)]
         output_dir: PathBuf,
-        
+
         /// Create backups before modifications
         #[arg(long, default_value = "true")]
         backup: bool,
-        
+
         /// Apply automatic fixes
         #[arg(long)]
         auto_fix: bool,
-        
+
         /// Interactive mode
         #[arg(short, long)]
         interactive: bool,
     },
-    
+
     /// Validate configuration file
     ValidateConfig {
         /// Configuration file to validate
         config: PathBuf,
     },
-    
+
     /// Generate shell completions
     Completions {
         /// Shell to generate for
@@ -541,20 +541,20 @@ impl VCardParser {
     pub fn parse_file(&self, path: &Path) -> Result<Vec<Contact>> {
         let file = File::open(path)?;
         let mut reader = BufReader::new(file);
-        
+
         // Detect encoding
         let encoding = self.encoding_detector.detect(&mut reader)?;
-        
+
         // Parse with streaming approach
         let mut contacts = Vec::new();
         let mut line_buffer = String::new();
         let mut in_vcard = false;
         let mut current_lines = Vec::new();
-        
+
         while reader.read_line(&mut line_buffer)? > 0 {
             // Handle line folding (RFC 6350)
             let line = self.unfold_line(&line_buffer)?;
-            
+
             if line.starts_with("BEGIN:VCARD") {
                 in_vcard = true;
                 current_lines.clear();
@@ -567,37 +567,37 @@ impl VCardParser {
             } else if in_vcard {
                 current_lines.push(line);
             }
-            
+
             line_buffer.clear();
         }
-        
+
         Ok(contacts)
     }
-    
+
     fn unfold_line(&self, raw: &str) -> Result<String> {
         // RFC 6350: Lines beginning with SPACE or TAB are continuations
         // Implementation handles multi-line unfolding
     }
-    
+
     fn parse_vcard_lines(&self, lines: &[String]) -> Result<Contact> {
         let mut builder = ContactBuilder::new();
-        
+
         for line in lines {
             let property = self.parse_property(line)?;
             builder.add_property(property)?;
         }
-        
+
         builder.build()
     }
-    
+
     fn parse_property(&self, line: &str) -> Result<Property> {
         // Parse: NAME;PARAM1=VALUE1;PARAM2=VALUE2:property-value
         let (name_params, value) = self.split_property(line)?;
         let (name, params) = self.parse_params(name_params)?;
-        
+
         // Handle encoding
         let decoded_value = self.decode_value(&value, &params)?;
-        
+
         Ok(Property {
             name,
             params,
@@ -619,12 +619,12 @@ impl EncodingDetector {
         // Sample first N bytes
         let mut buffer = vec![0u8; 8192];
         let bytes_read = reader.read(&mut buffer)?;
-        
+
         // Try detection strategies
         if let Some(bom) = self.detect_bom(&buffer[..bytes_read]) {
             return Ok(bom);
         }
-        
+
         // Statistical detection
         let candidates = vec![
             Encoding::Utf8,
@@ -633,7 +633,7 @@ impl EncodingDetector {
             Encoding::Windows1252,
             Encoding::Iso8859_1,
         ];
-        
+
         let best = self.find_best_encoding(&buffer[..bytes_read], &candidates)?;
         Ok(best)
     }
@@ -652,7 +652,7 @@ pub trait DetectionRule: Send + Sync {
     fn id(&self) -> &str;
     fn name(&self) -> &str;
     fn severity(&self) -> IssueSeverity;
-    
+
     async fn detect(
         &self,
         index: &ContactIndex,
@@ -669,21 +669,21 @@ pub struct DetectionEngine {
 impl DetectionEngine {
     pub async fn run_all_detections(&mut self) -> Result<DetectionReport> {
         let mut all_issues = Vec::new();
-        
+
         // Run rules in parallel where possible
         let futures: Vec<_> = self.rules.iter()
             .map(|rule| rule.detect(&self.index, &self.config))
             .collect();
-        
+
         let results = futures::future::join_all(futures).await;
-        
+
         for result in results {
             all_issues.extend(result?);
         }
-        
+
         // Sort by severity and type
         all_issues.sort_by_key(|i| (i.severity.clone(), i.issue_type.to_string()));
-        
+
         Ok(DetectionReport {
             issues: all_issues,
             statistics: self.calculate_statistics(),
@@ -706,20 +706,20 @@ impl EmailCrossContaminationRule {
         config: &DetectorConfig,
     ) -> Result<Vec<DetectedIssue>> {
         let mut issues = Vec::new();
-        
+
         // Group contacts by normalized email
         for (email, contact_refs) in &index.by_email {
             if contact_refs.len() <= 1 {
                 continue;
             }
-            
+
             // Extract unique names
             let names: HashSet<String> = contact_refs.iter()
                 .filter_map(|cr| index.get_contact(cr))
                 .filter_map(|c| c.display_name())
                 .map(|n| n.to_lowercase())
                 .collect();
-            
+
             if names.len() > 1 {
                 issues.push(DetectedIssue {
                     issue_type: IssueType::EmailCrossContamination {
@@ -735,7 +735,7 @@ impl EmailCrossContaminationRule {
                 });
             }
         }
-        
+
         Ok(issues)
     }
 }
@@ -761,14 +761,14 @@ impl NameEmailMismatchRule {
         config: &DetectorConfig,
     ) -> Result<Vec<DetectedIssue>> {
         let mut issues = Vec::new();
-        
+
         for contact in index.all_contacts() {
             for email in &contact.communications.emails {
                 for pattern in &self.patterns {
                     if let Some(name) = contact.display_name() {
                         let name_lower = name.to_lowercase();
                         let email_lower = email.normalized.to_lowercase();
-                        
+
                         if pattern.name_pattern.is_match(&name_lower) &&
                            pattern.email_pattern.is_match(&email_lower) {
                             issues.push(DetectedIssue {
@@ -785,7 +785,7 @@ impl NameEmailMismatchRule {
                 }
             }
         }
-        
+
         Ok(issues)
     }
 }
@@ -941,22 +941,22 @@ use std::path::Path;
 pub struct Config {
     #[serde(default)]
     pub general: GeneralConfig,
-    
+
     #[serde(default)]
     pub parser: ParserConfig,
-    
+
     #[serde(default)]
     pub normalization: NormalizationConfig,
-    
+
     #[serde(default)]
     pub detection: DetectionConfig,
-    
+
     #[serde(default)]
     pub output: OutputConfig,
-    
+
     #[serde(default)]
     pub repair: RepairConfig,
-    
+
     #[serde(default)]
     pub mismatch_patterns: Vec<MismatchPattern>,
 }
@@ -968,31 +968,31 @@ impl Config {
         config.validate()?;
         Ok(config)
     }
-    
+
     pub fn load_with_defaults(path: Option<&Path>) -> Result<Self> {
         let mut config = Self::default();
-        
+
         if let Some(path) = path {
             let custom = Self::load(path)?;
             config.merge(custom);
         }
-        
+
         Ok(config)
     }
-    
+
     pub fn validate(&self) -> Result<()> {
         // Validate regex patterns compile
         for pattern in &self.mismatch_patterns {
             Regex::new(&pattern.name_pattern)?;
             Regex::new(&pattern.email_pattern)?;
         }
-        
+
         // Validate thresholds
         if self.detection.duplicates.fuzzy_threshold < 0.0 ||
            self.detection.duplicates.fuzzy_threshold > 1.0 {
             return Err(anyhow!("Fuzzy threshold must be between 0 and 1"));
         }
-        
+
         Ok(())
     }
 }
@@ -1015,7 +1015,7 @@ pub struct ParallelScanner {
 impl ParallelScanner {
     pub fn scan_directory(&self, path: &Path) -> Result<Vec<Contact>> {
         let files = self.discover_files(path)?;
-        
+
         // Process files in parallel chunks
         let contacts: Result<Vec<_>> = files
             .par_chunks(self.chunk_size)
@@ -1024,14 +1024,14 @@ impl ParallelScanner {
                 acc.append(&mut chunk);
                 Ok(acc)
             });
-        
+
         contacts
     }
-    
+
     fn process_chunk(&self, files: &[PathBuf]) -> Result<Vec<Contact>> {
         let mut contacts = Vec::new();
         let parser = VCardParser::new(self.config.parser.clone());
-        
+
         for file in files {
             match parser.parse_file(file) {
                 Ok(mut file_contacts) => {
@@ -1043,7 +1043,7 @@ impl ParallelScanner {
                 }
             }
         }
-        
+
         Ok(contacts)
     }
 }
@@ -1060,10 +1060,10 @@ pub struct ContactIndex {
     by_email: AHashMap<String, Vec<ContactRef>>,
     by_name: AHashMap<String, Vec<ContactRef>>,
     by_id: AHashMap<ContactId, Vec<ContactRef>>,
-    
+
     // Store contacts in a memory-efficient arena
     contacts: ContactArena,
-    
+
     // Thread-safe statistics
     stats: RwLock<IndexStatistics>,
 }
@@ -1071,7 +1071,7 @@ pub struct ContactIndex {
 pub struct ContactArena {
     // Store contacts contiguously for cache efficiency
     contacts: Vec<Contact>,
-    
+
     // String interning for common values
     strings: StringInterner,
 }
@@ -1082,7 +1082,7 @@ impl ContactArena {
         if let Some(org) = &contact.identity.organization {
             contact.identity.organization = Some(self.strings.intern(org));
         }
-        
+
         let index = self.contacts.len();
         self.contacts.push(contact);
         ContactRef(index)
@@ -1098,7 +1098,7 @@ impl StringInterner {
         if let Some(interned) = self.map.get(s) {
             return interned.to_string();
         }
-        
+
         let arc: Arc<str> = Arc::from(s);
         self.map.insert(s.to_string(), arc.clone());
         arc.to_string()
@@ -1119,23 +1119,23 @@ pub struct LargeFileParser {
 impl LargeFileParser {
     pub fn parse_file(&self, path: &Path) -> Result<Vec<Contact>> {
         let metadata = std::fs::metadata(path)?;
-        
+
         if metadata.len() > self.use_mmap_threshold as u64 {
             self.parse_with_mmap(path)
         } else {
             self.parse_with_buffer(path)
         }
     }
-    
+
     fn parse_with_mmap(&self, path: &Path) -> Result<Vec<Contact>> {
         let file = File::open(path)?;
         let mmap = unsafe { MmapOptions::new().map(&file)? };
-        
+
         // Parse from memory-mapped bytes
         let content = std::str::from_utf8(&mmap)?;
         self.parse_content(content)
     }
-    
+
     fn parse_with_buffer(&self, path: &Path) -> Result<Vec<Contact>> {
         let file = File::open(path)?;
         let reader = BufReader::with_capacity(64 * 1024, file);
@@ -1165,15 +1165,15 @@ impl ReportGenerator {
             OutputFormat::JsonLines => self.generate_jsonl(report),
         }
     }
-    
+
     fn generate_text(&self, report: &DetectionReport) -> Result<String> {
         let mut output = String::new();
-        
+
         // Header
         writeln!(output, "{}", "═".repeat(80))?;
         writeln!(output, "{:^80}", "VCF CONTACT CORRUPTION DETECTION REPORT")?;
         writeln!(output, "{}", "═".repeat(80))?;
-        
+
         // Summary Statistics
         writeln!(output, "\n📊 SUMMARY")?;
         writeln!(output, "{}", "─".repeat(40))?;
@@ -1181,7 +1181,7 @@ impl ReportGenerator {
         writeln!(output, "  Total Files Processed:   {}", report.statistics.total_files)?;
         writeln!(output, "  Processing Time:         {:?}", report.statistics.processing_time)?;
         writeln!(output)?;
-        
+
         // Issue Summary by Severity
         writeln!(output, "  Issues by Severity:")?;
         writeln!(output, "    🔴 Critical: {}", report.count_by_severity(IssueSeverity::Critical))?;
@@ -1189,26 +1189,26 @@ impl ReportGenerator {
         writeln!(output, "    🟡 Medium:   {}", report.count_by_severity(IssueSeverity::Medium))?;
         writeln!(output, "    🟢 Low:      {}", report.count_by_severity(IssueSeverity::Low))?;
         writeln!(output, "    ℹ️  Info:     {}", report.count_by_severity(IssueSeverity::Info))?;
-        
+
         // Detailed Issues
         if !report.issues.is_empty() {
             writeln!(output, "\n📋 DETAILED ISSUES")?;
             writeln!(output, "{}", "─".repeat(40))?;
-            
+
             for (severity, issues) in report.issues_by_severity() {
                 if !issues.is_empty() {
-                    writeln!(output, "\n{} {} Issues ({})", 
-                        severity.icon(), 
-                        severity, 
+                    writeln!(output, "\n{} {} Issues ({})",
+                        severity.icon(),
+                        severity,
                         issues.len())?;
-                    
+
                     for issue in issues {
                         self.format_issue_text(&mut output, issue)?;
                     }
                 }
             }
         }
-        
+
         // Recommendations
         if self.config.show_recommendations {
             let recommendations = report.generate_recommendations();
@@ -1220,7 +1220,7 @@ impl ReportGenerator {
                 }
             }
         }
-        
+
         Ok(output)
     }
 }
@@ -1255,7 +1255,7 @@ pub struct JsonIssue {
 impl ReportGenerator {
     fn generate_csv(&self, report: &DetectionReport) -> Result<String> {
         let mut wtr = csv::Writer::from_writer(vec![]);
-        
+
         // Write header
         wtr.write_record(&[
             "severity",
@@ -1267,7 +1267,7 @@ impl ReportGenerator {
             "description",
             "recommendation",
         ])?;
-        
+
         // Write issues
         for issue in &report.issues {
             for affected in &issue.affected_items {
@@ -1283,7 +1283,7 @@ impl ReportGenerator {
                 ])?;
             }
         }
-        
+
         Ok(String::from_utf8(wtr.into_inner()?)?)
     }
 }
@@ -1292,12 +1292,12 @@ impl ReportGenerator {
 impl ReportGenerator {
     fn generate_html(&self, report: &DetectionReport) -> Result<String> {
         let template = include_str!("../templates/report.html");
-        
+
         let mut context = tera::Context::new();
         context.insert("report", &report);
         context.insert("timestamp", &Utc::now());
         context.insert("version", env!("CARGO_PKG_VERSION"));
-        
+
         let tera = tera::Tera::one_off(template, &context, false)?;
         Ok(tera)
     }
@@ -1317,25 +1317,25 @@ pub struct RepairEngine {
 impl RepairEngine {
     pub fn analyze_issues(&self, issues: &[DetectedIssue]) -> RepairPlan {
         let mut plan = RepairPlan::new();
-        
+
         for issue in issues {
             if let Some(action) = self.determine_repair_action(issue) {
                 plan.add_action(action);
             }
         }
-        
+
         plan.optimize();  // Combine and reorder actions
         plan
     }
-    
+
     pub fn execute_plan(&self, plan: &RepairPlan) -> Result<RepairReport> {
         let mut report = RepairReport::new();
-        
+
         // Create backups first
         if self.config.backup_enabled {
             self.backup_manager.create_backups(&plan.affected_files())?;
         }
-        
+
         // Execute repairs
         for action in &plan.actions {
             match self.execute_action(action) {
@@ -1343,7 +1343,7 @@ impl RepairEngine {
                 Err(e) => report.add_failure(action.clone(), e),
             }
         }
-        
+
         Ok(report)
     }
 }
@@ -1399,19 +1399,19 @@ impl ContactExporter {
     ) -> Result<ExportReport> {
         // Prepare contacts
         let mut clean_contacts = contacts.to_vec();
-        
+
         if self.options.deduplicate {
             clean_contacts = self.deduplicate_contacts(clean_contacts)?;
         }
-        
+
         if self.options.normalize {
             clean_contacts = self.normalize_contacts(clean_contacts)?;
         }
-        
+
         if self.options.validate {
             self.validate_contacts(&clean_contacts)?;
         }
-        
+
         // Export to files
         if self.options.split_files {
             self.export_split(clean_contacts, output_dir)
@@ -1419,24 +1419,24 @@ impl ContactExporter {
             self.export_single(clean_contacts, output_dir)
         }
     }
-    
+
     fn export_vcard(&self, contact: &Contact) -> String {
         let mut vcard = String::new();
-        
+
         // Write vCard 4.0 format
         vcard.push_str("BEGIN:VCARD\r\n");
         vcard.push_str("VERSION:4.0\r\n");
-        
+
         // UID (generate if missing)
         let uid = contact.identity.uid.as_ref()
             .unwrap_or(&self.generate_uid());
         writeln!(vcard, "UID:{}", uid);
-        
+
         // Name fields
         if let Some(fn_) = &contact.identity.full_name {
             writeln!(vcard, "FN:{}", self.escape_value(fn_));
         }
-        
+
         // Structured name
         let n = &contact.identity.structured_name;
         writeln!(vcard, "N:{};{};{};{};{}",
@@ -1446,7 +1446,7 @@ impl ContactExporter {
             n.prefix.join(","),
             n.suffix.join(",")
         );
-        
+
         // Emails
         for email in &contact.communications.emails {
             let types = email.types.iter()
@@ -1455,7 +1455,7 @@ impl ContactExporter {
                 .join(",");
             writeln!(vcard, "EMAIL;{}:{}", types, email.value);
         }
-        
+
         vcard.push_str("END:VCARD\r\n");
         vcard
     }
@@ -1473,7 +1473,7 @@ use thiserror::Error;
 pub enum CcdrError {
     #[error("IO error: {0}")]
     Io(#[from] std::io::Error),
-    
+
     #[error("Parse error in {file}: {message}")]
     Parse {
         file: PathBuf,
@@ -1481,22 +1481,22 @@ pub enum CcdrError {
         #[source]
         source: Option<Box<dyn std::error::Error + Send + Sync>>,
     },
-    
+
     #[error("Configuration error: {0}")]
     Config(String),
-    
+
     #[error("Detection error: {0}")]
     Detection(String),
-    
+
     #[error("Encoding error in {file}: {message}")]
     Encoding {
         file: PathBuf,
         message: String,
     },
-    
+
     #[error("Repair error: {0}")]
     Repair(String),
-    
+
     #[error("Validation error: {0}")]
     Validation(String),
 }
@@ -1512,7 +1512,7 @@ pub type Result<T> = std::result::Result<T, CcdrError>;
 #[cfg(test)]
 mod tests {
     use super::*;
-    
+
     #[test]
     fn test_email_normalization() {
         let email = Email {
@@ -1521,11 +1521,11 @@ mod tests {
             types: vec![],
             preference: None,
         };
-        
+
         let normalized = normalize_email(&email);
         assert_eq!(normalized.normalized, "john.doe@example.com");
     }
-    
+
     #[test]
     fn test_vcard_parsing() {
         let vcard = r#"BEGIN:VCARD
@@ -1534,28 +1534,28 @@ FN:John Doe
 N:Doe;John;;;
 EMAIL;TYPE=WORK:john@example.com
 END:VCARD"#;
-        
+
         let parser = VCardParser::new(Default::default());
         let contacts = parser.parse_content(vcard, Path::new("test.vcf")).unwrap();
-        
+
         assert_eq!(contacts.len(), 1);
         assert_eq!(contacts[0].identity.full_name, Some("John Doe".to_string()));
     }
-    
+
     #[test]
     fn test_cross_contamination_detection() {
         let mut index = ContactIndex::new();
-        
+
         // Add contacts with same email but different names
         let contact1 = create_test_contact("Alice", "shared@example.com");
         let contact2 = create_test_contact("Bob", "shared@example.com");
-        
+
         index.add(contact1);
         index.add(contact2);
-        
+
         let rule = EmailCrossContaminationRule;
         let issues = rule.detect(&index, &Default::default()).await.unwrap();
-        
+
         assert_eq!(issues.len(), 1);
         assert_eq!(issues[0].severity, IssueSeverity::High);
     }
@@ -1569,7 +1569,7 @@ END:VCARD"#;
 fn test_full_scan_workflow() {
     let temp_dir = tempdir().unwrap();
     create_test_vcf_files(&temp_dir);
-    
+
     let args = Cli {
         command: Commands::Scan {
             path: temp_dir.path().to_path_buf(),
@@ -1581,10 +1581,10 @@ fn test_full_scan_workflow() {
         quiet: false,
         no_color: true,
     };
-    
+
     let result = run_cli(args);
     assert!(result.is_ok());
-    
+
     let report = result.unwrap();
     assert!(report.issues.len() > 0);
 }
@@ -1597,7 +1597,7 @@ use criterion::{black_box, criterion_group, criterion_main, Criterion};
 
 fn benchmark_parse_large_file(c: &mut Criterion) {
     let large_vcf = generate_large_vcf(10000);  // 10k contacts
-    
+
     c.bench_function("parse_10k_contacts", |b| {
         b.iter(|| {
             let parser = VCardParser::new(Default::default());
@@ -1608,7 +1608,7 @@ fn benchmark_parse_large_file(c: &mut Criterion) {
 
 fn benchmark_index_building(c: &mut Criterion) {
     let contacts = generate_test_contacts(5000);
-    
+
     c.bench_function("build_index_5k", |b| {
         b.iter(|| {
             let mut index = ContactIndex::new();

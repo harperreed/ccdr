@@ -1,6 +1,14 @@
 [package]
-name = "vcard-doctor"
+name = "ccdr"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+authors = ["Doctor Biz <doctor@biz.dev>"]
+description = "Contact Corruption Detector Rust - A fast, safe CLI for scanning VCard files and detecting corruption/quality issues"
+repository = "https://github.com/doctor-biz/vcard-doctor"
+readme = "README.md"
+keywords = ["vcard", "vcf", "contacts", "corruption", "detector"]
+categories = ["command-line-utilities", "parsing"]
 
 [dependencies]

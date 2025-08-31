@@ -1061,4 +1061,3 @@ Acceptance: CI config valid; `ccdr --version` prints version.
 * Use `#[non_exhaustive]` on enums intended to evolve (e.g., `IssueType` once added).
 * Keep test fixtures under `tests/fixtures/{valid,corrupted,edge_cases}` and reuse across unit/integration with a helper to load by relative path.
 * Snapshot tests pin outputs; bump snapshots intentionally with `INSTA_UPDATE=auto` in a controlled PR.
-
