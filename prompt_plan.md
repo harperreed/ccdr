@@ -421,7 +421,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 6 — CLI skeleton (commands only)
+### Prompt 6 — CLI skeleton (commands only) ✅ COMPLETED
 
 ```text
 Create `src/cli.rs`:
