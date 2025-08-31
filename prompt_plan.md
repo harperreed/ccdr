@@ -385,7 +385,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 4 — Tracing setup
+### Prompt 4 — Tracing setup ✅ COMPLETED
 
 ```text
 Add `src/main.rs`:
