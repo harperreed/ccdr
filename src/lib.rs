@@ -5,3 +5,6 @@
 
 pub mod error;
 pub use error::{CcdrError, Result};
+
+pub mod config;
+pub use config::Config;
