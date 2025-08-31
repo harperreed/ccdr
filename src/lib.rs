@@ -2,3 +2,6 @@
 // ABOUTME: Provides core functionality for scanning and analyzing VCard files for corruption and quality issues.
 
 #![forbid(unsafe_code)]
+
+pub mod error;
+pub use error::{CcdrError, Result};
