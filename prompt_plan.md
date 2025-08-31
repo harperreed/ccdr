@@ -400,7 +400,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 5 — Config types, defaults, loader, validation
+### Prompt 5 — Config types, defaults, loader, validation ✅ COMPLETED
 
 ```text
 Implement `src/config.rs`:
