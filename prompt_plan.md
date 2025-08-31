@@ -367,7 +367,7 @@ Ensure `cargo check` passes.
 
 ---
 
-### Prompt 3 — Error type and result alias
+### Prompt 3 — Error type and result alias ✅ COMPLETED
 
 ```text
 Create `src/error.rs` with:
