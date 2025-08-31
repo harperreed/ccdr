@@ -281,7 +281,7 @@ Looks right‑sized. Let’s ship the prompts.
 
 ---
 
-### Prompt 1 — Scaffold crate, licenses, CI, and quality gates
+### Prompt 1 — Scaffold crate, licenses, CI, and quality gates ✅ COMPLETED
 
 ```text
 You are implementing a Rust CLI crate named `ccdr`.
@@ -307,7 +307,7 @@ Acceptance:
 
 ---
 
-### Prompt 2 — Dependencies & project profiles
+### Prompt 2 — Dependencies & project profiles ✅ COMPLETED
 
 ```text
 Augment `Cargo.toml`:
