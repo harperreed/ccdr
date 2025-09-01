@@ -2,5 +2,7 @@
 // ABOUTME: Provides async trait-based rule execution with severity-based issue reporting.
 
 pub mod engine;
+pub mod rules;
 
 pub use engine::*;
+pub use rules::*;
