@@ -138,6 +138,21 @@ pub enum OutputFormat {
 
 /// Run the CLI application
 pub fn run(cli: Cli) -> Result<i32> {
+    // Validate conflicting global flags
+    if cli.quiet && cli.verbose > 0 {
+        return Err(crate::CcdrError::Validation(
+            "Cannot specify both --quiet and --verbose flags".to_string(),
+        ));
+    }
+
+    // Log global flags for debugging
+    tracing::debug!(
+        verbose = cli.verbose,
+        quiet = cli.quiet,
+        no_color = cli.no_color,
+        "Global CLI flags processed"
+    );
+
     // For now, just return 0 for all commands
     // TODO: Implement actual command logic
     match cli.command {

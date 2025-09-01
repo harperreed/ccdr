@@ -68,10 +68,34 @@ fn test_completions_command_parsing() {
 fn test_global_flags() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
     let output = cmd
-        .args(&["-vvv", "--quiet", "--no-color", "scan", "--path", "."])
+        .args(&["--no-color", "scan", "--path", "."])
         .output()
         .unwrap();
 
-    // Should succeed with global flags
+    // Should succeed with --no-color flag
+    assert!(output.status.success());
+}
+
+#[test]
+fn test_verbose_quiet_conflict() {
+    let mut cmd = Command::cargo_bin("ccdr").unwrap();
+    let output = cmd
+        .args(&["-v", "--quiet", "scan", "--path", "."])
+        .output()
+        .unwrap();
+
+    // Should fail with error due to conflicting flags
+    assert!(!output.status.success());
+
+    let stderr = String::from_utf8(output.stderr).unwrap();
+    assert!(stderr.contains("Cannot specify both --quiet and --verbose flags"));
+}
+
+#[test]
+fn test_verbose_levels() {
+    let mut cmd = Command::cargo_bin("ccdr").unwrap();
+    let output = cmd.args(&["-vvv", "scan", "--path", "."]).output().unwrap();
+
+    // Should succeed with multiple verbose flags
     assert!(output.status.success());
 }

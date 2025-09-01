@@ -10,11 +10,22 @@ use tracing_subscriber::{fmt, EnvFilter};
 fn main() {
     let cli = cli::Cli::parse();
 
-    // Initialize tracing subscriber with env filter (default INFO)
-    // TODO: Support --no-color flag from CLI args
+    // Map verbosity and quiet flags to appropriate tracing level
+    let log_level = if cli.quiet {
+        "error"
+    } else {
+        match cli.verbose {
+            0 => "info",
+            1 => "debug",
+            _ => "trace",
+        }
+    };
+
+    // Initialize tracing subscriber with proper color and level support
     let subscriber = fmt()
+        .with_ansi(!cli.no_color)
         .with_env_filter(
-            EnvFilter::try_from_default_env().unwrap_or_else(|_| EnvFilter::new("info")),
+            EnvFilter::try_from_default_env().unwrap_or_else(|_| EnvFilter::new(log_level)),
         )
         .finish();
 
