@@ -583,7 +583,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 14 — Multi-card; SourceInfo line ranges
+### Prompt 14 — Multi-card; SourceInfo line ranges ✅ COMPLETED
 
 ```text
 Enhance `parse_vcard_str`:

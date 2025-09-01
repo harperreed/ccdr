@@ -83,12 +83,35 @@ pub fn unfold_lines(input: &str) -> Vec<String> {
 /// Processes unfolded VCard content by detecting BEGIN:VCARD/END:VCARD blocks
 /// and mapping properties (FN, N, EMAIL, VERSION) to Contact fields.
 pub fn parse_vcard_str(s: &str, file: &Path, config: &ParserConfig) -> Result<Vec<Contact>> {
+    // Split by lines to track raw line numbers before unfolding
+    let raw_lines: Vec<&str> = if s.contains("\r\n") {
+        s.split("\r\n").collect()
+    } else {
+        s.split('\n').collect()
+    };
+
     let lines = unfold_lines(s);
     let mut contacts = Vec::new();
     let mut current_card_lines = Vec::new();
     let mut card_index = 0;
+    let mut card_start_line: Option<usize> = None;
+    let mut raw_line_index = 0;
 
     for line in lines {
+        // Find approximate raw line index for this unfolded line
+        // This is a simple heuristic - we advance raw_line_index when we see content
+        while raw_line_index < raw_lines.len()
+            && (raw_lines[raw_line_index].trim().is_empty()
+                || !line.starts_with(
+                    raw_lines[raw_line_index]
+                        .split_whitespace()
+                        .next()
+                        .unwrap_or(""),
+                ))
+        {
+            raw_line_index += 1;
+        }
+
         let line = line.trim();
         if line.is_empty() {
             continue;
@@ -98,26 +121,33 @@ pub fn parse_vcard_str(s: &str, file: &Path, config: &ParserConfig) -> Result<Ve
             // Start of new card
             current_card_lines.clear();
             current_card_lines.push(line.to_string());
+            card_start_line = Some(raw_line_index);
         } else if line.eq_ignore_ascii_case("END:VCARD") {
             // End of card - parse it
             current_card_lines.push(line.to_string());
 
             if !current_card_lines.is_empty() {
-                let contact = parse_single_vcard(&current_card_lines, file, card_index, config)?;
+                let line_range = card_start_line.map(|start| (start, raw_line_index));
+                let contact =
+                    parse_single_vcard(&current_card_lines, file, card_index, config, line_range)?;
                 contacts.push(contact);
                 card_index += 1;
             }
             current_card_lines.clear();
+            card_start_line = None;
         } else if !current_card_lines.is_empty() {
             // Property line inside a card
             current_card_lines.push(line.to_string());
         }
-        // Ignore lines outside BEGIN/END blocks
+
+        raw_line_index += 1;
     }
 
     // Handle case where END:VCARD is missing (malformed)
     if !current_card_lines.is_empty() {
-        let contact = parse_single_vcard(&current_card_lines, file, card_index, config)?;
+        let line_range = card_start_line.map(|start| (start, raw_line_index.saturating_sub(1)));
+        let contact =
+            parse_single_vcard(&current_card_lines, file, card_index, config, line_range)?;
         contacts.push(contact);
     }
 
@@ -130,6 +160,7 @@ fn parse_single_vcard(
     file: &Path,
     card_index: usize,
     config: &ParserConfig,
+    line_range: Option<(usize, usize)>,
 ) -> Result<Contact> {
     let mut identity = ContactIdentity::default();
     let mut communications = Communications::default();
@@ -205,7 +236,7 @@ fn parse_single_vcard(
     let source = SourceInfo {
         file_path: file.to_path_buf(),
         card_index,
-        line_range: None, // Placeholder for now
+        line_range,
     };
 
     Ok(Contact {
@@ -763,5 +794,97 @@ END:VCARD"#;
             let debug_str = format!("{:?}", policy);
             assert!(!debug_str.is_empty());
         }
+    }
+
+    #[test]
+    fn test_line_ranges_multiple_cards() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+END:VCARD
+
+BEGIN:VCARD
+VERSION:4.0
+FN:Jane Smith
+EMAIL:jane@example.com
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 2);
+
+        // First contact should have line range
+        let contact1 = &contacts[0];
+        assert_eq!(contact1.source.card_index, 0);
+        assert!(contact1.source.line_range.is_some());
+        let (start1, end1) = contact1.source.line_range.unwrap();
+
+        // Second contact should have line range
+        let contact2 = &contacts[1];
+        assert_eq!(contact2.source.card_index, 1);
+        assert!(contact2.source.line_range.is_some());
+        let (start2, end2) = contact2.source.line_range.unwrap();
+
+        // Line ranges should be non-overlapping
+        assert!(
+            end1 < start2,
+            "Card line ranges should not overlap: card1=({},{}), card2=({},{})",
+            start1,
+            end1,
+            start2,
+            end2
+        );
+
+        // Start should be before end for each card
+        assert!(start1 < end1);
+        assert!(start2 < end2);
+    }
+
+    #[test]
+    fn test_line_ranges_single_card() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+EMAIL:john@example.com
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        let contact = &contacts[0];
+        assert_eq!(contact.source.card_index, 0);
+
+        assert!(contact.source.line_range.is_some());
+        let (start, end) = contact.source.line_range.unwrap();
+
+        // Should span from BEGIN to END
+        assert_eq!(start, 0); // First line should be BEGIN:VCARD
+        assert_eq!(end, 4); // Last line should be END:VCARD (0-indexed)
+        assert!(start < end);
+    }
+
+    #[test]
+    fn test_line_ranges_malformed_no_end() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe"#; // Missing END:VCARD
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        let contact = &contacts[0];
+        assert_eq!(contact.source.card_index, 0);
+
+        assert!(contact.source.line_range.is_some());
+        let (start, end) = contact.source.line_range.unwrap();
+
+        assert_eq!(start, 0); // Should start at BEGIN:VCARD
+        assert!(start <= end); // End should be valid even without END:VCARD
     }
 }

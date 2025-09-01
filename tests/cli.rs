@@ -17,7 +17,7 @@ fn test_help_output() {
 fn test_scan_command_parsing() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
     let output = cmd
-        .args(&["scan", "--path", ".", "--output", "json"])
+        .args(["scan", "--path", ".", "--output", "json"])
         .output()
         .unwrap();
 
@@ -29,7 +29,7 @@ fn test_scan_command_parsing() {
 fn test_repair_command_parsing() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
     let output = cmd
-        .args(&[
+        .args([
             "repair",
             "--report",
             "report.json",
@@ -47,7 +47,7 @@ fn test_repair_command_parsing() {
 fn test_validate_config_command_parsing() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
     let output = cmd
-        .args(&["validate-config", "--config", "config.toml"])
+        .args(["validate-config", "--config", "config.toml"])
         .output()
         .unwrap();
 
@@ -58,7 +58,7 @@ fn test_validate_config_command_parsing() {
 #[test]
 fn test_completions_command_parsing() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
-    let output = cmd.args(&["completions", "bash"]).output().unwrap();
+    let output = cmd.args(["completions", "bash"]).output().unwrap();
 
     // Should succeed (return 0) even though it's a no-op
     assert!(output.status.success());
@@ -68,7 +68,7 @@ fn test_completions_command_parsing() {
 fn test_global_flags() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
     let output = cmd
-        .args(&["--no-color", "scan", "--path", "."])
+        .args(["--no-color", "scan", "--path", "."])
         .output()
         .unwrap();
 
@@ -80,7 +80,7 @@ fn test_global_flags() {
 fn test_verbose_quiet_conflict() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
     let output = cmd
-        .args(&["-v", "--quiet", "scan", "--path", "."])
+        .args(["-v", "--quiet", "scan", "--path", "."])
         .output()
         .unwrap();
 
@@ -94,7 +94,7 @@ fn test_verbose_quiet_conflict() {
 #[test]
 fn test_verbose_levels() {
     let mut cmd = Command::cargo_bin("ccdr").unwrap();
-    let output = cmd.args(&["-vvv", "scan", "--path", "."]).output().unwrap();
+    let output = cmd.args(["-vvv", "scan", "--path", "."]).output().unwrap();
 
     // Should succeed with multiple verbose flags
     assert!(output.status.success());

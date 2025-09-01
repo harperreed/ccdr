@@ -504,10 +504,10 @@ mod tests {
     fn test_config_defaults() {
         let config = Config::default();
         assert_eq!(config.general.parallel_threads, 0);
-        assert_eq!(config.parser.strict_mode, false);
+        assert!(!config.parser.strict_mode);
         assert_eq!(config.detection.duplicates.fuzzy_threshold, 0.85);
-        assert_eq!(config.output.colored, true);
-        assert_eq!(config.repair.backup_enabled, true);
+        assert!(config.output.colored);
+        assert!(config.repair.backup_enabled);
     }
 
     #[test]
@@ -557,7 +557,7 @@ mod tests {
         assert_eq!(config.general.parallel_threads, 2);
         // Default values should be applied
         assert_eq!(config.general.memory_limit_mb, 1024);
-        assert_eq!(config.parser.strict_mode, false);
+        assert!(!config.parser.strict_mode);
         assert_eq!(config.detection.duplicates.fuzzy_threshold, 0.85);
     }
 
