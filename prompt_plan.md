@@ -717,7 +717,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 21 — Report: text
+### Prompt 21 — Report: text ✅ COMPLETED
 
 ```text
 Create `src/report/mod.rs` and `text.rs`:
