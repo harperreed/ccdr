@@ -3,6 +3,7 @@
 
 use crate::detector::{AffectedItem, DetectedIssue, DetectionRule, IssueSeverity};
 use crate::index::ContactIndex;
+use ahash::AHashSet;
 use async_trait::async_trait;
 use regex::Regex;
 
@@ -25,6 +26,14 @@ impl MismatchPattern {
         confidence: f32,
         description: String,
     ) -> crate::Result<Self> {
+        // Validate confidence is in reasonable range
+        if !confidence.is_finite() || !(0.0..=1.0).contains(&confidence) {
+            return Err(crate::error::CcdrError::Config(format!(
+                "Confidence must be between 0.0 and 1.0, got: {}",
+                confidence
+            )));
+        }
+
         let name_regex = Regex::new(name_pattern).map_err(|e| {
             crate::error::CcdrError::Config(format!(
                 "Invalid name regex pattern '{}': {}",
@@ -75,23 +84,32 @@ impl DetectionRule for NameEmailMismatchRule {
 
     async fn detect(&self, index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>> {
         let mut issues = Vec::new();
+        let mut reported_combinations = AHashSet::new();
 
-        // Check each pattern against all contacts
-        for pattern in &self.patterns {
-            // Check all contacts in the index
-            for contact in index.all_contacts() {
-                // Get display name for checking
-                let display_name = match contact.display_name() {
-                    Some(name) => name,
-                    None => continue, // Skip contacts without names
-                };
+        // Iterate contacts first for better performance O(C×E×P) instead of O(P×C×E)
+        for contact in index.all_contacts() {
+            // Get display name for checking
+            let display_name = match contact.display_name() {
+                Some(name) => name,
+                None => continue, // Skip contacts without names
+            };
 
-                // Check each email address for this contact
-                for email in &contact.communications.emails {
+            // Check each email address for this contact
+            for email in &contact.communications.emails {
+                // Check all patterns against this contact+email combination
+                for pattern in &self.patterns {
                     // Check if both name and email match the pattern
                     if pattern.name_regex.is_match(&display_name)
-                        && pattern.email_regex.is_match(&email.value)
+                        && pattern.email_regex.is_match(&email.normalized)
+                    // Use normalized email for consistency
                     {
+                        // Create unique key to prevent duplicate issues per contact-pattern combo
+                        let combination_key = (contact.id, &pattern.id);
+                        if reported_combinations.contains(&combination_key) {
+                            continue; // Skip duplicate issue for same contact-pattern
+                        }
+                        reported_combinations.insert(combination_key);
+
                         let description = format!(
                             "{} (Pattern: {}, Confidence: {:.1}%)",
                             pattern.description,
@@ -103,7 +121,7 @@ impl DetectionRule for NameEmailMismatchRule {
                             file_path: contact.source.file_path.clone(),
                             card_index: Some(contact.source.card_index),
                             contact_name: Some(display_name.clone()),
-                            contact_email: Some(email.value.clone()),
+                            contact_email: Some(email.value.clone()), // Keep original email for display
                         };
 
                         issues.push(DetectedIssue {
@@ -206,6 +224,53 @@ mod tests {
             r"valid",
             r"[invalid",
             0.5,
+            "Test".to_string(),
+        );
+        assert!(result.is_err());
+    }
+
+    #[tokio::test]
+    async fn test_mismatch_pattern_invalid_confidence() {
+        // Negative confidence
+        let result = MismatchPattern::new(
+            "test".to_string(),
+            r"valid",
+            r"valid",
+            -0.1,
+            "Test".to_string(),
+        );
+        assert!(result.is_err());
+        assert!(result
+            .unwrap_err()
+            .to_string()
+            .contains("between 0.0 and 1.0"));
+
+        // Confidence > 1.0
+        let result = MismatchPattern::new(
+            "test".to_string(),
+            r"valid",
+            r"valid",
+            1.1,
+            "Test".to_string(),
+        );
+        assert!(result.is_err());
+
+        // NaN confidence
+        let result = MismatchPattern::new(
+            "test".to_string(),
+            r"valid",
+            r"valid",
+            f32::NAN,
+            "Test".to_string(),
+        );
+        assert!(result.is_err());
+
+        // Infinity confidence
+        let result = MismatchPattern::new(
+            "test".to_string(),
+            r"valid",
+            r"valid",
+            f32::INFINITY,
             "Test".to_string(),
         );
         assert!(result.is_err());
@@ -486,5 +551,73 @@ mod tests {
         let issues = rule.detect(&index).await.unwrap();
         // Should be 0 because contacts without display names are skipped
         assert_eq!(issues.len(), 0);
+    }
+
+    #[tokio::test]
+    async fn test_no_duplicate_issues_per_contact_pattern() {
+        let pattern = MismatchPattern::new(
+            "test-pattern".to_string(),
+            r"(?i)mendler",
+            r"(?i)engates",
+            0.8,
+            "Test duplicate prevention".to_string(),
+        )
+        .unwrap();
+
+        let rule = NameEmailMismatchRule::new(vec![pattern]);
+        let mut index = ContactIndex::new();
+
+        // Create contact with multiple matching emails
+        let id = ContactId::from_strs(&["John Mendler", "multiple-matching"]);
+        let source = SourceInfo {
+            file_path: PathBuf::from("test.vcf"),
+            card_index: 0,
+            line_range: Some((0, 5)),
+        };
+
+        let identity = ContactIdentity {
+            full_name: Some("John Mendler".to_string()),
+            ..Default::default()
+        };
+
+        let communications = Communications {
+            emails: vec![
+                Email {
+                    value: "john@engates.com".to_string(),
+                    normalized: normalize_email("john@engates.com"),
+                    types: vec![EmailType::Work],
+                    preference: Some(1),
+                },
+                Email {
+                    value: "mendler@engates.org".to_string(),
+                    normalized: normalize_email("mendler@engates.org"),
+                    types: vec![EmailType::Home],
+                    preference: Some(2),
+                },
+            ],
+        };
+
+        let contact = Contact {
+            id,
+            source,
+            identity,
+            communications,
+            metadata: ContactMetadata {
+                version: VCardVersion::V3_0,
+                property_count: 3,
+                ..Default::default()
+            },
+            properties: PropertyBag::default(),
+        };
+
+        index.add(contact);
+
+        let issues = rule.detect(&index).await.unwrap();
+        // Should be only 1 issue despite 2 matching emails (no duplicates per contact-pattern)
+        assert_eq!(issues.len(), 1);
+
+        let issue = &issues[0];
+        assert_eq!(issue.affected_items.len(), 1);
+        assert!(issue.description.contains("test-pattern"));
     }
 }
