@@ -12,7 +12,14 @@ pub struct ContactId(pub u64);
 
 impl ContactId {
     /// Create a stable ContactId from string parts using deterministic hashing
+    ///
+    /// # Panics
+    /// Panics if parts slice is empty, as a ContactId requires at least one part for identification
     pub fn from_strs(parts: &[&str]) -> ContactId {
+        if parts.is_empty() {
+            panic!("ContactId::from_strs requires at least one part for identification");
+        }
+
         // Create a deterministic hasher with fixed keys for stable results
         let build_hasher = RandomState::with_seeds(
             0x1234_5678_9ABC_DEF0,
@@ -141,8 +148,9 @@ impl Contact {
     pub fn display_name(&self) -> Option<String> {
         // Prefer full_name (FN property)
         if let Some(ref fn_name) = self.identity.full_name {
-            if !fn_name.trim().is_empty() {
-                return Some(fn_name.clone());
+            let trimmed = fn_name.trim();
+            if !trimmed.is_empty() {
+                return Some(trimmed.to_string());
             }
         }
 
@@ -150,11 +158,21 @@ impl Contact {
         if let Some(ref name_fields) = self.identity.name {
             let mut name_parts = Vec::new();
 
-            // Add given names first
-            name_parts.extend_from_slice(&name_fields.given_names);
+            // Add given names first, filtering empty strings and trimming
+            for given in &name_fields.given_names {
+                let trimmed = given.trim();
+                if !trimmed.is_empty() {
+                    name_parts.push(trimmed);
+                }
+            }
 
-            // Add family names
-            name_parts.extend_from_slice(&name_fields.family_names);
+            // Add family names, filtering empty strings and trimming
+            for family in &name_fields.family_names {
+                let trimmed = family.trim();
+                if !trimmed.is_empty() {
+                    name_parts.push(trimmed);
+                }
+            }
 
             if !name_parts.is_empty() {
                 return Some(name_parts.join(" "));
@@ -262,5 +280,133 @@ mod tests {
         let debug_str = format!("{:?}", email_type);
         assert!(debug_str.contains("Custom"));
         assert!(debug_str.contains("SPECIAL"));
+    }
+
+    #[test]
+    fn test_contact_display_name_empty_strings() {
+        let contact = Contact {
+            id: ContactId::from_strs(&["test"]),
+            source: SourceInfo {
+                file_path: PathBuf::from("test.vcf"),
+                card_index: 0,
+                line_range: None,
+            },
+            identity: ContactIdentity {
+                full_name: None,
+                name: Some(NameFields {
+                    given_names: vec!["".to_string(), "  ".to_string()],
+                    family_names: vec!["".to_string(), "   ".to_string()],
+                    ..Default::default()
+                }),
+            },
+            communications: Communications::default(),
+            metadata: ContactMetadata::default(),
+            properties: PropertyBag::default(),
+        };
+
+        // Should return None when all name parts are empty/whitespace
+        assert_eq!(contact.display_name(), None);
+    }
+
+    #[test]
+    fn test_contact_display_name_mixed_empty_strings() {
+        let contact = Contact {
+            id: ContactId::from_strs(&["test"]),
+            source: SourceInfo {
+                file_path: PathBuf::from("test.vcf"),
+                card_index: 0,
+                line_range: None,
+            },
+            identity: ContactIdentity {
+                full_name: None,
+                name: Some(NameFields {
+                    given_names: vec!["John".to_string(), "".to_string()],
+                    family_names: vec!["  ".to_string(), "Smith".to_string()],
+                    ..Default::default()
+                }),
+            },
+            communications: Communications::default(),
+            metadata: ContactMetadata::default(),
+            properties: PropertyBag::default(),
+        };
+
+        // Should filter out empty strings and return clean name
+        assert_eq!(contact.display_name(), Some("John Smith".to_string()));
+    }
+
+    #[test]
+    fn test_contact_display_name_whitespace_fn() {
+        let contact = Contact {
+            id: ContactId::from_strs(&["test"]),
+            source: SourceInfo {
+                file_path: PathBuf::from("test.vcf"),
+                card_index: 0,
+                line_range: None,
+            },
+            identity: ContactIdentity {
+                full_name: Some("  John Doe  ".to_string()),
+                name: Some(NameFields {
+                    given_names: vec!["Different".to_string()],
+                    family_names: vec!["Name".to_string()],
+                    ..Default::default()
+                }),
+            },
+            communications: Communications::default(),
+            metadata: ContactMetadata::default(),
+            properties: PropertyBag::default(),
+        };
+
+        // Should trim FN field
+        assert_eq!(contact.display_name(), Some("John Doe".to_string()));
+    }
+
+    #[test]
+    fn test_contact_display_name_empty_fn_fallback() {
+        let contact = Contact {
+            id: ContactId::from_strs(&["test"]),
+            source: SourceInfo {
+                file_path: PathBuf::from("test.vcf"),
+                card_index: 0,
+                line_range: None,
+            },
+            identity: ContactIdentity {
+                full_name: Some("   ".to_string()), // Whitespace-only FN
+                name: Some(NameFields {
+                    given_names: vec!["John".to_string()],
+                    family_names: vec!["Smith".to_string()],
+                    ..Default::default()
+                }),
+            },
+            communications: Communications::default(),
+            metadata: ContactMetadata::default(),
+            properties: PropertyBag::default(),
+        };
+
+        // Should fall back to N when FN is empty/whitespace
+        assert_eq!(contact.display_name(), Some("John Smith".to_string()));
+    }
+
+    #[test]
+    #[should_panic(expected = "ContactId::from_strs requires at least one part for identification")]
+    fn test_contact_id_empty_parts_panics() {
+        ContactId::from_strs(&[]);
+    }
+
+    #[test]
+    fn test_contact_id_single_part() {
+        let id1 = ContactId::from_strs(&["single"]);
+        let id2 = ContactId::from_strs(&["single"]);
+        let id3 = ContactId::from_strs(&["different"]);
+
+        // Same single part should produce same ID
+        assert_eq!(id1, id2);
+        // Different single part should produce different ID
+        assert_ne!(id1, id3);
+    }
+
+    #[test]
+    fn test_vcard_version_default() {
+        let version = VCardVersion::default();
+        assert_eq!(version, VCardVersion::Unknown("unknown".to_string()));
     }
 }
