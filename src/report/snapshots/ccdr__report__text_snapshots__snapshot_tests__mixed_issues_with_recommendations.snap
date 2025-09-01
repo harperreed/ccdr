@@ -1,0 +1,41 @@
+---
+source: src/report/text_snapshots.rs
+expression: result
+---
+=== Contact Corruption Detection Report ===
+
+Summary:
+  Files processed: 8
+  Contacts processed: 150
+  Processing time: 1.23s
+  Issues found: 3
+    Critical: 1, High: 1, Medium: 1, Low: 0, Info: 0
+
+🔴 CRITICAL Issues (1):
+==================================================
+1. Severe data corruption in contact metadata
+   Affected items:
+     - File: corrupted.vcf, Card: 1, Contact: Corrupted Contact, Email: corrupt@data.bad
+
+
+🟠 HIGH Issues (1):
+==================================================
+1. Invalid email format causes parsing errors
+   Affected items:
+     - File: invalid.vcf, Card: 3, Contact: Test User, Email: not-an-email
+
+
+🟡 MEDIUM Issues (1):
+==================================================
+1. Duplicate contact entries detected
+   Affected items:
+     - File: dup1.vcf, Card: 1, Contact: Duplicate, Email: dup@test.com
+     - File: dup2.vcf, Card: 1, Contact: Duplicate, Email: dup@test.com
+
+
+=== Recommendations ===
+• CRITICAL issues require immediate attention to prevent data loss
+• HIGH severity issues indicate data corruption that should be resolved
+• MEDIUM issues suggest quality problems that may affect usability
+• Consider running with the --repair flag to fix automatically
+• Always backup your data before attempting repairs

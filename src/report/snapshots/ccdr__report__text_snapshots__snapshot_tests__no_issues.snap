@@ -1,0 +1,14 @@
+---
+source: src/report/text_snapshots.rs
+expression: result
+---
+=== Contact Corruption Detection Report ===
+
+Summary:
+  Files processed: 8
+  Contacts processed: 150
+  Processing time: 1.23s
+  Issues found: 0
+    Critical: 0, High: 0, Medium: 0, Low: 0, Info: 0
+
+✓ No issues detected. All contacts appear to be valid!

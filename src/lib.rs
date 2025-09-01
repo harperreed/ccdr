@@ -22,3 +22,5 @@ pub mod scanner;
 pub mod index;
 
 pub mod detector;
+
+pub mod report;

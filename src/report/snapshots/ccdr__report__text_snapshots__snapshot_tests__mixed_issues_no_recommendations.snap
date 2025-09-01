@@ -1,0 +1,50 @@
+---
+source: src/report/text_snapshots.rs
+expression: result
+---
+=== Contact Corruption Detection Report ===
+
+Summary:
+  Files processed: 8
+  Contacts processed: 150
+  Processing time: 1.23s
+  Issues found: 5
+    Critical: 1, High: 1, Medium: 1, Low: 1, Info: 1
+
+🔴 CRITICAL Issues (1):
+==================================================
+1. Critical data corruption detected in contact structure
+   Affected items:
+     - File: business.vcf, Card: 6, Contact: John Smith, Email: john.smith@company.com
+     - File: business.vcf, Card: 8, Contact: Jane Doe, Email: jane.doe@company.com
+
+
+🟠 HIGH Issues (1):
+==================================================
+1. Email cross-contamination: 'shared@example.com' is used by multiple contacts with different names
+   Affected items:
+     - File: personal.vcf, Card: 1, Contact: Alice Johnson, Email: shared@example.com
+     - File: personal.vcf, Card: 3, Contact: Bob Wilson, Email: shared@example.com
+
+
+🟡 MEDIUM Issues (1):
+==================================================
+1. Found 3 duplicate contacts with name 'mike davis' and 2 email(s): mike@work.com, mike.davis@personal.net
+   Affected items:
+     - File: work_contacts.vcf, Card: 13, Contact: Mike Davis, Email: mike@work.com, mike.davis@personal.net
+     - File: personal_backup.vcf, Card: 4, Contact: Mike Davis, Email: mike@work.com, mike.davis@personal.net
+     - File: merged_contacts.vcf, Card: 46, Contact: Mike Davis, Email: mike@work.com, mike.davis@personal.net
+
+
+🔵 LOW Issues (1):
+==================================================
+1. Contact has inconsistent name formatting
+   Affected items:
+     - File: family.vcf, Card: 2, Contact: mary-jane watson, Email: mj@family.org
+
+
+ℹ️ INFO Issues (1):
+==================================================
+1. Contact uses outdated vCard version 2.1
+   Affected items:
+     - File: old_contacts.vcf, Card: 1, Contact: Legacy Contact, Email: legacy@oldformat.com
