@@ -17,8 +17,14 @@ struct DedupKey {
 impl DedupKey {
     /// Create a deduplication key from a contact
     fn from_contact(contact: &crate::model::Contact) -> Option<Self> {
-        // Get normalized display name (lowercase)
-        let normalized_name = contact.display_name().unwrap_or_default().to_lowercase();
+        // Get normalized display name (lowercase + whitespace normalization)
+        let normalized_name = contact
+            .display_name()
+            .unwrap_or_default()
+            .to_lowercase()
+            .split_whitespace()
+            .collect::<Vec<_>>()
+            .join(" ");
 
         // If no name, we can't reliably deduplicate
         if normalized_name.is_empty() {
@@ -81,16 +87,14 @@ impl DetectionRule for DuplicateContactsRule {
         // Generate issues for groups with multiple contacts
         for (key, contacts) in dedup_groups {
             if contacts.len() > 1 {
+                let email_list: Vec<String> = key.normalized_emails.iter().cloned().collect();
+                let email_list_str = email_list.join(", ");
                 let description = format!(
                     "Found {} duplicate contacts with name '{}' and {} email(s): {}",
                     contacts.len(),
                     key.normalized_name,
                     key.normalized_emails.len(),
-                    key.normalized_emails
-                        .iter()
-                        .cloned()
-                        .collect::<Vec<_>>()
-                        .join(", ")
+                    email_list_str
                 );
 
                 let affected_items: Vec<AffectedItem> = contacts
@@ -99,11 +103,15 @@ impl DetectionRule for DuplicateContactsRule {
                         file_path: contact.source.file_path.clone(),
                         card_index: Some(contact.source.card_index),
                         contact_name: contact.display_name(),
-                        contact_email: contact
-                            .communications
-                            .emails
-                            .first()
-                            .map(|email| email.value.clone()),
+                        contact_email: Some(
+                            contact
+                                .communications
+                                .emails
+                                .iter()
+                                .map(|e| e.value.clone())
+                                .collect::<Vec<_>>()
+                                .join(", "),
+                        ),
                     })
                     .collect();
 
@@ -434,6 +442,31 @@ mod tests {
     }
 
     #[tokio::test]
+    async fn test_whitespace_normalization() {
+        let rule = DuplicateContactsRule::new();
+        let mut index = ContactIndex::new();
+
+        // Add contacts with same name but different whitespace patterns
+        let contact1 =
+            create_test_contact("Alice  Johnson", &["alice@example.com"], "file1.vcf", 0); // Extra space
+        let contact2 =
+            create_test_contact(" Alice Johnson ", &["alice@example.com"], "file2.vcf", 0); // Leading/trailing spaces
+        let contact3 =
+            create_test_contact("Alice\tJohnson", &["alice@example.com"], "file3.vcf", 0); // Tab instead of space
+
+        index.add(contact1);
+        index.add(contact2);
+        index.add(contact3);
+
+        let issues = rule.detect(&index).await.unwrap();
+        assert_eq!(issues.len(), 1);
+
+        let issue = &issues[0];
+        assert!(issue.description.contains("3 duplicate contacts"));
+        assert!(issue.description.contains("alice johnson")); // Normalized to single spaces
+    }
+
+    #[tokio::test]
     async fn test_multiple_duplicate_groups() {
         let rule = DuplicateContactsRule::new();
         let mut index = ContactIndex::new();
@@ -468,5 +501,46 @@ mod tests {
 
         // Each issue should affect exactly 2 contacts
         assert!(issues.iter().all(|issue| issue.affected_items.len() == 2));
+    }
+
+    #[tokio::test]
+    async fn test_all_emails_in_affected_items() {
+        let rule = DuplicateContactsRule::new();
+        let mut index = ContactIndex::new();
+
+        // Add duplicate contacts with multiple emails
+        let contact1 = create_test_contact(
+            "Alice Johnson",
+            &["alice@example.com", "alice.johnson@work.com"],
+            "file1.vcf",
+            0,
+        );
+        let contact2 = create_test_contact(
+            "Alice Johnson",
+            &["alice@example.com", "alice.johnson@work.com"],
+            "file2.vcf",
+            0,
+        );
+
+        index.add(contact1);
+        index.add(contact2);
+
+        let issues = rule.detect(&index).await.unwrap();
+        assert_eq!(issues.len(), 1);
+
+        let issue = &issues[0];
+        // Verify that affected items show all emails, not just the first one
+        for affected_item in &issue.affected_items {
+            assert!(affected_item
+                .contact_email
+                .as_ref()
+                .unwrap()
+                .contains("alice@example.com"));
+            assert!(affected_item
+                .contact_email
+                .as_ref()
+                .unwrap()
+                .contains("alice.johnson@work.com"));
+        }
     }
 }
