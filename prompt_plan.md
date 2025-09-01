@@ -443,7 +443,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 7 — Core model (Contact, properties, ids)
+### Prompt 7 — Core model (Contact, properties, ids) ✅ COMPLETED
 
 ```text
 Create `src/model/mod.rs`, `contact.rs`, `issue.rs` (structs only for now), `normalization.rs` (empty stub).
