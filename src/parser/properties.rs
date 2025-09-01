@@ -26,18 +26,23 @@ pub fn parse_property_line(line: &str) -> Result<RawProperty> {
     let property_spec = &line[..colon_pos];
     let value = &line[colon_pos + 1..];
 
-    // Split property spec by semicolons to get name and parameters
-    let mut parts = property_spec.split(';');
-    let name = parts.next().unwrap_or("").trim().to_uppercase();
+    // Split property spec by semicolons, respecting quoted values
+    let parts = split_parameters(property_spec);
+    if parts.is_empty() {
+        return Err(CcdrError::Validation(
+            "Empty property specification".to_string(),
+        ));
+    }
 
+    let name = parts[0].trim().to_uppercase();
     if name.is_empty() {
         return Err(CcdrError::Validation("Empty property name".to_string()));
     }
 
     let mut params = IndexMap::new();
 
-    // Parse parameters
-    for param_part in parts {
+    // Parse parameters (skip first part which is the property name)
+    for param_part in &parts[1..] {
         if let Some(eq_pos) = param_part.find('=') {
             let param_name = param_part[..eq_pos].trim().to_uppercase();
             let param_value = param_part[eq_pos + 1..].trim();
@@ -63,6 +68,44 @@ pub fn parse_property_line(line: &str) -> Result<RawProperty> {
         params,
         value: value.to_string(),
     })
+}
+
+/// Split parameter string by semicolons, respecting quoted values
+///
+/// This function properly handles semicolons inside quoted parameter values.
+/// For example: `NAME;TYPE="work,home";PREF` becomes `["NAME", "TYPE=\"work,home\"", "PREF"]`
+fn split_parameters(input: &str) -> Vec<String> {
+    let mut result = Vec::new();
+    let mut current = String::new();
+    let mut in_quotes = false;
+    let mut quote_char = '\0';
+
+    for ch in input.chars() {
+        match ch {
+            '"' | '\'' if !in_quotes => {
+                in_quotes = true;
+                quote_char = ch;
+                current.push(ch);
+            }
+            ch if in_quotes && ch == quote_char => {
+                in_quotes = false;
+                quote_char = '\0';
+                current.push(ch);
+            }
+            ';' if !in_quotes => {
+                result.push(current.clone());
+                current.clear();
+            }
+            _ => {
+                current.push(ch);
+            }
+        }
+    }
+
+    // Don't forget the last part
+    result.push(current);
+
+    result
 }
 
 /// Strip surrounding quotes from a parameter value
@@ -203,5 +246,67 @@ mod tests {
         assert_eq!(property.params.get("TYPE"), Some(&"WORK".to_string()));
         assert_eq!(property.params.get("PREF"), Some(&"1".to_string()));
         assert_eq!(property.value, "  john@work.com  "); // Value should preserve whitespace
+    }
+
+    #[test]
+    fn test_parse_property_semicolon_in_quoted_param() {
+        let line = r#"EMAIL;NOTE="office;room 123";TYPE=WORK:john@work.com"#;
+        let property = parse_property_line(line).unwrap();
+
+        assert_eq!(property.name, "EMAIL");
+        assert_eq!(property.params.len(), 2);
+        assert_eq!(
+            property.params.get("NOTE"),
+            Some(&"office;room 123".to_string())
+        );
+        assert_eq!(property.params.get("TYPE"), Some(&"WORK".to_string()));
+        assert_eq!(property.value, "john@work.com");
+    }
+
+    #[test]
+    fn test_parse_property_nested_quotes_in_param() {
+        let line = r#"EMAIL;NOTE="she said \"hello\"":john@example.com"#;
+        let property = parse_property_line(line).unwrap();
+
+        assert_eq!(property.name, "EMAIL");
+        assert_eq!(property.params.len(), 1);
+        // Note: We don't handle escaped quotes, just the outer ones
+        assert_eq!(
+            property.params.get("NOTE"),
+            Some(&r#"she said \"hello\""#.to_string())
+        );
+    }
+
+    #[test]
+    fn test_parse_property_empty_input() {
+        let line = "";
+        let result = parse_property_line(line);
+
+        assert!(result.is_err());
+        assert!(matches!(result.unwrap_err(), CcdrError::Validation(_)));
+    }
+
+    #[test]
+    fn test_parse_property_only_colon() {
+        let line = ":";
+        let result = parse_property_line(line);
+
+        assert!(result.is_err());
+        assert!(matches!(result.unwrap_err(), CcdrError::Validation(_)));
+    }
+
+    #[test]
+    fn test_split_parameters() {
+        assert_eq!(
+            split_parameters("NAME;TYPE=WORK;PREF"),
+            vec!["NAME", "TYPE=WORK", "PREF"]
+        );
+        assert_eq!(
+            split_parameters(r#"NAME;TYPE="work;home";PREF"#),
+            vec!["NAME", r#"TYPE="work;home""#, "PREF"]
+        );
+        assert_eq!(split_parameters("NAME"), vec!["NAME"]);
+        assert_eq!(split_parameters(""), vec![""]);
+        assert_eq!(split_parameters(";TYPE=WORK"), vec!["", "TYPE=WORK"]);
     }
 }
