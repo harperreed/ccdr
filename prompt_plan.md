@@ -564,7 +564,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 13 — Strict vs lenient malformed handling
+### Prompt 13 — Strict vs lenient malformed handling ✅ COMPLETED
 
 ```text
 Add to `parser/vcard.rs`:
