@@ -544,7 +544,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 12 — Encoding detection (BOM stubs)
+### Prompt 12 — Encoding detection (BOM stubs) ✅ COMPLETED
 
 ```text
 Create `src/parser/encoding.rs`:
