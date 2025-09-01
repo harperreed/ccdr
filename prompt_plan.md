@@ -599,7 +599,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 15 — Filesystem scanner
+### Prompt 15 — Filesystem scanner ✅ COMPLETED
 
 ```text
 Create `src/scanner.rs`:

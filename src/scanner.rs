@@ -2,7 +2,7 @@
 // ABOUTME: Handles recursive directory traversal, glob filtering, and file parsing with UTF-8 encoding.
 
 use crate::model::Contact;
-use crate::parser::{parse_vcard_str, ParserConfig};
+use crate::parser::{parse_vcard_str, Encoding, EncodingDetector, ParserConfig};
 use crate::Result;
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -12,15 +12,15 @@ use walkdir::WalkDir;
 #[derive(Debug, Clone)]
 pub struct ScanOptions {
     pub recursive: bool,
-    pub glob: Vec<String>,
-    pub one_per_file: bool, // Placeholder for future use
+    pub file_extensions: Vec<String>, // File extensions to match (e.g., "vcf", "vcard")
+    pub one_per_file: bool,           // Placeholder for future use
 }
 
 impl Default for ScanOptions {
     fn default() -> Self {
         Self {
             recursive: true,
-            glob: vec![".vcf".to_string()],
+            file_extensions: vec!["vcf".to_string()],
             one_per_file: false,
         }
     }
@@ -28,12 +28,12 @@ impl Default for ScanOptions {
 
 /// Discover VCard files in a directory based on scan options
 ///
-/// Uses walkdir for directory traversal and applies glob filters as case-insensitive
-/// suffix matches (e.g., ".vcf" matches "contact.vcf" and "Contact.VCF").
+/// Uses walkdir for directory traversal and matches files by extension
+/// (case-insensitive, e.g., "vcf" matches "contact.vcf" and "Contact.VCF").
 ///
 /// # Arguments
 /// * `root` - Root directory to start scanning
-/// * `opts` - Scan options including recursion and glob patterns
+/// * `opts` - Scan options including recursion and file extensions
 ///
 /// # Returns
 /// Vector of file paths that match the criteria
@@ -55,8 +55,8 @@ pub fn discover_files(root: &Path, opts: &ScanOptions) -> Result<Vec<PathBuf>> {
             continue;
         }
 
-        // Check if file matches any glob pattern (case-insensitive suffix matching)
-        if matches_glob_patterns(path, &opts.glob) {
+        // Check if file matches any file extension
+        if matches_file_extensions(path, &opts.file_extensions) {
             matching_files.push(path.to_path_buf());
         }
     }
@@ -66,20 +66,22 @@ pub fn discover_files(root: &Path, opts: &ScanOptions) -> Result<Vec<PathBuf>> {
     Ok(matching_files)
 }
 
-/// Check if a file path matches any of the glob patterns
+/// Check if a file path matches any of the specified file extensions
 ///
-/// For now, implements simple case-insensitive suffix matching.
-/// Future versions could use a proper glob library.
-fn matches_glob_patterns(path: &Path, patterns: &[String]) -> bool {
-    if patterns.is_empty() {
-        return true; // No patterns means match all files
+/// Performs case-insensitive extension matching using proper file extension logic.
+fn matches_file_extensions(path: &Path, extensions: &[String]) -> bool {
+    if extensions.is_empty() {
+        return true; // No extensions means match all files
     }
 
-    let path_str = path.to_string_lossy().to_lowercase();
+    let file_extension = match path.extension().and_then(|ext| ext.to_str()) {
+        Some(ext) => ext.to_lowercase(),
+        None => return false, // No extension
+    };
 
-    for pattern in patterns {
-        let pattern_lower = pattern.to_lowercase();
-        if path_str.ends_with(&pattern_lower) {
+    for extension in extensions {
+        let extension_lower = extension.to_lowercase();
+        if file_extension == extension_lower {
             return true;
         }
     }
@@ -87,9 +89,10 @@ fn matches_glob_patterns(path: &Path, patterns: &[String]) -> bool {
     false
 }
 
-/// Parse a VCard file into Contact objects
+/// Parse a VCard file into Contact objects with automatic encoding detection
 ///
-/// Reads the file as UTF-8 and parses it using the VCard parser.
+/// Reads the file as raw bytes, detects encoding using BOM detection,
+/// then decodes and parses using the VCard parser.
 ///
 /// # Arguments
 /// * `path` - Path to the VCard file
@@ -98,8 +101,86 @@ fn matches_glob_patterns(path: &Path, patterns: &[String]) -> bool {
 /// # Returns
 /// Vector of Contact objects parsed from the file
 pub fn parse_file_to_contacts(path: &Path, parser_cfg: &ParserConfig) -> Result<Vec<Contact>> {
-    let content = fs::read_to_string(path).map_err(crate::error::CcdrError::Io)?;
+    // Read file as raw bytes to detect encoding
+    let bytes = fs::read(path).map_err(crate::error::CcdrError::Io)?;
+
+    // Detect encoding from BOM or default to UTF-8
+    let encoding = EncodingDetector::detect_prefix(&bytes);
+
+    // Decode based on detected encoding
+    let content =
+        decode_bytes(&bytes, encoding).map_err(|e| crate::error::CcdrError::Encoding {
+            file: path.to_path_buf(),
+            message: format!("Failed to decode file with encoding {:?}: {}", encoding, e),
+        })?;
+
     parse_vcard_str(&content, path, parser_cfg)
+}
+
+/// Decode bytes to string based on the detected encoding
+fn decode_bytes(
+    bytes: &[u8],
+    encoding: Encoding,
+) -> std::result::Result<String, Box<dyn std::error::Error + Send + Sync>> {
+    match encoding {
+        Encoding::Utf8 => {
+            // Handle UTF-8 BOM if present
+            let start_offset =
+                if bytes.len() >= 3 && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF {
+                    3 // Skip UTF-8 BOM
+                } else {
+                    0
+                };
+            String::from_utf8(bytes[start_offset..].to_vec()).map_err(|e| e.into())
+        }
+        Encoding::Utf16Le => {
+            // Handle UTF-16 LE BOM if present
+            let start_offset = if bytes.len() >= 2 && bytes[0] == 0xFF && bytes[1] == 0xFE {
+                2 // Skip UTF-16 LE BOM
+            } else {
+                0
+            };
+
+            // Convert bytes to u16 values in little-endian format
+            let u16_bytes = &bytes[start_offset..];
+            if u16_bytes.len() % 2 != 0 {
+                return Err("Invalid UTF-16 LE: odd number of bytes".into());
+            }
+
+            let u16_values: Vec<u16> = u16_bytes
+                .chunks_exact(2)
+                .map(|chunk| u16::from_le_bytes([chunk[0], chunk[1]]))
+                .collect();
+
+            String::from_utf16(&u16_values).map_err(|e| e.into())
+        }
+        Encoding::Utf16Be => {
+            // Handle UTF-16 BE BOM if present
+            let start_offset = if bytes.len() >= 2 && bytes[0] == 0xFE && bytes[1] == 0xFF {
+                2 // Skip UTF-16 BE BOM
+            } else {
+                0
+            };
+
+            // Convert bytes to u16 values in big-endian format
+            let u16_bytes = &bytes[start_offset..];
+            if u16_bytes.len() % 2 != 0 {
+                return Err("Invalid UTF-16 BE: odd number of bytes".into());
+            }
+
+            let u16_values: Vec<u16> = u16_bytes
+                .chunks_exact(2)
+                .map(|chunk| u16::from_be_bytes([chunk[0], chunk[1]]))
+                .collect();
+
+            String::from_utf16(&u16_values).map_err(|e| e.into())
+        }
+        Encoding::Windows1252 | Encoding::Iso8859_1 => {
+            // For these single-byte encodings, we'll fall back to UTF-8 for now
+            // A full implementation would use a proper charset conversion library
+            Ok(String::from_utf8_lossy(bytes).into_owned())
+        }
+    }
 }
 
 #[cfg(test)]
@@ -119,7 +200,7 @@ mod tests {
     fn test_scan_options_default() {
         let opts = ScanOptions::default();
         assert!(opts.recursive);
-        assert_eq!(opts.glob, vec![".vcf"]);
+        assert_eq!(opts.file_extensions, vec!["vcf"]);
         assert!(!opts.one_per_file);
     }
 
@@ -140,7 +221,7 @@ mod tests {
 
         let opts = ScanOptions {
             recursive: true,
-            glob: vec![".vcf".to_string()],
+            file_extensions: vec!["vcf".to_string()],
             one_per_file: false,
         };
 
@@ -175,7 +256,7 @@ mod tests {
 
         let opts = ScanOptions {
             recursive: false,
-            glob: vec![".vcf".to_string()],
+            file_extensions: vec!["vcf".to_string()],
             one_per_file: false,
         };
 
@@ -205,7 +286,7 @@ mod tests {
 
         let opts = ScanOptions {
             recursive: true,
-            glob: vec![".vcf".to_string(), ".vcard".to_string()],
+            file_extensions: vec!["vcf".to_string(), "vcard".to_string()],
             one_per_file: false,
         };
 
@@ -222,27 +303,43 @@ mod tests {
     }
 
     #[test]
-    fn test_matches_glob_patterns_case_insensitive() {
+    fn test_matches_file_extensions_case_insensitive() {
         let path = Path::new("Contact.VCF");
-        let patterns = vec![".vcf".to_string()];
+        let extensions = vec!["vcf".to_string()];
 
-        assert!(matches_glob_patterns(path, &patterns));
+        assert!(matches_file_extensions(path, &extensions));
     }
 
     #[test]
-    fn test_matches_glob_patterns_empty() {
+    fn test_matches_file_extensions_empty() {
         let path = Path::new("any_file.txt");
-        let patterns = vec![];
+        let extensions = vec![];
 
-        assert!(matches_glob_patterns(path, &patterns));
+        assert!(matches_file_extensions(path, &extensions));
     }
 
     #[test]
-    fn test_matches_glob_patterns_no_match() {
+    fn test_matches_file_extensions_no_match() {
         let path = Path::new("document.txt");
-        let patterns = vec![".vcf".to_string()];
+        let extensions = vec!["vcf".to_string()];
 
-        assert!(!matches_glob_patterns(path, &patterns));
+        assert!(!matches_file_extensions(path, &extensions));
+    }
+
+    #[test]
+    fn test_matches_file_extensions_no_extension() {
+        let path = Path::new("filename_no_extension");
+        let extensions = vec!["vcf".to_string()];
+
+        assert!(!matches_file_extensions(path, &extensions));
+    }
+
+    #[test]
+    fn test_matches_file_extensions_multiple() {
+        let path = Path::new("contact.vcard");
+        let extensions = vec!["vcf".to_string(), "vcard".to_string()];
+
+        assert!(matches_file_extensions(path, &extensions));
     }
 
     #[test]
@@ -290,5 +387,58 @@ END:VCARD"#;
             crate::error::CcdrError::Io(_) => {} // Expected
             other => panic!("Expected IO error, got: {:?}", other),
         }
+    }
+
+    #[test]
+    fn test_parse_file_to_contacts_with_utf8_bom() {
+        let temp_dir = TempDir::new().unwrap();
+        let root = temp_dir.path();
+
+        // Create file with UTF-8 BOM
+        let vcard_content = "BEGIN:VCARD\nVERSION:3.0\nFN:John Doe\nEND:VCARD";
+        let mut content_with_bom = vec![0xEF, 0xBB, 0xBF]; // UTF-8 BOM
+        content_with_bom.extend_from_slice(vcard_content.as_bytes());
+
+        let file_path = root.join("utf8_bom.vcf");
+        fs::write(&file_path, content_with_bom).unwrap();
+
+        let config = ParserConfig::default();
+        let contacts = parse_file_to_contacts(&file_path, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        assert_eq!(contacts[0].identity.full_name.as_ref().unwrap(), "John Doe");
+    }
+
+    #[test]
+    fn test_decode_bytes_utf8() {
+        let content = "Hello, World!";
+        let bytes = content.as_bytes();
+        let decoded = decode_bytes(bytes, Encoding::Utf8).unwrap();
+        assert_eq!(decoded, content);
+    }
+
+    #[test]
+    fn test_decode_bytes_utf8_with_bom() {
+        let content = "Hello, World!";
+        let mut bytes = vec![0xEF, 0xBB, 0xBF]; // UTF-8 BOM
+        bytes.extend_from_slice(content.as_bytes());
+        let decoded = decode_bytes(&bytes, Encoding::Utf8).unwrap();
+        assert_eq!(decoded, content);
+    }
+
+    #[test]
+    fn test_decode_bytes_utf16le() {
+        // "Hi" in UTF-16 LE with BOM
+        let bytes = vec![0xFF, 0xFE, 0x48, 0x00, 0x69, 0x00]; // BOM + "Hi"
+        let decoded = decode_bytes(&bytes, Encoding::Utf16Le).unwrap();
+        assert_eq!(decoded, "Hi");
+    }
+
+    #[test]
+    fn test_decode_bytes_utf16be() {
+        // "Hi" in UTF-16 BE with BOM
+        let bytes = vec![0xFE, 0xFF, 0x00, 0x48, 0x00, 0x69]; // BOM + "Hi"
+        let decoded = decode_bytes(&bytes, Encoding::Utf16Be).unwrap();
+        assert_eq!(decoded, "Hi");
     }
 }
