@@ -18,3 +18,7 @@ pub mod utils;
 pub mod parser;
 
 pub mod scanner;
+
+pub mod index;
+
+pub mod detector;
