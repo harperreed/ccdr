@@ -670,7 +670,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 18 — Rule: Email cross-contamination
+### Prompt 18 — Rule: Email cross-contamination ✅ COMPLETED
 
 ```text
 Create `src/detector/rules/mod.rs` and `email_cross.rs`.
@@ -686,7 +686,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 19 — Rule: Name/email mismatch (config patterns)
+### Prompt 19 — Rule: Name/email mismatch (config patterns) ✅ COMPLETED
 
 ```text
 Create `src/detector/rules/mismatch.rs`.
