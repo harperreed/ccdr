@@ -464,7 +464,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 8 — String utilities (email normalization)
+### Prompt 8 — String utilities (email normalization) ✅ COMPLETED
 
 ```text
 Create `src/utils/mod.rs` and `src/utils/string.rs`.
