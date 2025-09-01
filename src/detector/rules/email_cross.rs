@@ -33,25 +33,25 @@ impl DetectionRule for EmailCrossContaminationRule {
     }
 
     async fn detect(&self, index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>> {
-        let mut email_to_contacts: AHashMap<String, Vec<&crate::index::ContactRef>> =
-            AHashMap::new();
         let mut issues = Vec::new();
 
-        // Group contact references by normalized email address
-        for (email, contact_refs) in &index.by_email {
-            if contact_refs.len() > 1 {
-                email_to_contacts.insert(email.clone(), contact_refs.iter().collect());
-            }
-        }
-
         // Check each email with multiple contacts for name conflicts
-        for (email, contact_refs) in email_to_contacts {
+        for (email, contact_refs) in &index.by_email {
+            if contact_refs.len() <= 1 {
+                continue; // Skip emails with only one contact
+            }
+
             let mut names_seen = AHashMap::new();
             let mut affected_items = Vec::new();
 
             // Collect all display names for this email
-            for contact_ref in &contact_refs {
-                if let Some(contact) = index.get_contact(**contact_ref) {
+            for contact_ref in contact_refs {
+                // Validate ContactRef before using it
+                if !index.is_valid_ref(*contact_ref) {
+                    continue;
+                }
+
+                if let Some(contact) = index.get_contact(*contact_ref) {
                     let display_name = contact
                         .display_name()
                         .unwrap_or_else(|| "Unknown".to_string())
@@ -63,19 +63,28 @@ impl DetectionRule for EmailCrossContaminationRule {
                         .or_insert_with(Vec::new)
                         .push(contact);
 
-                    // Create affected item for this contact
+                    // Create affected item for this contact - use original email if available
+                    let original_email = contact
+                        .communications
+                        .emails
+                        .first()
+                        .map(|e| e.value.clone())
+                        .unwrap_or_else(|| email.clone());
+
                     affected_items.push(AffectedItem {
                         file_path: contact.source.file_path.clone(),
                         card_index: Some(contact.source.card_index),
                         contact_name: contact.display_name(),
-                        contact_email: Some(email.clone()),
+                        contact_email: Some(original_email),
                     });
                 }
             }
 
             // If we have multiple distinct names for the same email, it's cross-contamination
             if names_seen.len() > 1 {
-                let name_list: Vec<String> = names_seen.keys().cloned().collect();
+                // Sort names for deterministic output
+                let mut name_list: Vec<String> = names_seen.keys().cloned().collect();
+                name_list.sort();
 
                 let description = format!(
                     "Email '{}' is shared by {} contacts with different names: {}",
@@ -325,6 +334,41 @@ mod tests {
         let issues = rule.detect(&index).await.unwrap();
         // Should be 0 because all names normalize to the same value
         assert_eq!(issues.len(), 0);
+    }
+
+    #[tokio::test]
+    async fn test_deterministic_output_ordering() {
+        let rule = EmailCrossContaminationRule::new();
+        let mut index = ContactIndex::new();
+
+        // Add contacts with names that would be in different order if unsorted
+        let contact1 = create_test_contact("Zoe Wilson", "shared@example.com", "file1.vcf", 0);
+        let contact2 = create_test_contact("Alice Johnson", "shared@example.com", "file2.vcf", 0);
+        let contact3 = create_test_contact("Bob Smith", "shared@example.com", "file3.vcf", 0);
+
+        index.add(contact1);
+        index.add(contact2);
+        index.add(contact3);
+
+        // Run detection multiple times to ensure consistent output
+        let issues1 = rule.detect(&index).await.unwrap();
+        let issues2 = rule.detect(&index).await.unwrap();
+        let issues3 = rule.detect(&index).await.unwrap();
+
+        assert_eq!(issues1.len(), 1);
+        assert_eq!(issues2.len(), 1);
+        assert_eq!(issues3.len(), 1);
+
+        // All runs should produce identical descriptions (names sorted alphabetically)
+        let desc1 = &issues1[0].description;
+        let desc2 = &issues2[0].description;
+        let desc3 = &issues3[0].description;
+
+        assert_eq!(desc1, desc2);
+        assert_eq!(desc2, desc3);
+
+        // Names should be in alphabetical order in the description
+        assert!(desc1.contains("alice johnson, bob smith, zoe wilson"));
     }
 
     #[tokio::test]
