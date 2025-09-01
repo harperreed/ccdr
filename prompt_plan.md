@@ -638,7 +638,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 17 — Detection engine trait & runner
+### Prompt 17 — Detection engine trait & runner ✅ COMPLETED
 
 ```text
 Create `src/detector/mod.rs`, `engine.rs`:

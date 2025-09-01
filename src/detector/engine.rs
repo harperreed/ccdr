@@ -4,6 +4,7 @@
 use crate::index::ContactIndex;
 use async_trait::async_trait;
 use std::path::PathBuf;
+use tracing::{error, warn};
 
 /// Severity levels for detected issues, ordered from most to least critical
 #[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord)]
@@ -39,9 +40,6 @@ pub trait DetectionRule: Send + Sync {
     /// Unique identifier for this rule
     fn id(&self) -> &str;
 
-    /// Default severity level for issues detected by this rule
-    fn severity(&self) -> IssueSeverity;
-
     /// Analyze the contact index and return detected issues
     async fn detect(&self, index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>>;
 }
@@ -58,18 +56,53 @@ impl DetectionEngine {
     }
 
     /// Add a detection rule to the engine
-    pub fn add_rule(&mut self, rule: Box<dyn DetectionRule>) {
+    ///
+    /// Returns an error if a rule with the same ID already exists
+    pub fn add_rule(&mut self, rule: Box<dyn DetectionRule>) -> crate::Result<()> {
+        let rule_id = rule.id();
+
+        // Check for duplicate rule IDs
+        if self.rules.iter().any(|r| r.id() == rule_id) {
+            return Err(crate::error::CcdrError::Detection(format!(
+                "Detection rule with ID '{}' already exists",
+                rule_id
+            )));
+        }
+
         self.rules.push(rule);
+        Ok(())
     }
 
     /// Run all detection rules against the index and return sorted issues
+    ///
+    /// Continues execution even if individual rules fail, logging errors for failed rules
     pub async fn run(&self, index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>> {
         let mut all_issues = Vec::new();
+        let mut failed_rules = 0;
 
-        // Run rules sequentially for now
+        // Run rules sequentially for now, handling errors per rule
         for rule in &self.rules {
-            let mut issues = rule.detect(index).await?;
-            all_issues.append(&mut issues);
+            match rule.detect(index).await {
+                Ok(mut issues) => {
+                    all_issues.append(&mut issues);
+                }
+                Err(e) => {
+                    error!(
+                        rule_id = rule.id(),
+                        error = %e,
+                        "Detection rule failed"
+                    );
+                    failed_rules += 1;
+                }
+            }
+        }
+
+        if failed_rules > 0 {
+            warn!(
+                failed_rules,
+                total_rules = self.rules.len(),
+                "Some detection rules failed during execution"
+            );
         }
 
         // Sort by severity (most critical first), then by description for stability
@@ -98,15 +131,13 @@ mod tests {
     // Mock rule for testing
     struct MockRule {
         id: String,
-        severity: IssueSeverity,
         issues: Vec<DetectedIssue>,
     }
 
     impl MockRule {
-        fn new(id: &str, severity: IssueSeverity, issues: Vec<DetectedIssue>) -> Self {
+        fn new(id: &str, issues: Vec<DetectedIssue>) -> Self {
             Self {
                 id: id.to_string(),
-                severity,
                 issues,
             }
         }
@@ -118,12 +149,36 @@ mod tests {
             &self.id
         }
 
-        fn severity(&self) -> IssueSeverity {
-            self.severity.clone()
+        async fn detect(&self, _index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>> {
+            Ok(self.issues.clone())
+        }
+    }
+
+    // Failing mock rule for error handling tests
+    struct FailingMockRule {
+        id: String,
+        error_message: String,
+    }
+
+    impl FailingMockRule {
+        fn new(id: &str, error_message: &str) -> Self {
+            Self {
+                id: id.to_string(),
+                error_message: error_message.to_string(),
+            }
+        }
+    }
+
+    #[async_trait]
+    impl DetectionRule for FailingMockRule {
+        fn id(&self) -> &str {
+            &self.id
         }
 
         async fn detect(&self, _index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>> {
-            Ok(self.issues.clone())
+            Err(crate::error::CcdrError::Detection(
+                self.error_message.clone(),
+            ))
         }
     }
 
@@ -163,8 +218,8 @@ mod tests {
             }],
         };
 
-        let mock_rule = MockRule::new("test-rule", IssueSeverity::High, vec![test_issue.clone()]);
-        engine.add_rule(Box::new(mock_rule));
+        let mock_rule = MockRule::new("test-rule", vec![test_issue.clone()]);
+        engine.add_rule(Box::new(mock_rule)).unwrap();
 
         let index = ContactIndex::new();
         let issues = engine.run(&index).await.unwrap();
@@ -199,21 +254,18 @@ mod tests {
         };
 
         // Add in reverse severity order to test sorting
-        engine.add_rule(Box::new(MockRule::new(
-            "low-rule",
-            IssueSeverity::Low,
-            vec![low_issue],
-        )));
-        engine.add_rule(Box::new(MockRule::new(
-            "high-rule",
-            IssueSeverity::High,
-            vec![high_issue],
-        )));
-        engine.add_rule(Box::new(MockRule::new(
-            "critical-rule",
-            IssueSeverity::Critical,
-            vec![critical_issue],
-        )));
+        engine
+            .add_rule(Box::new(MockRule::new("low-rule", vec![low_issue])))
+            .unwrap();
+        engine
+            .add_rule(Box::new(MockRule::new("high-rule", vec![high_issue])))
+            .unwrap();
+        engine
+            .add_rule(Box::new(MockRule::new(
+                "critical-rule",
+                vec![critical_issue],
+            )))
+            .unwrap();
 
         let index = ContactIndex::new();
         let issues = engine.run(&index).await.unwrap();
@@ -260,5 +312,141 @@ mod tests {
         let debug_str = format!("{:?}", issue);
         assert!(debug_str.contains("Medium"));
         assert!(debug_str.contains("Test description"));
+    }
+
+    #[tokio::test]
+    async fn test_rule_id_uniqueness_validation() {
+        let mut engine = DetectionEngine::new();
+
+        let rule1 = MockRule::new("duplicate-id", vec![]);
+        let rule2 = MockRule::new("duplicate-id", vec![]);
+
+        // First rule should succeed
+        assert!(engine.add_rule(Box::new(rule1)).is_ok());
+
+        // Second rule with same ID should fail
+        let result = engine.add_rule(Box::new(rule2));
+        assert!(result.is_err());
+
+        if let Err(crate::error::CcdrError::Detection(msg)) = result {
+            assert!(msg.contains("duplicate-id"));
+            assert!(msg.contains("already exists"));
+        } else {
+            panic!("Expected Detection error");
+        }
+    }
+
+    #[tokio::test]
+    async fn test_error_handling_continues_execution() {
+        let mut engine = DetectionEngine::new();
+
+        let success_issue = DetectedIssue {
+            severity: IssueSeverity::Info,
+            description: "Success issue".to_string(),
+            affected_items: vec![],
+        };
+
+        // Add a failing rule and a successful rule
+        engine
+            .add_rule(Box::new(FailingMockRule::new("failing-rule", "Test error")))
+            .unwrap();
+        engine
+            .add_rule(Box::new(MockRule::new("success-rule", vec![success_issue])))
+            .unwrap();
+
+        let index = ContactIndex::new();
+        let issues = engine.run(&index).await.unwrap();
+
+        // Should get issues from successful rule despite failing rule
+        assert_eq!(issues.len(), 1);
+        assert_eq!(issues[0].description, "Success issue");
+    }
+
+    #[tokio::test]
+    async fn test_index_integration() {
+        use crate::model::{
+            Communications, Contact, ContactId, ContactIdentity, ContactMetadata, PropertyBag,
+            SourceInfo, VCardVersion,
+        };
+
+        // Create a rule that actually uses the ContactIndex
+        struct IndexUsingRule;
+
+        #[async_trait]
+        impl DetectionRule for IndexUsingRule {
+            fn id(&self) -> &str {
+                "index-user"
+            }
+
+            async fn detect(&self, index: &ContactIndex) -> crate::Result<Vec<DetectedIssue>> {
+                let contact_count = index.len();
+                if contact_count > 0 {
+                    Ok(vec![DetectedIssue {
+                        severity: IssueSeverity::Info,
+                        description: format!("Found {} contacts", contact_count),
+                        affected_items: vec![],
+                    }])
+                } else {
+                    Ok(vec![])
+                }
+            }
+        }
+
+        let mut engine = DetectionEngine::new();
+        engine.add_rule(Box::new(IndexUsingRule)).unwrap();
+
+        // Test with empty index
+        let empty_index = ContactIndex::new();
+        let issues = engine.run(&empty_index).await.unwrap();
+        assert_eq!(issues.len(), 0);
+
+        // Test with populated index
+        let mut populated_index = ContactIndex::new();
+        let test_contact = Contact {
+            id: ContactId::from_strs(&["test"]),
+            source: SourceInfo {
+                file_path: std::path::PathBuf::from("test.vcf"),
+                card_index: 0,
+                line_range: Some((0, 2)),
+            },
+            identity: ContactIdentity {
+                full_name: Some("Test Contact".to_string()),
+                ..Default::default()
+            },
+            communications: Communications::default(),
+            metadata: ContactMetadata {
+                version: VCardVersion::V3_0,
+                property_count: 1,
+                ..Default::default()
+            },
+            properties: PropertyBag::default(),
+        };
+        populated_index.add(test_contact);
+
+        let issues = engine.run(&populated_index).await.unwrap();
+        assert_eq!(issues.len(), 1);
+        assert_eq!(issues[0].description, "Found 1 contacts");
+    }
+
+    #[tokio::test]
+    async fn test_multiple_rule_failures() {
+        let mut engine = DetectionEngine::new();
+
+        // Add multiple failing rules
+        engine
+            .add_rule(Box::new(FailingMockRule::new("fail1", "Error 1")))
+            .unwrap();
+        engine
+            .add_rule(Box::new(FailingMockRule::new("fail2", "Error 2")))
+            .unwrap();
+        engine
+            .add_rule(Box::new(FailingMockRule::new("fail3", "Error 3")))
+            .unwrap();
+
+        let index = ContactIndex::new();
+        let issues = engine.run(&index).await.unwrap();
+
+        // Should return empty results but not crash
+        assert_eq!(issues.len(), 0);
     }
 }
