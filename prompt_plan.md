@@ -521,7 +521,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 11 — Minimal VCard → Contact mapping (single card)
+### Prompt 11 — Minimal VCard → Contact mapping (single card) ✅ COMPLETED
 
 ```text
 In `parser/vcard.rs`:
