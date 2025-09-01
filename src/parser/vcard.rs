@@ -7,8 +7,37 @@ use crate::model::{
 };
 use crate::parser::properties::parse_property_line;
 use crate::utils::string::normalize_email;
-use crate::Result;
+use crate::{CcdrError, Result};
 use std::path::Path;
+
+/// Policy for handling malformed properties during parsing
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum MalformedPolicy {
+    /// Skip malformed properties silently
+    Skip,
+    /// Skip malformed properties but record warning
+    Warn,
+    /// Return error on first malformed property
+    Error,
+}
+
+/// Parser configuration for VCard parsing behavior
+#[derive(Clone, Debug)]
+pub struct ParserConfig {
+    /// Enable strict parsing mode
+    pub strict_mode: bool,
+    /// Policy for handling malformed properties
+    pub malformed: MalformedPolicy,
+}
+
+impl Default for ParserConfig {
+    fn default() -> Self {
+        Self {
+            strict_mode: false,
+            malformed: MalformedPolicy::Warn,
+        }
+    }
+}
 
 /// Unfold VCard lines according to RFC 6350 rules
 ///
@@ -56,7 +85,7 @@ pub fn unfold_lines(input: &str) -> Vec<String> {
 ///
 /// Processes unfolded VCard content by detecting BEGIN:VCARD/END:VCARD blocks
 /// and mapping properties (FN, N, EMAIL, VERSION) to Contact fields.
-pub fn parse_vcard_str(s: &str, file: &Path) -> Result<Vec<Contact>> {
+pub fn parse_vcard_str(s: &str, file: &Path, config: &ParserConfig) -> Result<Vec<Contact>> {
     let lines = unfold_lines(s);
     let mut contacts = Vec::new();
     let mut current_card_lines = Vec::new();
@@ -77,7 +106,7 @@ pub fn parse_vcard_str(s: &str, file: &Path) -> Result<Vec<Contact>> {
             current_card_lines.push(line.to_string());
 
             if !current_card_lines.is_empty() {
-                let contact = parse_single_vcard(&current_card_lines, file, card_index)?;
+                let contact = parse_single_vcard(&current_card_lines, file, card_index, config)?;
                 contacts.push(contact);
                 card_index += 1;
             }
@@ -91,7 +120,7 @@ pub fn parse_vcard_str(s: &str, file: &Path) -> Result<Vec<Contact>> {
 
     // Handle case where END:VCARD is missing (malformed)
     if !current_card_lines.is_empty() {
-        let contact = parse_single_vcard(&current_card_lines, file, card_index)?;
+        let contact = parse_single_vcard(&current_card_lines, file, card_index, config)?;
         contacts.push(contact);
     }
 
@@ -99,7 +128,12 @@ pub fn parse_vcard_str(s: &str, file: &Path) -> Result<Vec<Contact>> {
 }
 
 /// Parse a single VCard from lines between BEGIN:VCARD and END:VCARD
-fn parse_single_vcard(lines: &[String], file: &Path, card_index: usize) -> Result<Contact> {
+fn parse_single_vcard(
+    lines: &[String],
+    file: &Path,
+    card_index: usize,
+    config: &ParserConfig,
+) -> Result<Contact> {
     let mut identity = ContactIdentity::default();
     let mut communications = Communications::default();
     let mut metadata = ContactMetadata::default();
@@ -137,11 +171,27 @@ fn parse_single_vcard(lines: &[String], file: &Path, card_index: usize) -> Resul
                     }
                 }
             }
-            Err(_) => {
-                // Record parse warning but continue processing
-                metadata
-                    .parse_warnings
-                    .push(format!("Failed to parse property line: {}", line));
+            Err(parse_error) => {
+                // Handle malformed property according to policy
+                match config.malformed {
+                    MalformedPolicy::Skip => {
+                        // Skip silently, no warning recorded
+                    }
+                    MalformedPolicy::Warn => {
+                        // Record warning and continue
+                        metadata
+                            .parse_warnings
+                            .push(format!("Failed to parse property line: {}", line));
+                    }
+                    MalformedPolicy::Error => {
+                        // Return error immediately
+                        return Err(CcdrError::Parse {
+                            file: file.to_path_buf(),
+                            message: format!("Malformed property line: {}", line),
+                            source: Some(Box::new(parse_error)),
+                        });
+                    }
+                }
             }
         }
     }
@@ -362,7 +412,8 @@ EMAIL;TYPE=WORK:john.doe@example.com
 END:VCARD"#;
 
         let file = Path::new("test.vcf");
-        let contacts = parse_vcard_str(vcard_str, file).unwrap();
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
 
         assert_eq!(contacts.len(), 1);
 
@@ -399,7 +450,8 @@ EMAIL;TYPE=HOME:jane@example.com
 END:VCARD"#;
 
         let file = Path::new("test.vcf");
-        let contacts = parse_vcard_str(vcard_str, file).unwrap();
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
 
         assert_eq!(contacts.len(), 2);
 
@@ -495,7 +547,8 @@ EMAIL;TYPE=WORK;PREF=1:john.doe.with.very.long.name@
 END:VCARD"#;
 
         let file = Path::new("test.vcf");
-        let contacts = parse_vcard_str(vcard_str, file).unwrap();
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
 
         assert_eq!(contacts.len(), 1);
         let contact = &contacts[0];
@@ -521,7 +574,8 @@ EMAIL:john@example.com
 END:VCARD"#;
 
         let file = Path::new("test.vcf");
-        let contacts = parse_vcard_str(vcard_str, file).unwrap();
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
 
         assert_eq!(contacts.len(), 1);
         let contact = &contacts[0];
@@ -543,7 +597,8 @@ FN:John Doe
 EMAIL:john@example.com"#; // Missing END:VCARD
 
         let file = Path::new("test.vcf");
-        let contacts = parse_vcard_str(vcard_str, file).unwrap();
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
 
         assert_eq!(contacts.len(), 1);
         let contact = &contacts[0];
@@ -569,5 +624,107 @@ EMAIL:john@example.com"#; // Missing END:VCARD
 
         let parts = build_contact_id_parts(&identity, &communications);
         assert_eq!(parts, vec!["John Doe", "john@example.com"]);
+    }
+
+    #[test]
+    fn test_malformed_policy_skip() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+MALFORMED_LINE_WITHOUT_COLON
+EMAIL:john@example.com
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig {
+            strict_mode: false,
+            malformed: MalformedPolicy::Skip,
+        };
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        let contact = &contacts[0];
+
+        // Should have parsed the valid properties
+        assert_eq!(contact.identity.full_name, Some("John Doe".to_string()));
+        assert_eq!(contact.communications.emails.len(), 1);
+
+        // Should NOT have recorded any warnings (Skip policy)
+        assert_eq!(contact.metadata.parse_warnings.len(), 0);
+    }
+
+    #[test]
+    fn test_malformed_policy_warn() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+MALFORMED_LINE_WITHOUT_COLON
+EMAIL:john@example.com
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig {
+            strict_mode: false,
+            malformed: MalformedPolicy::Warn,
+        };
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        let contact = &contacts[0];
+
+        // Should have parsed the valid properties
+        assert_eq!(contact.identity.full_name, Some("John Doe".to_string()));
+        assert_eq!(contact.communications.emails.len(), 1);
+
+        // Should have recorded a warning (Warn policy)
+        assert_eq!(contact.metadata.parse_warnings.len(), 1);
+        assert!(contact.metadata.parse_warnings[0].contains("MALFORMED_LINE_WITHOUT_COLON"));
+    }
+
+    #[test]
+    fn test_malformed_policy_error() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+MALFORMED_LINE_WITHOUT_COLON
+EMAIL:john@example.com
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig {
+            strict_mode: false,
+            malformed: MalformedPolicy::Error,
+        };
+        let result = parse_vcard_str(vcard_str, file, &config);
+
+        // Should return error immediately when malformed property encountered
+        assert!(result.is_err());
+
+        if let Err(CcdrError::Parse { message, .. }) = result {
+            assert!(message.contains("MALFORMED_LINE_WITHOUT_COLON"));
+        } else {
+            panic!("Expected CcdrError::Parse, got different error type");
+        }
+    }
+
+    #[test]
+    fn test_parser_config_default() {
+        let config = ParserConfig::default();
+        assert_eq!(config.strict_mode, false);
+        assert_eq!(config.malformed, MalformedPolicy::Warn);
+    }
+
+    #[test]
+    fn test_malformed_policy_debug() {
+        let policies = [
+            MalformedPolicy::Skip,
+            MalformedPolicy::Warn,
+            MalformedPolicy::Error,
+        ];
+
+        for policy in policies.iter() {
+            let debug_str = format!("{:?}", policy);
+            assert!(!debug_str.is_empty());
+        }
     }
 }
