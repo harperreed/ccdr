@@ -702,7 +702,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 20 — Rule: Duplicate contacts (exact/structural)
+### Prompt 20 — Rule: Duplicate contacts (exact/structural) ✅ COMPLETED
 
 ```text
 Create `src/detector/rules/duplicates.rs`.
