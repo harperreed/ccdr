@@ -22,10 +22,8 @@ pub enum MalformedPolicy {
 }
 
 /// Parser configuration for VCard parsing behavior
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, PartialEq, Eq)]
 pub struct ParserConfig {
-    /// Enable strict parsing mode
-    pub strict_mode: bool,
     /// Policy for handling malformed properties
     pub malformed: MalformedPolicy,
 }
@@ -33,7 +31,6 @@ pub struct ParserConfig {
 impl Default for ParserConfig {
     fn default() -> Self {
         Self {
-            strict_mode: false,
             malformed: MalformedPolicy::Warn,
         }
     }
@@ -181,7 +178,7 @@ fn parse_single_vcard(
                         // Record warning and continue
                         metadata
                             .parse_warnings
-                            .push(format!("Failed to parse property line: {}", line));
+                            .push(format!("Malformed property line: {}", line));
                     }
                     MalformedPolicy::Error => {
                         // Return error immediately
@@ -637,7 +634,6 @@ END:VCARD"#;
 
         let file = Path::new("test.vcf");
         let config = ParserConfig {
-            strict_mode: false,
             malformed: MalformedPolicy::Skip,
         };
         let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
@@ -664,7 +660,6 @@ END:VCARD"#;
 
         let file = Path::new("test.vcf");
         let config = ParserConfig {
-            strict_mode: false,
             malformed: MalformedPolicy::Warn,
         };
         let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
@@ -692,7 +687,6 @@ END:VCARD"#;
 
         let file = Path::new("test.vcf");
         let config = ParserConfig {
-            strict_mode: false,
             malformed: MalformedPolicy::Error,
         };
         let result = parse_vcard_str(vcard_str, file, &config);
@@ -710,8 +704,51 @@ END:VCARD"#;
     #[test]
     fn test_parser_config_default() {
         let config = ParserConfig::default();
-        assert_eq!(config.strict_mode, false);
         assert_eq!(config.malformed, MalformedPolicy::Warn);
+    }
+
+    #[test]
+    fn test_parser_config_equality() {
+        let config1 = ParserConfig {
+            malformed: MalformedPolicy::Skip,
+        };
+        let config2 = ParserConfig {
+            malformed: MalformedPolicy::Skip,
+        };
+        let config3 = ParserConfig {
+            malformed: MalformedPolicy::Warn,
+        };
+
+        assert_eq!(config1, config2);
+        assert_ne!(config1, config3);
+    }
+
+    #[test]
+    fn test_malformed_policy_skip_property_count() {
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+MALFORMED_LINE_WITHOUT_COLON
+EMAIL:john@example.com
+ANOTHER_MALFORMED_LINE
+N:Doe;John;;;
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig {
+            malformed: MalformedPolicy::Skip,
+        };
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        let contact = &contacts[0];
+
+        // Should only count successfully parsed properties (VERSION, FN, EMAIL, N)
+        // Malformed properties should not be counted
+        assert_eq!(contact.metadata.property_count, 4);
+
+        // No warnings recorded with Skip policy
+        assert_eq!(contact.metadata.parse_warnings.len(), 0);
     }
 
     #[test]
