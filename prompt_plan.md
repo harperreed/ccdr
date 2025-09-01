@@ -484,7 +484,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 9 — Parser: line unfolding
+### Prompt 9 — Parser: line unfolding ✅ COMPLETED
 
 ```text
 Create `src/parser/mod.rs` and `src/parser/vcard.rs`.
