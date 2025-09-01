@@ -36,15 +36,27 @@ impl Default for ParserConfig {
     }
 }
 
-/// Unfold VCard lines according to RFC 6350 rules
+/// Represents an unfolded line with its original raw line range
+#[derive(Debug, Clone)]
+pub struct UnfoldedLine {
+    pub content: String,
+    pub raw_line_start: usize,
+    pub raw_line_end: usize,
+}
+
+/// Unfold VCard lines according to RFC 6350, tracking original line ranges
 ///
 /// Lines that start with a space (SP) or tab (TAB) character are continuations
 /// of the previous line. The leading whitespace is removed when unfolding.
 ///
+/// Returns both the unfolded content and the range of raw lines (0-indexed)
+/// that each unfolded line spans.
+///
 /// Handles both CRLF (Windows) and LF (Unix) line endings.
-pub fn unfold_lines(input: &str) -> Vec<String> {
+pub fn unfold_lines_with_ranges(input: &str) -> Vec<UnfoldedLine> {
     let mut result = Vec::new();
     let mut current_line = String::new();
+    let mut current_start_line: Option<usize> = None;
 
     // Split by lines, handling both CRLF and LF
     let lines: Vec<&str> = if input.contains("\r\n") {
@@ -53,7 +65,7 @@ pub fn unfold_lines(input: &str) -> Vec<String> {
         input.split('\n').collect()
     };
 
-    for line in lines {
+    for (line_index, line) in lines.iter().enumerate() {
         if line.starts_with(' ') || line.starts_with('\t') {
             // Continuation line - remove leading whitespace and append
             if let Some(stripped) = line.strip_prefix(' ') {
@@ -61,58 +73,66 @@ pub fn unfold_lines(input: &str) -> Vec<String> {
             } else if let Some(stripped) = line.strip_prefix('\t') {
                 current_line.push_str(stripped);
             }
+            // Note: we don't update current_start_line here - it stays at the first line
         } else {
             // New logical line
             if !current_line.is_empty() {
-                result.push(current_line.clone());
+                if let Some(start) = current_start_line {
+                    result.push(UnfoldedLine {
+                        content: current_line.clone(),
+                        raw_line_start: start,
+                        raw_line_end: line_index.saturating_sub(1),
+                    });
+                }
             }
             current_line = line.to_string();
+            current_start_line = Some(line_index);
         }
     }
 
     // Don't forget the last line
     if !current_line.is_empty() {
-        result.push(current_line);
+        if let Some(start) = current_start_line {
+            result.push(UnfoldedLine {
+                content: current_line,
+                raw_line_start: start,
+                raw_line_end: lines.len().saturating_sub(1),
+            });
+        }
     }
 
     result
+}
+
+/// Legacy unfold function for backward compatibility
+///
+/// Unfold VCard lines according to RFC 6350 rules
+///
+/// Lines that start with a space (SP) or tab (TAB) character are continuations
+/// of the previous line. The leading whitespace is removed when unfolding.
+///
+/// Handles both CRLF (Windows) and LF (Unix) line endings.
+pub fn unfold_lines(input: &str) -> Vec<String> {
+    unfold_lines_with_ranges(input)
+        .into_iter()
+        .map(|unfolded| unfolded.content)
+        .collect()
 }
 
 /// Parse a VCard string into Contact objects
 ///
 /// Processes unfolded VCard content by detecting BEGIN:VCARD/END:VCARD blocks
 /// and mapping properties (FN, N, EMAIL, VERSION) to Contact fields.
+/// Tracks original line ranges for each contact.
 pub fn parse_vcard_str(s: &str, file: &Path, config: &ParserConfig) -> Result<Vec<Contact>> {
-    // Split by lines to track raw line numbers before unfolding
-    let raw_lines: Vec<&str> = if s.contains("\r\n") {
-        s.split("\r\n").collect()
-    } else {
-        s.split('\n').collect()
-    };
-
-    let lines = unfold_lines(s);
+    let unfolded_lines = unfold_lines_with_ranges(s);
     let mut contacts = Vec::new();
     let mut current_card_lines = Vec::new();
+    let mut current_card_ranges = Vec::new();
     let mut card_index = 0;
-    let mut card_start_line: Option<usize> = None;
-    let mut raw_line_index = 0;
 
-    for line in lines {
-        // Find approximate raw line index for this unfolded line
-        // This is a simple heuristic - we advance raw_line_index when we see content
-        while raw_line_index < raw_lines.len()
-            && (raw_lines[raw_line_index].trim().is_empty()
-                || !line.starts_with(
-                    raw_lines[raw_line_index]
-                        .split_whitespace()
-                        .next()
-                        .unwrap_or(""),
-                ))
-        {
-            raw_line_index += 1;
-        }
-
-        let line = line.trim();
+    for unfolded_line in unfolded_lines {
+        let line = unfolded_line.content.trim();
         if line.is_empty() {
             continue;
         }
@@ -120,32 +140,48 @@ pub fn parse_vcard_str(s: &str, file: &Path, config: &ParserConfig) -> Result<Ve
         if line.eq_ignore_ascii_case("BEGIN:VCARD") {
             // Start of new card
             current_card_lines.clear();
+            current_card_ranges.clear();
             current_card_lines.push(line.to_string());
-            card_start_line = Some(raw_line_index);
+            current_card_ranges.push((unfolded_line.raw_line_start, unfolded_line.raw_line_end));
         } else if line.eq_ignore_ascii_case("END:VCARD") {
             // End of card - parse it
             current_card_lines.push(line.to_string());
+            current_card_ranges.push((unfolded_line.raw_line_start, unfolded_line.raw_line_end));
 
             if !current_card_lines.is_empty() {
-                let line_range = card_start_line.map(|start| (start, raw_line_index));
+                // Calculate overall line range for the entire card
+                let line_range = if !current_card_ranges.is_empty() {
+                    let start = current_card_ranges.first().unwrap().0;
+                    let end = current_card_ranges.last().unwrap().1;
+                    Some((start, end))
+                } else {
+                    None
+                };
+
                 let contact =
                     parse_single_vcard(&current_card_lines, file, card_index, config, line_range)?;
                 contacts.push(contact);
                 card_index += 1;
             }
             current_card_lines.clear();
-            card_start_line = None;
+            current_card_ranges.clear();
         } else if !current_card_lines.is_empty() {
             // Property line inside a card
             current_card_lines.push(line.to_string());
+            current_card_ranges.push((unfolded_line.raw_line_start, unfolded_line.raw_line_end));
         }
-
-        raw_line_index += 1;
     }
 
     // Handle case where END:VCARD is missing (malformed)
     if !current_card_lines.is_empty() {
-        let line_range = card_start_line.map(|start| (start, raw_line_index.saturating_sub(1)));
+        let line_range = if !current_card_ranges.is_empty() {
+            let start = current_card_ranges.first().unwrap().0;
+            let end = current_card_ranges.last().unwrap().1;
+            Some((start, end))
+        } else {
+            None
+        };
+
         let contact =
             parse_single_vcard(&current_card_lines, file, card_index, config, line_range)?;
         contacts.push(contact);
@@ -392,6 +428,61 @@ mod tests {
             result,
             vec!["EMAIL:john@example.com", "NOTE:Line oneLine two with tab"]
         );
+    }
+
+    #[test]
+    fn test_unfold_lines_with_ranges_simple() {
+        let input = "LINE1\nLINE2\nLINE3";
+        let result = unfold_lines_with_ranges(input);
+
+        assert_eq!(result.len(), 3);
+        assert_eq!(result[0].content, "LINE1");
+        assert_eq!(result[0].raw_line_start, 0);
+        assert_eq!(result[0].raw_line_end, 0);
+
+        assert_eq!(result[1].content, "LINE2");
+        assert_eq!(result[1].raw_line_start, 1);
+        assert_eq!(result[1].raw_line_end, 1);
+
+        assert_eq!(result[2].content, "LINE3");
+        assert_eq!(result[2].raw_line_start, 2);
+        assert_eq!(result[2].raw_line_end, 2);
+    }
+
+    #[test]
+    fn test_unfold_lines_with_ranges_folded() {
+        let input = "LONG_LINE\n CONTINUED\n\tALSO_CONTINUED\nNEXT_LINE";
+        let result = unfold_lines_with_ranges(input);
+
+        assert_eq!(result.len(), 2);
+
+        // First line spans from line 0 to 2 (folded across 3 raw lines)
+        assert_eq!(result[0].content, "LONG_LINECONTINUEDALSO_CONTINUED");
+        assert_eq!(result[0].raw_line_start, 0);
+        assert_eq!(result[0].raw_line_end, 2);
+
+        // Second line is just line 3
+        assert_eq!(result[1].content, "NEXT_LINE");
+        assert_eq!(result[1].raw_line_start, 3);
+        assert_eq!(result[1].raw_line_end, 3);
+    }
+
+    #[test]
+    fn test_unfold_lines_with_ranges_crlf() {
+        let input = "LINE1\r\n CONTINUED\r\nLINE3";
+        let result = unfold_lines_with_ranges(input);
+
+        assert_eq!(result.len(), 2);
+
+        // First line spans lines 0-1 (folded)
+        assert_eq!(result[0].content, "LINE1CONTINUED");
+        assert_eq!(result[0].raw_line_start, 0);
+        assert_eq!(result[0].raw_line_end, 1);
+
+        // Second line is just line 2
+        assert_eq!(result[1].content, "LINE3");
+        assert_eq!(result[1].raw_line_start, 2);
+        assert_eq!(result[1].raw_line_end, 2);
     }
 
     #[test]
@@ -886,5 +977,41 @@ FN:John Doe"#; // Missing END:VCARD
 
         assert_eq!(start, 0); // Should start at BEGIN:VCARD
         assert!(start <= end); // End should be valid even without END:VCARD
+    }
+
+    #[test]
+    fn test_line_ranges_with_folded_lines() {
+        // Test that line ranges are correctly tracked when properties are folded
+        let vcard_str = r#"BEGIN:VCARD
+VERSION:3.0
+FN:John Doe
+EMAIL:john.doe.with.very.long.address@example
+ .company.com
+NOTE:This is a long note that
+ spans multiple lines and should
+ be unfolded correctly
+END:VCARD"#;
+
+        let file = Path::new("test.vcf");
+        let config = ParserConfig::default();
+        let contacts = parse_vcard_str(vcard_str, file, &config).unwrap();
+
+        assert_eq!(contacts.len(), 1);
+        let contact = &contacts[0];
+        assert_eq!(contact.source.card_index, 0);
+
+        assert!(contact.source.line_range.is_some());
+        let (start, end) = contact.source.line_range.unwrap();
+
+        // Should span from BEGIN:VCARD (line 0) to END:VCARD (line 8)
+        assert_eq!(start, 0);
+        assert_eq!(end, 8);
+
+        // Verify that the email was properly unfolded
+        assert_eq!(contact.communications.emails.len(), 1);
+        assert_eq!(
+            contact.communications.emails[0].value,
+            "john.doe.with.very.long.address@example.company.com"
+        );
     }
 }
