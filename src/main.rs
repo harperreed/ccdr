@@ -7,7 +7,8 @@ use ccdr::cli;
 use clap::Parser;
 use tracing_subscriber::{fmt, EnvFilter};
 
-fn main() {
+#[tokio::main]
+async fn main() {
     let cli = cli::Cli::parse();
 
     // Map verbosity and quiet flags to appropriate tracing level
@@ -23,6 +24,7 @@ fn main() {
 
     // Initialize tracing subscriber with proper color and level support
     let subscriber = fmt()
+        .with_writer(std::io::stderr) // Write logs to stderr, not stdout
         .with_ansi(!cli.no_color)
         .with_env_filter(
             EnvFilter::try_from_default_env().unwrap_or_else(|_| EnvFilter::new(log_level)),
@@ -33,7 +35,7 @@ fn main() {
 
     tracing::debug!("ccdr starting up");
 
-    let exit_code = match cli::run(cli) {
+    let exit_code = match cli::run(cli).await {
         Ok(code) => code,
         Err(e) => {
             eprintln!("Error: {}", e);

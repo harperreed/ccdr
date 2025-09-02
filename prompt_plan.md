@@ -767,7 +767,7 @@ Acceptance: compiles.
 
 ---
 
-### Prompt 24 — Wire `scan` end-to-end (sequential)
+### Prompt 24 — Wire `scan` end-to-end (sequential) ✅ COMPLETED
 
 ```text
 Modify `src/cli.rs` and add `src/bin/scan.rs` (or inside main):
