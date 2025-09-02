@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2ece12af357de337b8ca6b55ff52aee7
+item1.EMAIL;TYPE=INTERNET:andrew.billingsley@venmo.com
+FN:Andrew Billingsley
+N:Billingsley;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

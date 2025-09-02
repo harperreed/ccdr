@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bf90222173385da0e349a6a377192aa6
+item1.EMAIL;TYPE=INTERNET:MAIL@dirkchristoph.com
+FN:Dirk Christoph
+N:Christoph;Dirk;;;
+item1.X-ABLABEL:
+END:VCARD

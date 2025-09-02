@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:09c05f530953cf9be87d37312725d702
+item1.EMAIL;TYPE=INTERNET:peter@moonlite.ai
+FN:Peter Ricca
+N:Ricca;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

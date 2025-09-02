@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5ca47698f93439427543b2a2f3be3884
+item1.EMAIL;TYPE=INTERNET:patrick@newrelic.com
+FN:Patrick Moran
+N:Moran;Patrick;;;
+item1.X-ABLABEL:
+END:VCARD

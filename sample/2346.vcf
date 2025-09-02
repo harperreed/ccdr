@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:78f777ebe3508e9043c09cedcc0943c3
+item1.EMAIL;TYPE=INTERNET:dwk_nestlabsarchive.com@nestlabsarchive.com.c-02r
+ ki400.appstempdomain.goog
+item2.EMAIL;TYPE=INTERNET:dwk@nestlabs.com
+item3.EMAIL;TYPE=INTERNET:dwk@nestlabsarchive.com
+FN:David W. Keith
+N:Keith;David;W.;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+item3.X-ABLABEL:Obsolete
+END:VCARD

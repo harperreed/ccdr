@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4649cd906682ea17956b26085e33e42e
+item1.EMAIL;TYPE=INTERNET:josh@chartbeat.com
+FN:Josh Schwartz
+N:Schwartz;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

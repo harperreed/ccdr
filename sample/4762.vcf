@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6475fb47fc5e34fb378eb4085ce3cec3
+item1.EMAIL;TYPE=INTERNET:kordless@loggly.com
+item2.EMAIL;TYPE=INTERNET:kord@loggly.com
+FN:Kord Campbell
+N:Campbell;Kord;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

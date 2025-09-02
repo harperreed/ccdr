@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b7a61509858f84c189faef79fbe0deb3
+item1.EMAIL;TYPE=INTERNET:henry.cooke@bbc.co.uk
+FN:Henry Cooke
+N:Cooke;Henry;;;
+item1.X-ABLABEL:
+END:VCARD

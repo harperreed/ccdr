@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4e9ac24ccf86456d7cf58f52c22569d8
+item1.EMAIL;TYPE=INTERNET:chris@flatterline.com
+FN:Chris Chandler
+N:Chandler;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

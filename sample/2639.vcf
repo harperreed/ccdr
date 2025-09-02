@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b344f693426de2865dc18253a753ca29
+item1.EMAIL;TYPE=INTERNET:felten@cs.princeton.edu
+FN:Edward W. Felten
+N:Felten;Edward;W.;;
+item1.X-ABLABEL:
+END:VCARD

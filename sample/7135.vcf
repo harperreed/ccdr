@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:896641637db14ed660cb35b9771090b5
+item1.EMAIL;TYPE=INTERNET:robert@tercek.com
+FN:Robert Tercek
+N:Tercek;Robert;;;
+item1.X-ABLABEL:
+END:VCARD

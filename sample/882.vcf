@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ac1e64c399cd5819c2f112458373a8de
+item1.EMAIL;TYPE=INTERNET:andykroll@gmail.com
+item2.EMAIL;TYPE=INTERNET:akroll@motherjones.com
+FN:Andy Kroll
+N:Kroll;Andy;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

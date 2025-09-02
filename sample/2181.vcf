@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5bc3630f70ee0ff896572534f2a6b506
+item1.EMAIL;TYPE=INTERNET:dbennett@lettuce.com
+FN:Daniel Bennett
+N:Bennett;Daniel;;;
+item1.X-ABLABEL:
+END:VCARD

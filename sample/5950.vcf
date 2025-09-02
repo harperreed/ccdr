@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:42414acb063df6e15a36293f7f5c5563
+item1.EMAIL;TYPE=INTERNET:natashab@moo.com
+FN:Natasha Berthiaume
+N:Berthiaume;Natasha;;;
+item1.X-ABLABEL:
+END:VCARD

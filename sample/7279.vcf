@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f99efa946af6ddd4156cc9ddb72bd638
+item1.EMAIL;TYPE=INTERNET:ryland-a9a8@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:ryland-7ecq@reply.artsy.net
+FN:Ryland Behrens
+N:Behrens;Ryland;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

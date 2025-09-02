@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:65b46e75c8f393617416f64a5ac418e0
+item1.EMAIL;TYPE=INTERNET:per@hypothesis.fyi
+FN:Per Gylfe
+N:Gylfe;Per;;;
+item1.X-ABLABEL:
+END:VCARD

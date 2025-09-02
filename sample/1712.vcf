@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:42cb62e2dbed9023ee2b87ed39971bfe
+item1.EMAIL;TYPE=INTERNET:charliemeyers@gmail.com
+FN:Charlie Meyers
+N:Meyers;Charlie;;;
+item1.X-ABLABEL:
+END:VCARD

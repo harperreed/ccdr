@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9dd59d5d61e9abeda988eebad2223383
+item1.EMAIL;TYPE=INTERNET:ecfa-7kf7@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:ecfa-3s7u@reply.artsy.net
+FN:Ethan Cohen Fine Art
+N:Art;Ethan;Cohen Fine;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

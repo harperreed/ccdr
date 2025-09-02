@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ec06d86705d67d9df4288e3434588cbd
+item1.EMAIL;TYPE=INTERNET:deleteme@abine.com
+FN:DeleteMe
+N:;DeleteMe;;;
+item1.X-ABLABEL:
+END:VCARD

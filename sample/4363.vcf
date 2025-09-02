@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:77e72d3852dd19413861c084a685bf2c
+item1.EMAIL;TYPE=INTERNET:josh@unterman.net
+FN:Josh Unterman
+N:Unterman;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

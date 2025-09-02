@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2afda82328e26026d806e826620f552b
+item1.EMAIL;TYPE=INTERNET:registration@ted.com
+FN:TED Registration Team
+N:Team;TED;Registration;;
+item1.X-ABLABEL:
+END:VCARD

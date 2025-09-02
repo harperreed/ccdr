@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1b3221027d77e6bbd00450fda3c7a9a0
+item1.EMAIL;TYPE=INTERNET:alex.niemczewski@gmail.com
+FN:Alex Niemczewski
+N:Niemczewski;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

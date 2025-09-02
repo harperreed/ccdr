@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:56c73a7c5fe5dc6a91eb5de2aa598bc5
+item1.EMAIL;TYPE=INTERNET:hey@mashape.com
+item2.EMAIL;TYPE=INTERNET:office@konghq.com
+item3.EMAIL;TYPE=INTERNET:office@mashape.com
+FN:Mashape
+N:;Mashape;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

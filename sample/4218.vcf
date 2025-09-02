@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:77e00c5495776f1472f9f50f729d3698
+item1.EMAIL;TYPE=INTERNET:john@nextsteptestprep.com
+EMAIL;TYPE=INTERNET,HOME:john.rood@gmail.com
+FN:John Rood
+N:Rood;John;;;
+item1.X-ABLABEL:
+END:VCARD

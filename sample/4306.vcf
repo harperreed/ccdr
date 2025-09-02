@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f5a071e9117e0f7cb863167d6a5d9c64
+item1.EMAIL;TYPE=INTERNET:jonathan@colorjar.com
+FN:Jonathan Webster
+N:Webster;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

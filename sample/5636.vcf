@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e73caea934b77dfea243a4fcde53c185
+item1.EMAIL;TYPE=INTERNET:mike@rageon.com
+FN:Michael Krilivsky
+N:Krilivsky;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

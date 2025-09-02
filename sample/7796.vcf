@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3b686fd5454fa257b5a4c80cba569e53
+item1.EMAIL;TYPE=INTERNET:tessaro@cs.washington.edu
+FN:Stefano Tessaro
+N:Tessaro;Stefano;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:24e7210cb59d0868b9890b985ee8fb6b
+item1.EMAIL;TYPE=INTERNET:pierre.henrichs@sohohouse.com
+FN:Pierre Henrichs
+N:Henrichs;Pierre;;;
+item1.X-ABLABEL:
+END:VCARD

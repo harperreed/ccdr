@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:36c5e9b8f70676d7ab897f887008eec0
+item1.EMAIL;TYPE=INTERNET:ayana@privilgd.com
+item2.EMAIL;TYPE=INTERNET:hello@privilgd.com
+FN:Ayana Miller
+N:Miller;Ayana;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

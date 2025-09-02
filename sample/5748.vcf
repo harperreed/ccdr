@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:951f8e54a951cfb3632bb40ffd4da77c
+item1.EMAIL;TYPE=INTERNET:mike@quasidea.com
+item2.EMAIL;TYPE=INTERNET:mike@michaelho.com
+FN:Mike Ho
+N:Ho;Mike;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

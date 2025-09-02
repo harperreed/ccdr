@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:10d516938d75adc74aba09e102e2fba3
+item1.EMAIL;TYPE=INTERNET:brian@coinbase.com
+FN:Brian Armstrong
+N:Armstrong;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

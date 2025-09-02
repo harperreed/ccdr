@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0bd27435617a6db14a55b1ff9f034542
+item1.EMAIL;TYPE=INTERNET:ben@betaworks.com
+FN:Ben Scheim
+N:Scheim;Ben;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ae56d509542b1fec2440ccbf875b6b8b
+item1.EMAIL;TYPE=INTERNET:tan@aentib.com
+FN:Jane Tan
+N:Tan;Jane;;;
+item1.X-ABLABEL:
+END:VCARD

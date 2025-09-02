@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1e29035c48173012b6971e9caa8ae296
+item1.EMAIL;TYPE=INTERNET:hobart@gmail.com
+FN:Jon Bailey
+N:Bailey;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

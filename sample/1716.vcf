@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b492d88accf39f4568d5f2e23e9f97e4
+item1.EMAIL;TYPE=INTERNET:cw@numerousapp.com
+item2.EMAIL;TYPE=INTERNET:charlie.wood@spanning.com
+FN:Charlie Wood
+N:Wood;Charlie;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

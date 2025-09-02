@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5e89dbbe21fb06132a883e5337b7a8b3
+item1.EMAIL;TYPE=INTERNET:honor.jones@nytimes.com
+FN:Honor Jones
+N:Jones;Honor;;;
+item1.X-ABLABEL:
+END:VCARD

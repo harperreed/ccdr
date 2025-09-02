@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:709613675e98df0b81a3bf905f6afbad
+item1.EMAIL;TYPE=INTERNET:hello@tempo.ai
+FN:Tempo Team
+N:Team;Tempo;;;
+item1.X-ABLABEL:
+END:VCARD

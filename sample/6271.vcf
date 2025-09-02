@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9ed27814291feb473ae7ca86001868c0
+item1.EMAIL;TYPE=INTERNET:patrick.mulford@theaudience.com
+item2.EMAIL;TYPE=INTERNET:patrick@silvertail.co.uk
+FN:Patrick Mulford
+N:Mulford;Patrick;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

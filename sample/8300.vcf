@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:db6c140f29afbfcd6846c2f64b1d13e3
+item1.EMAIL;TYPE=INTERNET:tomcdahl@gmail.com
+FN:Tom Dahl
+N:Dahl;Tom;;;
+item1.X-ABLABEL:
+END:VCARD

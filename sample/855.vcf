@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4d57de3db0fca3bf49f4fdda60937ad7
+item1.EMAIL;TYPE=INTERNET:MartinA@dnc.org
+FN:Martin
+N:Martin;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

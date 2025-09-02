@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:47b7b46d489f89bf2d5ba4150d39dbf2
+item1.EMAIL;TYPE=INTERNET:cjones@capitolworks.com
+FN:Chris jones
+N:jones;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

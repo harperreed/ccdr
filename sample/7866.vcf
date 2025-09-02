@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c4cf552e2c3899ea61bde12fc5c26cf6
+item1.EMAIL;TYPE=INTERNET:swalter@google.com
+FN:Steven Walter
+N:Walter;Steven;;;
+item1.X-ABLABEL:
+END:VCARD

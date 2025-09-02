@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:80fabd8d302a59ecdc2c28732bb18b37
+item1.EMAIL;TYPE=INTERNET:info@startupschool.org
+FN:startup school
+N:school;startup;;;
+item1.X-ABLABEL:
+END:VCARD

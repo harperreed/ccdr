@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:be4e8b73387235c3f09487ac82113398
+item1.EMAIL;TYPE=INTERNET:news@bitwage.com
+FN:Bitwage News
+N:News;Bitwage;;;
+item1.X-ABLABEL:
+END:VCARD

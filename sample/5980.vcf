@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5dd23b5776b13bc6a4e9cf02addb9323
+item1.EMAIL;TYPE=INTERNET:neal.sales@techstars.com
+FN:Neal Sales
+N:Sales;Neal;;;
+item1.X-ABLABEL:
+END:VCARD

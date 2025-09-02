@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1b24ff55d815a748f078de8f1be852cb
+item1.EMAIL;TYPE=INTERNET:chris@granola.so
+FN:Chris Pedregal
+N:Pedregal;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

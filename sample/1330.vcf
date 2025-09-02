@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:51168de1815d9839176a34060ced88ef
+item1.EMAIL;TYPE=INTERNET:bob@mnemonichq.com
+FN:Bob Cowherd
+N:Cowherd;Bob;;;
+item1.X-ABLABEL:
+END:VCARD

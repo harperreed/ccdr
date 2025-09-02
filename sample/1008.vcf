@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:303bcfa654f99144a7ccd07b013ecff6
+item1.EMAIL;TYPE=INTERNET:ari.buchalter@intersection.com
+FN:Ari Buchalter
+N:Buchalter;Ari;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1a6eed1fe564cd0b42c77c6d6ab2a720
+item1.EMAIL;TYPE=INTERNET:sablin-deactivated@keepersecurity.com
+item2.EMAIL;TYPE=INTERNET:sablin@keepersecurity.com
+FN:Scott Ablin
+N:Ablin;Scott;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

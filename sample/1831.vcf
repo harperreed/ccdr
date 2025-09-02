@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:746a0da85f5b2bad623e91bf0ddcbeb2
+item1.EMAIL;TYPE=INTERNET:chris@aubert.ca
+FN:Christian Aubert
+N:Aubert;Christian;;;
+item1.X-ABLABEL:
+END:VCARD

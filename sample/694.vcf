@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8accd75a8eb376411b9d6fa7b6dd6876
+item1.EMAIL;TYPE=INTERNET:alice.from.billguard@billguard-2.mail.intercom.io
+FN:Alice from BillGuard
+N:BillGuard;Alice;from;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c2a3d102e7a09a1ff8805985c61395e6
+item1.EMAIL;TYPE=INTERNET:info@schiit.com
+FN:Schiit Audio
+N:Audio;Schiit;;;
+item1.X-ABLABEL:
+END:VCARD

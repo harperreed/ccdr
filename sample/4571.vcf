@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:29d0eff0771c60d1eb1fd1006d68d373
+item1.EMAIL;TYPE=INTERNET:kyu@oreilly.com
+FN:Kathy Yu
+N:Yu;Kathy;;;
+item1.X-ABLABEL:
+END:VCARD

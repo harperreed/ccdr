@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f9bbac85a6bc84f0342eb9c1477e5f09
+item1.EMAIL;TYPE=INTERNET:timchristensen.us@me.com
+FN:Timothy Christensen
+N:Christensen;Timothy;;;
+item1.X-ABLABEL:
+END:VCARD

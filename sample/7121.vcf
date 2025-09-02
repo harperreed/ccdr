@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a8840ecc4fc1ce8a60166d018256a84c
+item1.EMAIL;TYPE=INTERNET:rhart@idmod.org
+FN:Robert Hart
+N:Hart;Robert;;;
+item1.X-ABLABEL:
+END:VCARD

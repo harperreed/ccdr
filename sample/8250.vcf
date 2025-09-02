@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0167c0dcdf0c4b1dc264043c0229eff4
+item1.EMAIL;TYPE=INTERNET:tim@networkinsecurity.com
+FN:Tim Prendergast
+N:Prendergast;Tim;;;
+item1.X-ABLABEL:
+END:VCARD

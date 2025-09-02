@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6e47289a00113df6a451b6c5a4095ec5
+item1.EMAIL;TYPE=INTERNET:tojones@iqt.org
+FN:Jones
+N:Jones;Tommy;;;
+item1.X-ABLABEL:
+END:VCARD

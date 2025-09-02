@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c98164c3145b1da8b84ae9dfb94c8485
+item1.EMAIL;TYPE=INTERNET:alexey@moonlite.ai
+FN:Alexey Stolyar
+N:Stolyar;Alexey;;;
+item1.X-ABLABEL:
+END:VCARD

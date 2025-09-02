@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3b96c5722bc7ea60651c5f3b38dbd0b1
+item1.EMAIL;TYPE=INTERNET:ernst@qey.ai
+FN:Ernst van Biljon
+N:van Biljon;Ernst;;;
+item1.X-ABLABEL:
+END:VCARD

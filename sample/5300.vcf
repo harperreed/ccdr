@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8b0f20627a01083b4c97257905887bda
+item1.EMAIL;TYPE=INTERNET:mark@pelczarski.name
+FN:Mark Pelczarski
+N:Pelczarski;Mark;;;
+item1.X-ABLABEL:
+END:VCARD

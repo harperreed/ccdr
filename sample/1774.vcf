@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0e51d54a45f2135f01babf69344eb85c
+item1.EMAIL;TYPE=INTERNET:chris@iron.io
+FN:Chris Burgess
+N:Burgess;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

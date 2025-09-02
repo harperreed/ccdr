@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f1c34fc0f4b869417bb6a1954c1b4398
+item1.EMAIL;TYPE=INTERNET:nathan@nathanstoll.com
+EMAIL;TYPE=INTERNET,HOME:nathanstoll@gmail.com
+FN:Nathan Stoll
+N:Stoll;Nathan;;;
+item1.X-ABLABEL:
+END:VCARD

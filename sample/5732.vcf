@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d5ac9ee632fbc0bad6be8d4eac12ffbd
+item1.EMAIL;TYPE=INTERNET:barinek@gmail.com
+FN:Mike Barinek
+N:Barinek;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

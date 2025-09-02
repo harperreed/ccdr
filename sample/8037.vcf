@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:da7cdb8e246287dcfd2d41115b1360d7
+item1.EMAIL;TYPE=INTERNET:hello@svbtle.com
+FN:Svbtle
+N:;Svbtle;;;
+item1.X-ABLABEL:
+END:VCARD

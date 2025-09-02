@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:04123a867c8c9134cae3339cabd9e3a1
+item1.EMAIL;TYPE=INTERNET:philip@upstock.app
+item2.EMAIL;TYPE=INTERNET:philip@ordamatic.com
+FN:Philip Fierlinger
+N:Fierlinger;Philip;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

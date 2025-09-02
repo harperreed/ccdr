@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:75d4cab871826a01b8586df193ac2665
+item1.EMAIL;TYPE=INTERNET:andre@ehf.org
+FN:Andre Bate
+N:Bate;Andre;;;
+item1.X-ABLABEL:
+END:VCARD

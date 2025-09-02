@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a857a3b016d7f9282c2131016e734a34
+item1.EMAIL;TYPE=INTERNET:f@ug.ly
+item2.EMAIL;TYPE=INTERNET:me@jasonyanowitz.com
+FN:Jason Yanowitz
+N:Yanowitz;Jason;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

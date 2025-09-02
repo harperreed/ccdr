@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:25bb2f54bdaa582a2eb5ad9df331f88c
+item1.EMAIL;TYPE=INTERNET:michael.schuster@sohohouse.com
+FN:Michael Schuster
+N:Schuster;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

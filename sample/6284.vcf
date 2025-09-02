@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fa9198b575961fee7a5fd50551323a47
+item1.EMAIL;TYPE=INTERNET:patterson-c7sc@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:patterson-9ygc@reply.artsy.net
+item3.EMAIL;TYPE=INTERNET:patterson-aing@reply.artsy.net
+FN:Patterson Wells
+N:Wells;Patterson;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

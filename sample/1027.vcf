@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d01befa86e56ffa3143ff63803f3e534
+item1.EMAIL;TYPE=INTERNET:beta@aro.com
+FN:Aro Mobile Beta
+N:Beta;Aro;Mobile;;
+item1.X-ABLABEL:
+END:VCARD

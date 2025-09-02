@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c3fe2cb4b91eaf7340d338d9957da504
+item1.EMAIL;TYPE=INTERNET:erik@prototypal.com
+item2.EMAIL;TYPE=INTERNET:erik@erikbryn.com
+FN:Erik Bryn
+N:Bryn;Erik;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

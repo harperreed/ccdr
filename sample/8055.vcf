@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f07d91eef23a123cb8962b3f65912a66
+item1.EMAIL;TYPE=INTERNET:szymon@ramp.network
+FN:Szymon Sypniewicz
+N:Sypniewicz;Szymon;;;
+item1.X-ABLABEL:
+END:VCARD

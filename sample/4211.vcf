@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:211cc708ddc1e94fc376f68b5e0f44e3
+item1.EMAIL;TYPE=INTERNET:John.Pantaleo@greeleygov.com
+FN:John Pantaleo
+N:Pantaleo;John;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bd5a6156ea8190c4868109fc0f6e1c42
+item1.EMAIL;TYPE=INTERNET:james@joshu.xyz
+FN:James Barnes
+N:Barnes;James;;;
+item1.X-ABLABEL:
+END:VCARD

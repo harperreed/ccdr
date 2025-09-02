@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1f0aae6c40face45aa2927f7f65623e5
+item1.EMAIL;TYPE=INTERNET:bhanu@maker.co
+item2.EMAIL;TYPE=INTERNET:bhanu@maker.me
+FN:Bhanu Sharma
+N:Sharma;Bhanu;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

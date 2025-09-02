@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:961cd80f044bff573cef901dc1fa1e4f
+item1.EMAIL;TYPE=INTERNET:davidgarber@gmail.com
+FN:David Garber
+N:Garber;David;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0bc706f393ff8deff27373e104b306d4
+item1.EMAIL;TYPE=INTERNET:hello@opalcamera.com
+FN:Opal
+N:;Opal;;;
+item1.X-ABLABEL:
+END:VCARD

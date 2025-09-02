@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c1fe7585b4938fa64507893a70b1f07c
+item1.EMAIL;TYPE=INTERNET:jim@stockmfgco.com
+FN:Jim Snediker
+N:Snediker;Jim;;;
+item1.X-ABLABEL:
+END:VCARD

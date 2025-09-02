@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bc1cb189aad04ec73526195671343fdb
+item1.EMAIL;TYPE=INTERNET:lauer@heroku.com
+FN:Christopher Lauer
+N:Lauer;Christopher;;;
+item1.X-ABLABEL:
+END:VCARD

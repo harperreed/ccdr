@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7261d5c562092aaa01cbb9e78efa2b02
+item1.EMAIL;TYPE=INTERNET:hayes@inventables.com
+FN:John Hayes
+N:Hayes;John;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d7efb2131659c131ef0f1cc659c6d7a0
+item1.EMAIL;TYPE=INTERNET:htullman@kaplan.iit.edu
+item2.EMAIL;TYPE=INTERNET:htullman@iit.edu
+FN:Howard Tullman
+N:Tullman;Howard;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

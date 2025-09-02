@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6b7fcdf2ef9c3f1c8608e87604134c5c
+item1.EMAIL;TYPE=INTERNET:alecstrachan@fb.com
+FN:Alec Strachan
+N:Strachan;Alec;;;
+item1.X-ABLABEL:
+END:VCARD

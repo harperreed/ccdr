@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:eb82f5fb8b6ac1e2634425e2bc899708
+item1.EMAIL;TYPE=INTERNET:hello@electricobjects.com
+FN:Electric Objects
+N:Objects;Electric;;;
+item1.X-ABLABEL:
+END:VCARD

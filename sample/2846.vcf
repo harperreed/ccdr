@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:95f87206ec6e0771e0e81a3783336807
+item1.EMAIL;TYPE=INTERNET:ereilly@twilio.com
+FN:Erin Reilly
+N:Reilly;Erin;;;
+item1.X-ABLABEL:
+END:VCARD

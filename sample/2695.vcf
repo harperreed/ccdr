@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:dd50d1e51a691a228c556d30b662a2e0
+item1.EMAIL;TYPE=INTERNET:miller@knightfoundation.org
+FN:Elizabeth Miller
+N:Miller;Elizabeth;;;
+item1.X-ABLABEL:
+END:VCARD

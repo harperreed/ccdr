@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1b927be266bce53149464293ce3847c8
+item1.EMAIL;TYPE=INTERNET:zack@pantheon.io
+item2.EMAIL;TYPE=INTERNET:zack@getpantheon.com
+FN:Zachary Rosen
+N:Rosen;Zachary;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

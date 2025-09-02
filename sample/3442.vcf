@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:24ae3e68ce4c5286c29bcda5336487c4
+item1.EMAIL;TYPE=INTERNET:hello@sougwen.com
+EMAIL;TYPE=INTERNET,HOME:sougwen@gmail.com
+FN:hello@sougwen.com
+N:;hello@sougwen.com;;;
+item1.X-ABLABEL:
+END:VCARD

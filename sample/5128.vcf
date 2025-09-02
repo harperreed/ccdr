@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2ef84143513a0cfe3867d5297c27b332
+item1.EMAIL;TYPE=INTERNET:hello@lunchclub.ai
+FN:Lunchclub
+N:;Lunchclub;;;
+item1.X-ABLABEL:
+END:VCARD

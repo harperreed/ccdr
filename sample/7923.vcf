@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a0169194cba1331950efb3338b968c9d
+item1.EMAIL;TYPE=INTERNET:support_old@retrosuperfuture.com
+item2.EMAIL;TYPE=INTERNET:support@retrosuperfuture.com
+FN:Support
+N:;Support;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4f7f21bdd2a0f8b412f3005ce142bf75
+item1.EMAIL;TYPE=INTERNET:waldenfels@me.com
+FN:Georg von Waldenfels
+N:von Waldenfels;Georg;;;
+item1.X-ABLABEL:
+END:VCARD

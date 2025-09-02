@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1014397116413a5310fae89838bad4ed
+item1.EMAIL;TYPE=INTERNET:vgrigas-ctr@wikimedia.org
+item2.EMAIL;TYPE=INTERNET:vgrigas@wikimedia.org
+FN:Victor Grigas
+N:Grigas;Victor;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

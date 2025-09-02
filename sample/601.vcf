@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:765b351aa5c10b7c2f9bd433aacbec00
+item1.EMAIL;TYPE=INTERNET:halea@vmware.com
+item2.EMAIL;TYPE=INTERNET:ahale@pivotal.io
+FN:Alan Hale
+N:Hale;Alan;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

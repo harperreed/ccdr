@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:523cfcf1ec6898905eb412dfdca75321
+item1.EMAIL;TYPE=INTERNET:mike@raygunsite.com
+FN:Mike Draper
+N:Draper;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

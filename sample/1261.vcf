@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:13c45228205dda26fc3aeca89b8ec507
+item1.EMAIL;TYPE=INTERNET:betsy.fox@teamaol.com
+FN:Fox
+N:Fox;Betsy;;;
+item1.X-ABLABEL:
+END:VCARD

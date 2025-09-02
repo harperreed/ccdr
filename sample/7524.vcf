@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0eba56f5fda0d5d0f9e4d44066f01a0e
+item1.EMAIL;TYPE=INTERNET:Sergio@todoolie.com
+item2.EMAIL;TYPE=INTERNET:sergio@todooly.com
+item3.EMAIL;TYPE=INTERNET:sergio@todoolie.com
+FN:Sergio Rodriguez
+N:Rodriguez;Sergio;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

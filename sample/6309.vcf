@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8882dc4fe1590efb7441ec67013ccad0
+item1.EMAIL;TYPE=INTERNET:1865420_372c1be6-0824-441b-94e9-4aa501c40cb2@repl
+ y.linkedin.com
+item2.EMAIL;TYPE=INTERNET:1865420_e7116bca-e8cf-4ebc-9f93-0099c3bc60a8@repl
+ y.linkedin.com
+FN:Paul Moriarty paul@topcoder.com (via LinkedIn)
+N:paul@topcoder.com;Paul;Moriarty;;(via LinkedIn)
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

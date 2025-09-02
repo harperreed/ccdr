@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9be30265edeeddc8d7be5fd14c4a77f0
+item1.EMAIL;TYPE=INTERNET:datavortex@datavortex.net
+EMAIL;TYPE=INTERNET,HOME:datavortex@gmail.com
+FN:DV
+N:;DV;;;
+item1.X-ABLABEL:
+END:VCARD

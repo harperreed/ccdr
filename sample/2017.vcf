@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e1e5f2858647e0fcddbeb392a7d3fcd2
+item1.EMAIL;TYPE=INTERNET:core-team@usdigitalresponse.org
+FN:Core team
+N:team;Core;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9f210c28e661a5251e8bcf0e078eff2b
+item1.EMAIL;TYPE=INTERNET:jjackson@dimagi.com
+FN:Jonathan Jackson
+N:Jackson;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

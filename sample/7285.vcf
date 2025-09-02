@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9cd78998746e68f4edc4b3cd99dccb40
+item1.EMAIL;TYPE=INTERNET:sacha.walker@one.org
+FN:Sacha Walker
+N:Walker;Sacha;;;
+item1.X-ABLABEL:
+END:VCARD

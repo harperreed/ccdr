@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:57e2736079752fd7de518a2168b818f0
+item1.EMAIL;TYPE=INTERNET:jmickelson@salesforce.com
+FN:Jon Mickelson
+N:Mickelson;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

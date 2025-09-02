@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3d285b0ccb3749852ea191ec87f282ea
+item1.EMAIL;TYPE=INTERNET:alex@memcachier.com
+FN:Alex Loddengaard
+N:Loddengaard;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

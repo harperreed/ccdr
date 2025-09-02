@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:68aa5817b0ca2aa2a39ce84c6d9b401c
+item1.EMAIL;TYPE=INTERNET:deployment-support@dropbox.com
+FN:Deployment Team
+N:Team;Deployment;;;
+item1.X-ABLABEL:
+END:VCARD

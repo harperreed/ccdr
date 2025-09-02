@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9610f0711f88ca7020e372857e60e6b8
+item1.EMAIL;TYPE=INTERNET:antoine@kinexx.com
+FN:Antoine Clark
+N:Clark;Antoine;;;
+item1.X-ABLABEL:
+END:VCARD

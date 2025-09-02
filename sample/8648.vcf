@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2abd076679b369f9d20720898660f2f6
+item1.EMAIL;TYPE=INTERNET:will_knight@wired.com
+FN:Knight
+N:Knight;Will;;;
+item1.X-ABLABEL:
+END:VCARD

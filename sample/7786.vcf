@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b30a0c200c2e0bc25a242cdb1c4e344a
+item1.EMAIL;TYPE=INTERNET:finance@starterleague.com
+FN:Starter League Finance
+N:Finance;Starter;League;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:90becee38442b84d78e8183447a976c3
+item1.EMAIL;TYPE=INTERNET:xor@bentboolean.com
+FN:Alex Derbes
+N:Derbes;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

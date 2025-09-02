@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2e61d8c88ca6f7fc85d7540df553b58b
+item1.EMAIL;TYPE=INTERNET:cjn@skift.com
+item2.EMAIL;TYPE=INTERNET:colin.nagy@fredfarid.com
+FN:Colin Nagy
+N:Nagy;Colin;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

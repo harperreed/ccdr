@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6aa2dc96a7ff77d4cb5102f12c8512b1
+item1.EMAIL;TYPE=INTERNET:anton@floatprod.co.uk
+FN:Anton Jeffery
+N:Jeffery;Anton;;;
+item1.X-ABLABEL:
+END:VCARD

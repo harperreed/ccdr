@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:02f5e59a4d40e303d5ba58331c74bfc9
+item1.EMAIL;TYPE=INTERNET:john@pbx.org
+item2.EMAIL;TYPE=INTERNET:kyle@pbx.org
+FN:Kyle Cronan
+N:Cronan;Kyle;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d4024fc82faee0a0f4c10014debd56fc
+item1.EMAIL;TYPE=INTERNET:info-8nkd@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:info-8nkm@reply.artsy.net
+FN:Susan Steinberg
+N:Steinberg;Susan;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a7f6413d8d7a4a00165921ab5d9c5614
+item1.EMAIL;TYPE=INTERNET:brad@footle.org
+FN:Brad Greenlee
+N:Greenlee;Brad;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9b906fd3362636bd173684b9b712005d
+item1.EMAIL;TYPE=INTERNET:scott@kitun.com
+FN:Scott Kitun
+N:Kitun;Scott;;;
+item1.X-ABLABEL:
+END:VCARD

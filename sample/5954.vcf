@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7c75566628f21bfd845b40f7a929d7c3
+item1.EMAIL;TYPE=INTERNET:nate.anderson@arstechnica.com
+FN:Nate Anderson
+N:Anderson;Nate;;;
+item1.X-ABLABEL:
+END:VCARD

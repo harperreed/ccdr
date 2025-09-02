@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:88ebaf3f0652bfa65efee65275cbfec0
+item1.EMAIL;TYPE=INTERNET:joe@joehewitt.com
+FN:Joe Hewitt
+N:Hewitt;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:85eaa88cce86d2cba043eb046589634f
+item1.EMAIL;TYPE=INTERNET:agray@mozilla.com
+FN:Alicia Gray
+N:Gray;Alicia;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:43e18f57aa92bac65550045e8bf3646e
+item1.EMAIL;TYPE=INTERNET:ajohnson@levelconstruction.net
+FN:Alex Johnson
+N:Johnson;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

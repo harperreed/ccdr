@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:867b524f765fd5ac720f3c8c4ac064e3
+item1.EMAIL;TYPE=INTERNET:john.mccaffrey@gmail.com
+FN:John McCaffrey
+N:McCaffrey;John;;;
+item1.X-ABLABEL:
+END:VCARD

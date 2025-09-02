@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e7fc5a77e187190a0b71ca11778447ec
+item1.EMAIL;TYPE=INTERNET:mhawkins@salesforce.com
+FN:Mark Hawkins
+N:Hawkins;Mark;;;
+item1.X-ABLABEL:
+END:VCARD

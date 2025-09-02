@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:22ecb6524b41be6567b6cb6d1c6494ac
+item1.EMAIL;TYPE=INTERNET:clientservice@myhomepay.com
+FN:Client Service
+N:Service;Client;;;
+item1.X-ABLABEL:
+END:VCARD

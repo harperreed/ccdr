@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7fe199e4e197d1414ff20983a24a0f22
+item1.EMAIL;TYPE=INTERNET:pete@honestly.com
+EMAIL;TYPE=INTERNET,HOME:pete@getunvarnished.com
+FN:Peter Kazanjy
+N:Kazanjy;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

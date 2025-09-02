@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:787a7fabcce066340ccd5bf7c0707c94
+item1.EMAIL;TYPE=INTERNET:weitzner@mit.edu
+FN:Daniel J Weitzner
+N:Weitzner;Daniel;J;;
+item1.X-ABLABEL:
+END:VCARD

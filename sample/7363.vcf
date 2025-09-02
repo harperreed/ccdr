@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:301af41c49fea163e0543380736e7356
+item1.EMAIL;TYPE=INTERNET:sandyperlman@apple.com
+FN:Sandy Perlman
+N:Perlman;Sandy;;;
+item1.X-ABLABEL:
+END:VCARD

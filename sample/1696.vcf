@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0ba98ec210a087a3ffcea3b7159c52ce
+item1.EMAIL;TYPE=INTERNET:charles@foundation.app
+item2.EMAIL;TYPE=INTERNET:charles@withfoundation.com
+FN:Charles Damga
+N:Damga;Charles;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

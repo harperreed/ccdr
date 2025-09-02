@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2b818838746170075de39eda0a403732
+item1.EMAIL;TYPE=INTERNET:markm@nerdery.com
+FN:Mark Malmberg
+N:Malmberg;Mark;;;
+item1.X-ABLABEL:
+END:VCARD

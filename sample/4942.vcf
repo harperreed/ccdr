@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4ff43464973fdd1b7197b3294f7e50d4
+item1.EMAIL;TYPE=INTERNET:legal@galactic.io
+FN:Legal
+N:;Legal;;;
+item1.X-ABLABEL:
+END:VCARD

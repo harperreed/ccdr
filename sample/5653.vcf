@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e7b1722fe5b9c86c96d9ed6ca8472501
+item1.EMAIL;TYPE=INTERNET:mpiacenza@sittercity.com
+item2.EMAIL;TYPE=INTERNET:mpiacenza@gmail.com
+FN:Michael Piacenza
+N:Piacenza;Michael;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4ff1c6c2d34a1fde760b19573db21f58
+item1.EMAIL;TYPE=INTERNET:hrwaldram@gmail.com
+item2.EMAIL;TYPE=INTERNET:hrwaldram@googlemail.com
+FN:Hannah Waldram
+N:Waldram;Hannah;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

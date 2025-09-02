@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9b34c7fe47d818d68b6197ac828b3322
+item1.EMAIL;TYPE=INTERNET:martin@moo.com
+FN:Martin Stocks
+N:Stocks;Martin;;;
+item1.X-ABLABEL:
+END:VCARD

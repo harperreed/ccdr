@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5d3ea3e01089d04715d2ed5ca38299d0
+item1.EMAIL;TYPE=INTERNET:mariane-acqp@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:mariane-3rlv@reply.artsy.net
+item3.EMAIL;TYPE=INTERNET:mariane-acqs@reply.artsy.net
+FN:Mariane Ibrahim
+N:Ibrahim;Mariane;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:17fe9276e2fbe485948fc74db9ca70a3
+item1.EMAIL;TYPE=INTERNET:jzanzig@ideo.com
+FN:Jane Zanzig
+N:Zanzig;Jane;;;
+item1.X-ABLABEL:
+END:VCARD

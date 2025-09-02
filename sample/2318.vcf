@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c2eb9350e3856ccb9cf67940e83dc29f
+item1.EMAIL;TYPE=INTERNET:DMitchell@rockfound.org
+FN:Mitchell
+N:Mitchell;David;;;
+item1.X-ABLABEL:
+END:VCARD

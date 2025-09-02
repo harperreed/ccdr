@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a367cdcd647e91b3fb365c549f817155
+item1.EMAIL;TYPE=INTERNET:helpdesk@drop.com
+item2.EMAIL;TYPE=INTERNET:helpdesk@massdrop.com
+FN:Massdrop
+N:;Massdrop;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

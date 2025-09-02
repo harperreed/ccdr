@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f996a012a60b1df6e07f08ae9023908b
+item1.EMAIL;TYPE=INTERNET:kaplan.gregg@gmail.com
+item2.EMAIL;TYPE=INTERNET:gregg@1871.com
+FN:Gregg Kaplan
+N:Kaplan;Gregg;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

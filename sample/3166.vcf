@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1fd235b98a94aeb7557164bd72704ba6
+item1.EMAIL;TYPE=INTERNET:glen@nodefly.com
+FN:Glen Lougheed
+N:Lougheed;Glen;;;
+item1.X-ABLABEL:
+END:VCARD

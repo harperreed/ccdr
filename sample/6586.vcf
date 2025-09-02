@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1e4d3a3ef45eee2288abc6d333a12be2
+item1.EMAIL;TYPE=INTERNET:support@rarible.com
+FN:Rarible Team
+N:Team;Rarible;;;
+item1.X-ABLABEL:
+END:VCARD

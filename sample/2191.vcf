@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:450d884463e24c8cf2d85942b51e785e
+item1.EMAIL;TYPE=INTERNET:daniel@flower.dev
+FN:Daniel J. Beutel
+N:Beutel;Daniel;J.;;
+item1.X-ABLABEL:
+END:VCARD

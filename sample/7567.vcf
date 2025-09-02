@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f662ad1488a9e6728a7dadc899bbc036
+item1.EMAIL;TYPE=INTERNET:andrew@andrewshapiro.com
+FN:Shapiro Andrew
+N:Andrew;Shapiro;;;
+item1.X-ABLABEL:
+END:VCARD

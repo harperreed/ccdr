@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c32e45025273f8660b3f6a37b18f3591
+item1.EMAIL;TYPE=INTERNET:peter@betaworks.com
+FN:Peter Rojas
+N:Rojas;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

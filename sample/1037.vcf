@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3a63079c20b51c5a656639183eb6b4fe
+item1.EMAIL;TYPE=INTERNET:specialist@artsymail.com
+item2.EMAIL;TYPE=INTERNET:specialist@artsy.net
+FN:Artsy Specialist
+N:Specialist;Artsy;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

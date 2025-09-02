@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0812fe46b73d62516d2811ece3fa0944
+item1.EMAIL;TYPE=INTERNET:hello@linedoteditions.com
+FN:Hello Linedot
+N:Linedot;Hello;;;
+item1.X-ABLABEL:
+END:VCARD

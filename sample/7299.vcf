@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c49050680dc5d14f69619d501410c816
+item1.EMAIL;TYPE=INTERNET:sales@waveshare.com
+FN:sales
+N:;sales;;;
+item1.X-ABLABEL:
+END:VCARD

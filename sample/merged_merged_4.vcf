@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a55f7791-197f-4042-a161-fb5fe869041c
+item1.EMAIL;TYPE=INTERNET:adam@bello.lol
+EMAIL:adam@bello.lol
+FN:Adam Levy
+N:Levy;Adam;;;
+END:VCARD

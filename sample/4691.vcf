@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a9bb578ba0eaae774d7a68b5eff6c0fb
+item1.EMAIL;TYPE=INTERNET:kevin@mccoyspace.com
+FN:Kevin McCoy
+N:McCoy;Kevin;;;
+item1.X-ABLABEL:
+END:VCARD

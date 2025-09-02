@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:72a2a98b-3469-402f-8c57-305c662d118f
+item1.EMAIL;TYPE=INTERNET:adam@planet10b.com
+EMAIL:adam@planet10b.com
+FN:Adam Werbach
+N:Werbach;Adam;;;
+END:VCARD

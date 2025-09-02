@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ebbc9e63003797050ee6de967dec353b
+item1.EMAIL;TYPE=INTERNET:hogstrom@us.ibm.com
+FN:Matt R Hogstrom
+N:Hogstrom;Matt;R;;
+item1.X-ABLABEL:
+END:VCARD

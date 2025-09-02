@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6b5e7a642d6d55e02249028edf9a9784
+item1.EMAIL;TYPE=INTERNET:michael.hickins@wsj.com
+FN:Hickins
+N:Hickins;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

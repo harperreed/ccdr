@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:527f4ad7f58f4c5502695fe1ea27dd42
+item1.EMAIL;TYPE=INTERNET:suchandra@gmail.com
+item2.EMAIL;TYPE=INTERNET:sthapa@ci.uchicago.edu
+FN:Suchandra Thapa
+N:Thapa;Suchandra;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

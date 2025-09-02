@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bced1eb9-d715-48ea-9851-e82943fefa98
+item1.EMAIL;TYPE=INTERNET:adam@eff.org
+EMAIL:adam@eff.org
+FN:Adam Schwartz
+N:Schwartz;Adam;;;
+END:VCARD

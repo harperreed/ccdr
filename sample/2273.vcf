@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bc723a6eba21e9d9f8bdac86466dff49
+item1.EMAIL;TYPE=INTERNET:dave.russell@canonical.com
+FN:Dave Russell
+N:Russell;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

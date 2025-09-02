@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:08c21d49d03ab3549c05b1aeeabe903c
+item1.EMAIL;TYPE=INTERNET:will@few.io
+FN:Will Carter
+N:Carter;Will;;;
+item1.X-ABLABEL:
+END:VCARD

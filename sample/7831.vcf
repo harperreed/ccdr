@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0a167f0501036c5dfa522183164642a0
+item1.EMAIL;TYPE=INTERNET:Steve.Bennett@sas.com
+FN:Steve Bennett
+N:Bennett;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

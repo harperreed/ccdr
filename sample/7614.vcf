@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:953d4d891c48f853315d36faf183de64
+item1.EMAIL;TYPE=INTERNET:scullins@homefinder.com
+item2.EMAIL;TYPE=INTERNET:sberman@homefinder.com
+FN:Shirlee Berman
+N:Berman;Shirlee;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7d86533d48f865e2c311c11010c17bf2
+item1.EMAIL;TYPE=INTERNET:jdieker@cornellcollege.edu
+FN:Joe Dieker
+N:Dieker;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

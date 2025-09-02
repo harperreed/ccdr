@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fc134bd8b11a87a564132bfaeca186d3
+item1.EMAIL;TYPE=INTERNET:dph.vaxverify@illinois.gov
+FN:Vax Verify
+N:Verify;Vax;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2e9292bcd2c3ead6e8eeb1ab1b9fed23
+item1.EMAIL;TYPE=INTERNET:ccheever@expo.io
+FN:Charlie Cheever
+N:Cheever;Charlie;;;
+item1.X-ABLABEL:
+END:VCARD

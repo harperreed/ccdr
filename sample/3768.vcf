@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:78093e931af19f5d6b25880957f00f73
+item1.EMAIL;TYPE=INTERNET:help@x.ai
+FN:James from x.ai
+N:ai;James;from x.;;
+item1.X-ABLABEL:
+END:VCARD

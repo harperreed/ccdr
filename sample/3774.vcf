@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1a693eb7ed9460b74777ec406e7bd4b4
+item1.EMAIL;TYPE=INTERNET:james@squareup.com
+FN:James Kelly
+N:Kelly;James;;;
+item1.X-ABLABEL:
+END:VCARD

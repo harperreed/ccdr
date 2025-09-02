@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:30b2768b1dd44396866bd3ac8dba0429
+item1.EMAIL;TYPE=INTERNET:e@fluence.one
+FN:Evgeny Ponomarev
+N:Ponomarev;Evgeny;;;
+item1.X-ABLABEL:
+END:VCARD

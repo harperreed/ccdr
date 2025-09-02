@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:faef731cf4a90df6bc32d6987f0ec5b6
+item1.EMAIL;TYPE=INTERNET:clwalter@paypal.com
+FN:Walter
+N:Walter;Claire;;;
+item1.X-ABLABEL:
+END:VCARD

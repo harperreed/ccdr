@@ -1,0 +1,37 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9e774fc8f5f668211188d28c3ec03f06
+ADR;TYPE=HOME:;;;San Francisco;CA;94107;United States
+BDAY;VALUE=text:
+EMAIL;TYPE=INTERNET:gregarious@getchute.com
+EMAIL;TYPE=INTERNET:greg@syncpeople.com
+EMAIL;TYPE=INTERNET:gregarious@bluewhalelabs.com
+EMAIL;TYPE=INTERNET:gregarious@lifegrams.com
+EMAIL;TYPE=INTERNET:greg@klout.net
+EMAIL;TYPE=INTERNET:iam@gregario.us
+FN:Gregarious Narain
+N:Narain;Gregarious;;;
+NOTE:LifeGrams\nLocation: null\nFacebook: gregariously\nWebsite: \nHometown
+ : null
+item1.ORG:Chute
+item3.ORG:Lil'Grams
+item5.ORG:Klout
+item7.ORG:Lil&#39;Grams
+item9.ORG:'Lil'Grams'
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzHYrHNgv7GLXI_A-esuR9l5bHH3TJgCvlagC89dO-ukbtsSN93B
+item2.TITLE:Co-Founder
+item4.TITLE:Co-Founder
+item6.TITLE:VP of Product
+item8.TITLE:Co-Founder
+item10.TITLE:'Co-Founder'
+item1.X-ABLABEL:Other
+item2.X-ABLABEL:Other
+item3.X-ABLABEL:Other
+item4.X-ABLABEL:Other
+item5.X-ABLABEL:Work
+item6.X-ABLABEL:Work
+item7.X-ABLABEL:Work
+item8.X-ABLABEL:Work
+item9.X-ABLABEL:Work
+item10.X-ABLABEL:Work
+END:VCARD

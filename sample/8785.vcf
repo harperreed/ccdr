@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2ad3dd132177a09cb654d88139b49aeb
+item1.EMAIL;TYPE=INTERNET:support@zirtual.com
+FN:Zirtual Support
+N:Support;Zirtual;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:26c47412ffc298bc7cbe363970732d3b
+item1.EMAIL;TYPE=INTERNET:matt@nuclearsunrise.com
+item2.EMAIL;TYPE=INTERNET:ironghost@nuclearsunrise.com
+FN:the IronGhost
+N:IronGhost;;;the;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

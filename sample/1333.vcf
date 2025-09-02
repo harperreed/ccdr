@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4f123bcc73883c3d7490eea44c765878
+item1.EMAIL;TYPE=INTERNET:bobl@slalom.com
+FN:Bob Lenhart
+N:Lenhart;Bob;;;
+item1.X-ABLABEL:
+END:VCARD

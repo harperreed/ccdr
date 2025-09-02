@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0df4a44bf003ca9baca2ccc83e84e0ed
+item1.EMAIL;TYPE=INTERNET:notify@twitter.com
+FN:Joe Stump (via Twitter)
+N:Stump;Joe;;;(via Twitter)
+item1.X-ABLABEL:
+END:VCARD

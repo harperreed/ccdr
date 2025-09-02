@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:17bfc801534cf64084dbce04a0699d97
+item1.EMAIL;TYPE=INTERNET:tburke@wapolabs.com
+FN:Thomas Burke
+N:Burke;Thomas;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6211b674bf75e735b7a23d37dc075689
+item1.EMAIL;TYPE=INTERNET:fabien@eventsconcept.com
+FN:Fabien Hauret
+N:Hauret;Fabien;;;
+item1.X-ABLABEL:
+END:VCARD

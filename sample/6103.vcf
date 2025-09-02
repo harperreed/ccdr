@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:baac0d86250886c6a57ed7f16d537ff8
+item1.EMAIL;TYPE=INTERNET:david@convox.com
+item2.EMAIL;TYPE=INTERNET:noah@convox.com
+FN:Noah Zoschke
+N:Zoschke;Noah;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

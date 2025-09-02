@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c55be2a947fc74d3ae19b109c36254da
+item1.EMAIL;TYPE=INTERNET:speakers@oreilly.com
+FN:O'Reilly Speaker Management
+N:Management;O'Reilly;Speaker;;
+item1.X-ABLABEL:
+END:VCARD

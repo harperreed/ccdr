@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b71a10ca87a60413699cdb186b81b7f7
+item1.EMAIL;TYPE=INTERNET:survey@tesla.com
+FN:Tesla
+N:;Tesla;;;
+item1.X-ABLABEL:
+END:VCARD

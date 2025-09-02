@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5b5864a617e2cab0ced0c371095f33de
+item1.EMAIL;TYPE=INTERNET:tbobeda@wbez.org
+item2.EMAIL;TYPE=INTERNET:tricia.bobeda@gmail.com
+FN:Tricia Bobeda
+N:Bobeda;Tricia;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

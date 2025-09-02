@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d0fd78122ee3db0ecfe50334cf3950c5
+item1.EMAIL;TYPE=INTERNET:sjoerd@startupdelta.org
+FN:Sjoerd Hauptmeijer
+N:Hauptmeijer;Sjoerd;;;
+item1.X-ABLABEL:
+END:VCARD

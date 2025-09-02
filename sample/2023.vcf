@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:aa4052720d0a3703aa60f156099c6396
+item1.EMAIL;TYPE=INTERNET:corey@barrelandink.com
+item2.EMAIL;TYPE=INTERNET:corey@barebottle.com
+FN:Corey Miller
+N:Miller;Corey;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

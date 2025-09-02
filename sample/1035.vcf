@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:279e36530688b6a4b92ec19692171bbf
+item1.EMAIL;TYPE=INTERNET:arthur@cameo.com
+FN:Arthur Leopold
+N:Leopold;Arthur;;;
+item1.X-ABLABEL:
+END:VCARD

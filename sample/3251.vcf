@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8888954a6aee85a3f1e128aab4005e8c
+item1.EMAIL;TYPE=INTERNET:guillaume.martin@pictarine.com
+EMAIL;TYPE=INTERNET,HOME:martinguillaume99@gmail.com
+FN:Guillaume Martin
+N:Martin;Guillaume;;;
+item1.X-ABLABEL:
+END:VCARD

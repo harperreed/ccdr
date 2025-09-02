@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1f71417b99d4b2a45d3ddb064ab9f8f6
+item1.EMAIL;TYPE=INTERNET:design@modest.com
+FN:design
+N:;design;;;
+item1.X-ABLABEL:
+END:VCARD

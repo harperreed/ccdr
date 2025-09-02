@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2ffb47a7223144087dcb7fbd00f6344f
+item1.EMAIL;TYPE=INTERNET:bbaker@rand.org
+FN:Brandon Baker
+N:Baker;Brandon;;;
+item1.X-ABLABEL:
+END:VCARD

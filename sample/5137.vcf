@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cae227d24154b136cd56fb03105215e9
+item1.EMAIL;TYPE=INTERNET:lynn@chicagoforrahm.com
+item2.EMAIL;TYPE=INTERNET:aidzan@aol.com
+FN:Lynn Lockwood
+N:Lockwood;Lynn;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

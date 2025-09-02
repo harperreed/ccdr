@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7b2b0219e1e0354bc4600adec119fcf7
+item1.EMAIL;TYPE=INTERNET:peter@thewavingcat.com
+FN:Peter Bihr
+N:Bihr;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

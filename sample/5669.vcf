@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6b00130c7e8889d2c30f1aafc835c190
+item1.EMAIL;TYPE=INTERNET:mtanne@apple.com
+FN:Michael Tanne
+N:Tanne;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

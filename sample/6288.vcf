@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:50df84681cdc6332d7e6ffd33ee56292
+item1.EMAIL;TYPE=INTERNET:paul@iron.io
+FN:Paul Burt
+N:Burt;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

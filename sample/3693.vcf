@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ef1cc8da15c0c5bab4da47f21204f882
+item1.EMAIL;TYPE=INTERNET:jack@grandalmanac.org
+FN:Jack Bogdan
+N:Bogdan;Jack;;;
+item1.X-ABLABEL:
+END:VCARD

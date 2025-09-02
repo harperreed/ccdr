@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0b5891efed2890a779400eff65d6f7fb
+item1.EMAIL;TYPE=INTERNET:contact_96330aca-6af3-4493-8501-5396a4043ce5@emai
+ l-support.uber.com
+item2.EMAIL;TYPE=INTERNET:contact_9a61ae54-9a0b-46a8-b868-50fb1b8cdd56@emai
+ l-support.uber.com
+item3.EMAIL;TYPE=INTERNET:contact_26139855-878f-4a2b-8ea2-7d972edea02e@emai
+ l-support.uber.com
+item4.EMAIL;TYPE=INTERNET:contact_c3bac338-a06e-482d-bb6f-1e39a8d456c8@emai
+ l-support.uber.com
+FN:Uber Support
+N:Support;Uber;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+item4.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2b053c0e40403ebc3dc82ff278592322
+item1.EMAIL;TYPE=INTERNET:billy@codeforhawaii.org
+FN:Billy Meinke
+N:Meinke;Billy;;;
+item1.X-ABLABEL:
+END:VCARD

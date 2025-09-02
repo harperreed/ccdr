@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:013ac8fab5deefc5f6ae9be865f1b762
+item1.EMAIL;TYPE=INTERNET:lfelkey@salesforce.com
+FN:Luke Felkey
+N:Felkey;Luke;;;
+item1.X-ABLABEL:
+END:VCARD

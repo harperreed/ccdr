@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:42e3e91de265cc2fbba6b7dde147dba7
+item1.EMAIL;TYPE=INTERNET:jleblanc@paypal.com
+FN:Leblanc
+N:Leblanc;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

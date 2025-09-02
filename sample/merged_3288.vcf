@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:15da655d-dd36-4413-83ff-23d2e95d04e3
+item1.EMAIL;TYPE=INTERNET:hankhoffmann@cs.uchicago.edu
+EMAIL:hankhoffmann@cs.uchicago.edu
+EMAIL:hankhoffmann@uchicago.edu
+FN:Hank Hoffmann
+N:Hoffmann;Hank;;;
+END:VCARD

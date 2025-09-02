@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:105157bcebd77a90e0742a5095e559e7
+item1.EMAIL;TYPE=INTERNET:jennifer.nuoffer@tfa.edu
+item2.EMAIL;TYPE=INTERNET:jennifer.nuoffer@flashpointacademy.com
+FN:Jennifer Nuoffer
+N:Nuoffer;Jennifer;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

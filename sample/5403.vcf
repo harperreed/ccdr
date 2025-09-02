@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:80f1735d6c5c412779ab42c97a81e99d
+item1.EMAIL;TYPE=INTERNET:1865420_5e30fff7-2606-4e6d-b43f-52a950debccc@repl
+ y.linkedin.com
+item2.EMAIL;TYPE=INTERNET:1865420_2a20a538-7f00-4432-9c57-2215867a194a@repl
+ y.linkedin.com
+FN:Matt Bullock (via LinkedIn)
+N:Bullock;Matt;;;(via LinkedIn)
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

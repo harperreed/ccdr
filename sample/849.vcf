@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e916910c9ed03af8cf33073627dae91c
+item1.EMAIL;TYPE=INTERNET:AHoog@viaforensics.com
+item2.EMAIL;TYPE=INTERNET:ahoog@nowsecure.com
+FN:Andrew Hoog
+N:Hoog;Andrew;;;
+item1.X-ABLABEL:Obsolete
+item2.X-ABLABEL:
+END:VCARD

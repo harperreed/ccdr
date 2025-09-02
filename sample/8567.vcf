@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e53bb1623245899ab4fb17d20bc74ace
+item1.EMAIL;TYPE=INTERNET:vivek@switchbit.com
+FN:Vivek Vaidya
+N:Vaidya;Vivek;;;
+item1.X-ABLABEL:
+END:VCARD

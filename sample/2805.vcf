@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:af50ac51fcff9dbbceab7ae1a9f8574f
+item1.EMAIL;TYPE=INTERNET:eric@enklu.com
+FN:Eric Wanger
+N:Wanger;Eric;;;
+item1.X-ABLABEL:
+END:VCARD

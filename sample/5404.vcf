@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8d8555b9757664a445f30869e0156378
+item1.EMAIL;TYPE=INTERNET:matt.burns@techcrunch.com
+item2.EMAIL;TYPE=INTERNET:matt@techcrunch.com
+FN:Matt Burns
+N:Burns;Matt;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

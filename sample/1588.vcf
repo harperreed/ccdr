@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d8bfaa1e10d4a5cea6fa3cc6a90f6cd3
+item1.EMAIL;TYPE=INTERNET:carl@saltwater.com
+FN:Carl Arnold
+N:Arnold;Carl;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:09bc7a0ea5e5c3b169678c062e22b75b
+item1.EMAIL;TYPE=INTERNET:eli@ucsc.edu
+FN:Eli Hollander
+N:Hollander;Eli;;;
+item1.X-ABLABEL:
+END:VCARD

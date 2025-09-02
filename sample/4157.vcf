@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3ee09bbd1fbe6c64eb756ded7482a88c
+item1.EMAIL;TYPE=INTERNET:joe@theedgecase.com
+FN:Joe O'Brien
+N:O'Brien;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bde0211f101642a547b6c75cb4153155
+item1.EMAIL;TYPE=INTERNET:henning.einsiedel@gmx.de
+FN:Henning Einsiedel
+N:Einsiedel;Henning;;;
+item1.X-ABLABEL:
+END:VCARD

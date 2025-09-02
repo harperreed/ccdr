@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ffdc3a58150695a4bd8f6c35eeaea070
+item1.EMAIL;TYPE=INTERNET:popeyesmith@comcast.net
+FN:Steve Smith
+N:Smith;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

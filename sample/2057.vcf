@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:21fb304463711dd1701f91ec24aa0ba2
+item1.EMAIL;TYPE=INTERNET:cross2@sittercity.com
+item2.EMAIL;TYPE=INTERNET:cross@sittercity.com
+FN:Craig Ross
+N:Ross;Craig;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

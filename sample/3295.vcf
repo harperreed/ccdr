@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a5a00c8d08cc3adac98d38b9187fad1a
+item1.EMAIL;TYPE=INTERNET:hannah.prevett@gmail.com
+item2.EMAIL;TYPE=INTERNET:hannah.prevett@googlemail.com
+FN:Hannah Prevett
+N:Prevett;Hannah;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

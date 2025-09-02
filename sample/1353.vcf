@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c4d479eb955e704175e8dc6b54e192bb
+item1.EMAIL;TYPE=INTERNET:boris@versionone.vc
+FN:Boris Wertz
+N:Wertz;Boris;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ef91e4463ff8ecc226b22b93689c7f26
+item1.EMAIL;TYPE=INTERNET:john@notz.net
+FN:John Notz
+N:Notz;John;;;
+item1.X-ABLABEL:
+END:VCARD

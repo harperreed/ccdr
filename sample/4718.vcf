@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5f1cd23cb352e0dab3dc6b8f1f5ebe8f
+item1.EMAIL;TYPE=INTERNET:fonduemonkee@gmail.com
+item2.EMAIL;TYPE=INTERNET:kim.swift@airtightgames.com
+FN:Kim Swift
+N:Swift;Kim;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

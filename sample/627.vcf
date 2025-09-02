@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:acc7e82e01f42b7048874216ba67989c
+item1.EMAIL;TYPE=INTERNET:alex.litvak@ironio.mail.intercom.io
+FN:Alex from Iron.io
+N:io;Alex;from Iron.;;
+item1.X-ABLABEL:
+END:VCARD

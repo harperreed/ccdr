@@ -752,7 +752,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 23 — Stats collection
+### Prompt 23 — Stats collection ✅ COMPLETED
 
 ```text
 Create `src/report/formatter.rs` or a small `stats.rs`:

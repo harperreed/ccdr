@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b8cc144acb4ca55416914fde6dd047ba
+item1.EMAIL;TYPE=INTERNET:hello@printthemall.com
+FN:Print Them All
+N:All;Print;Them;;
+item1.X-ABLABEL:
+END:VCARD

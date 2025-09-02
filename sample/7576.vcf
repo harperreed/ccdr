@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2d0e01ab40baecd8b74bc02d18e238d0
+item1.EMAIL;TYPE=INTERNET:shaun@startupinstitute.com
+FN:Shaun Johnson
+N:Johnson;Shaun;;;
+item1.X-ABLABEL:
+END:VCARD

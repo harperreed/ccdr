@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:00813cc42be7f762a26d5212d33ea023
+item1.EMAIL;TYPE=INTERNET:alexei.polyakov@gmail.com
+FN:Alexei Polyakov
+N:Polyakov;Alexei;;;
+item1.X-ABLABEL:
+END:VCARD

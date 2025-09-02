@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1170a8e1e70efa83b045487ce7a25fc2
+item1.EMAIL;TYPE=INTERNET:erin@littlebits.com
+item2.EMAIL;TYPE=INTERNET:erin@littlebits.cc
+FN:Erin Mulcahy
+N:Mulcahy;Erin;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

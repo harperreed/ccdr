@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0aecdffb4eb63297f0c20c63fa73c779
+item1.EMAIL;TYPE=INTERNET:kcrockford@aclum.org
+FN:Kade Crockford
+N:Crockford;Kade;;;
+item1.X-ABLABEL:
+END:VCARD

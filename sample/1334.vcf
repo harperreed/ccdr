@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bf0836ae43bc9b4bf94ba1c8ec9faaa1
+item1.EMAIL;TYPE=INTERNET:bob@codeforamerica.org
+FN:Bob Sofman
+N:Sofman;Bob;;;
+item1.X-ABLABEL:
+END:VCARD

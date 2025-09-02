@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4882e331eeb0aa202e5dfeb9054cd132
+item1.EMAIL;TYPE=INTERNET:hans.miller@airsidemobile.com
+FN:Hans Miller
+N:Miller;Hans;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d75cc8da77ffd1c5c98e0320cb02ef76
+item1.EMAIL;TYPE=INTERNET:dgiunta@mac.com
+FN:Dave Giunta
+N:Giunta;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

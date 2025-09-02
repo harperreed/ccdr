@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2da20a34b4a1f11e9ca44462f48712c1
+item1.EMAIL;TYPE=INTERNET:davebug@gmail.com
+FN:Dave Rutledge
+N:Rutledge;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

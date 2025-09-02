@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:412eaa121bd6d18897ec1183d3c4a105
+item1.EMAIL;TYPE=INTERNET:support@backerkit.com
+FN:BackerKit Support
+N:Support;BackerKit;;;
+item1.X-ABLABEL:
+END:VCARD

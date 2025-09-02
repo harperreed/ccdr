@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1cbb4d668b1fceca151ec684132a5e60
+item1.EMAIL;TYPE=INTERNET:pete@petedavies.com
+FN:Pete Davies
+N:Davies;Pete;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:980f26146ef26223b535d4f488835eb3
+item1.EMAIL;TYPE=INTERNET:scott@hypem.com
+EMAIL;TYPE=INTERNET,HOME:skidder@gmail.com
+FN:Scott Kidder
+N:Kidder;Scott;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:98ff8a00907f8291478308acad230207
+item1.EMAIL;TYPE=INTERNET:bob@bz-technology.com
+FN:Bob Ziuchkovski (Business)
+N:Ziuchkovski;Bob;;;(Business)
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:42f350c378df367dc4f7bc07a07152e3
+item1.EMAIL;TYPE=INTERNET:support@sonetel.com
+FN:Sonetel Notification
+N:Notification;Sonetel;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:41ecf7ea77ef70b25a3ba46ccef654ec
+item1.EMAIL;TYPE=INTERNET:reservations@lesaintsulpice.com
+item2.EMAIL;TYPE=INTERNET:bookings@flatearth.co.nz
+FN:Reservations
+N:;Reservations;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

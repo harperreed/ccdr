@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d4984c052146ca837ab64f4cb8da6695
+item1.EMAIL;TYPE=INTERNET:spring.gunter@porterpanther.com
+item2.EMAIL;TYPE=INTERNET:spring_gunter@yahoo.com
+FN:Spring Gunter
+N:Gunter;Spring;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

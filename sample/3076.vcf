@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7e038f03e8b3e307b702efb93ea4e5c6
+item1.EMAIL;TYPE=INTERNET:e2e@galactic.io
+FN:General Galactic Finance
+N:Finance;Galactic;;General;
+item1.X-ABLABEL:
+END:VCARD

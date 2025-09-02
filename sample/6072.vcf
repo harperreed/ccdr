@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4c30c243e9508ea85f93e24c5427e9b6
+item1.EMAIL;TYPE=INTERNET:nigelsno@microsoft.com
+FN:Nigel Snoad
+N:Snoad;Nigel;;;
+item1.X-ABLABEL:
+END:VCARD

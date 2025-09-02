@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a399d04c62712bf1eae806e794a0a06f
+item1.EMAIL;TYPE=INTERNET:caity@chicagolandec.org
+item2.EMAIL;TYPE=INTERNET:caity@1871.com
+FN:Moran
+N:Moran;Caity;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

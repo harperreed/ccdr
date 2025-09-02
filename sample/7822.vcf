@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ba1886f1fdbb2ae56c5b69c5165171b5
+item1.EMAIL;TYPE=INTERNET:stephenlau@google.com
+FN:Stephen Lau
+N:Lau;Stephen;;;
+item1.X-ABLABEL:
+END:VCARD

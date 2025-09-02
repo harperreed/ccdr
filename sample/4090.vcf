@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7902098067e59d1ca11d98af71b09225
+item1.EMAIL;TYPE=INTERNET:jim@ocaventures.com
+FN:Jim Dugan
+N:Dugan;Jim;;;
+item1.X-ABLABEL:
+END:VCARD

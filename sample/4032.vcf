@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:23a5213d44f0e83c23547ee5fd1dd43b
+item1.EMAIL;TYPE=INTERNET:jerry@twit.tv
+FN:Jerry Wagley
+N:Wagley;Jerry;;;
+item1.X-ABLABEL:
+END:VCARD

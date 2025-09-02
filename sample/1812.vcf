@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a24e56d77e673b5c269e55126b9b1aaf
+item1.EMAIL;TYPE=INTERNET:cwalker@cct.org
+FN:Walker
+N:Walker;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

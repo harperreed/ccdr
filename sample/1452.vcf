@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:90e92018ef02ac00f0b4512fcf3129ef
+item1.EMAIL;TYPE=INTERNET:brian@donorpath.co
+FN:Brian Lauterbach
+N:Lauterbach;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

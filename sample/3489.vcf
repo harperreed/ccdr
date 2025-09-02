@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:47ae82cf44df8242d7ba0d9987af5b8b
+item1.EMAIL;TYPE=INTERNET:support@hipmunk.com
+FN:Hipmunk Support
+N:Support;Hipmunk;;;
+item1.X-ABLABEL:
+END:VCARD

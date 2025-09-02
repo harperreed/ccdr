@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3dd47f044df4c6e8da8f1a7f35852e4e
+item1.EMAIL;TYPE=INTERNET:jwong@actbluetech.com
+FN:Jason Wong
+N:Wong;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

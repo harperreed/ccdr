@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c40c9c595047c6823bc48b529b02223f
+item1.EMAIL;TYPE=INTERNET:dsmith@leye.com
+FN:Darryl Smith
+N:Smith;Darryl;;;
+item1.X-ABLABEL:
+END:VCARD

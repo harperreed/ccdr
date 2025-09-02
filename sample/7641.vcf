@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:42b1e146aed5615c5cf8d2b10e0fa66b
+item1.EMAIL;TYPE=INTERNET:simongill@gmail.com
+FN:Simon Gill
+N:Gill;Simon;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:004bd0867f18893a639ccc70f3744d6a
+item1.EMAIL;TYPE=INTERNET:support@simple.com
+FN:Chelsea from Simple
+N:Simple;Chelsea;from;;
+item1.X-ABLABEL:
+END:VCARD

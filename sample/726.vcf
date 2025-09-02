@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:baf1de8795afd5769c7ae42abb57d419
+item1.EMAIL;TYPE=INTERNET:allisonsword@kapowevents.com
+item2.EMAIL;TYPE=INTERNET:allison@kapowevents.com
+FN:Allison Sword
+N:Sword;Allison;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8c36fffbc54be937d117a71cbbfe0b92
+item1.EMAIL;TYPE=INTERNET:john.purrier@rackspace.com
+FN:John Purrier
+N:Purrier;John;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1c60c0c5c2f9aea2534c80930d4ed73a
+item1.EMAIL;TYPE=INTERNET:joe@simplegeo.com
+FN:Joseph Stump
+N:Stump;Joseph;;;
+item1.X-ABLABEL:
+END:VCARD

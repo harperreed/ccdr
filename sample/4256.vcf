@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8baae40ea9185bbaa32bf0c50d94d670
+item1.EMAIL;TYPE=INTERNET:jon.menaster@gmail.com
+FN:Jon M
+N:M;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

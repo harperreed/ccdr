@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:972a7ade189269aaafc0a529e19104e7
+item1.EMAIL;TYPE=INTERNET:michael@dwolla.com
+item2.EMAIL;TYPE=INTERNET:michael-srnk@upstreamapp.com
+item3.EMAIL;TYPE=INTERNET:michael@schonfeld.org
+FN:Michael Schonfeld
+N:Schonfeld;Michael;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5c37d0f4f48c5402087749f99b350f3b
+item1.EMAIL;TYPE=INTERNET:brian.andrews@sofwerx.org
+FN:Brian Andrews
+N:Andrews;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:60110ac40c68d49fb51ece7439c09cd8
+item1.EMAIL;TYPE=INTERNET:jim.franklin@sendgrid.com
+FN:Jim Franklin
+N:Franklin;Jim;;;
+item1.X-ABLABEL:
+END:VCARD

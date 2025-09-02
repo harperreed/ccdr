@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3cf4e1f492068909736d28b40febb09d
+item1.EMAIL;TYPE=INTERNET:knappy1@me.com
+FN:Brian Knappenberger
+N:Knappenberger;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

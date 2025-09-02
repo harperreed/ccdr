@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:15d7f00ecb64316341de059423686ee7
+item1.EMAIL;TYPE=INTERNET:erik_alum@reddit.com
+EMAIL;TYPE=INTERNET,HOME:hueypriest@gmail.com
+item2.EMAIL;TYPE=INTERNET:erik@reddit.com
+FN:Erik Martin
+N:Martin;Erik;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

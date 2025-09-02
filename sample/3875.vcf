@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e7e633904b33f413cca581bea79fc5ee
+item1.EMAIL;TYPE=INTERNET:jason.oconnor@hpe.com
+FN:O'Connor
+N:O'Connor;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

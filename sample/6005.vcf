@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:40d97db1ed1ea9870e8427b770799104
+item1.EMAIL;TYPE=INTERNET:newsletter@antimodular.com
+FN:Newsletter Antimodular
+N:Antimodular;Newsletter;;;
+item1.X-ABLABEL:
+END:VCARD

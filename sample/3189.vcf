@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:923f70d850cf91b501a818ddc18a1970
+item1.EMAIL;TYPE=INTERNET:workspacesupport@google.com
+FN:Google Workspace Support
+N:Support;Google;Workspace;;
+item1.X-ABLABEL:
+END:VCARD

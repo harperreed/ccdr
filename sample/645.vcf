@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5c8ad61929a55b5fa5bb5f7222d7e226
+item1.EMAIL;TYPE=INTERNET:asoble@gmail.com
+item2.EMAIL;TYPE=INTERNET:asoble@wegivewhen.com
+FN:Alex Soble
+N:Soble;Alex;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

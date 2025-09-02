@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d242ec697b1125f437765f6d19b7bf6a
+item1.EMAIL;TYPE=INTERNET:jane@plantsinc.biz
+FN:Jane Rodgers
+N:Rodgers;Jane;;;
+item1.X-ABLABEL:
+END:VCARD

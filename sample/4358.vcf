@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:74c4223a5a2b34965a991ee162c0ba57
+item1.EMAIL;TYPE=INTERNET:josh@baremetrics.io
+FN:Josh Pigford
+N:Pigford;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

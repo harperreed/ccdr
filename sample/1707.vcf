@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1eed2df6f140d55e5345fb8aae76fbbe
+item1.EMAIL;TYPE=INTERNET:Charlie@altafutures.com
+FN:Charlie Brown
+N:Brown;Charlie;;;
+item1.X-ABLABEL:
+END:VCARD

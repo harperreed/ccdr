@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4ea107c5ea7b7a237c7daed08f9d8814
+item1.EMAIL;TYPE=INTERNET:colin@paragraph.xyz
+FN:Colin Armstrong
+N:Armstrong;Colin;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9d6628f411273e183b0c3752c1009baa
+item1.EMAIL;TYPE=INTERNET:Robert@zakon.org
+FN:Robert H’obbes’ Zakon
+N:Zakon;Robert;H’obbes’;;
+item1.X-ABLABEL:
+END:VCARD

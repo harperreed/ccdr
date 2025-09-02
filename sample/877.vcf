@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3e48c6aee1d75db5b13f1cd92d6efc5c
+item1.EMAIL;TYPE=INTERNET:Andy@booth.com
+FN:Andy Booth
+N:Booth;Andy;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7144cbd5c4a62e8958cf029a4749b0f2
+item1.EMAIL;TYPE=INTERNET:sean@srcurran.com
+EMAIL;TYPE=INTERNET,HOME:srcurran@gmail.com
+FN:Sean Curran
+N:Curran;Sean;;;
+item1.X-ABLABEL:
+END:VCARD

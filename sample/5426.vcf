@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7b3cfcd8c6af3d2f85ce00ca6626fbf6
+item1.EMAIL;TYPE=INTERNET:zak.nugent@scalaranalytics.com
+item2.EMAIL;TYPE=INTERNET:matt.stapleton@scalaranalytics.com
+FN:Matt Stapleton
+N:Stapleton;Matt;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

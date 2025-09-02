@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ddced8723d2be5c5f7b492195877ad55
+item1.EMAIL;TYPE=INTERNET:kcooper@google.com
+FN:Kim Cooper
+N:Cooper;Kim;;;
+item1.X-ABLABEL:
+END:VCARD

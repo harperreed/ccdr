@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:710aa88b31dda0a66b826945cad8276f
+item1.EMAIL;TYPE=INTERNET:marcel@upperhouse.com
+item2.EMAIL;TYPE=INTERNET:MarcelThoma@swirehotels.com
+FN:Marcel Thoma
+N:Thoma;Marcel;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

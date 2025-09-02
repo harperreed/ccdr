@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d4f282a87d2e3f51bd2cb5095221f2cb
+item1.EMAIL;TYPE=INTERNET:me@jonathanmoss.me
+FN:Jon Moss
+N:Moss;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

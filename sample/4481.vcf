@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e5fc2c0161e9843a169071468e04d787
+item1.EMAIL;TYPE=INTERNET:kaeya@swaypayit.com
+item2.EMAIL;TYPE=INTERNET:kaeya@alcamy.co
+FN:Kaeya Majmundar
+N:Majmundar;Kaeya;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

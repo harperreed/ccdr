@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bdea75e42b72207fb4a6372a411ef3f5
+item1.EMAIL;TYPE=INTERNET:sales@linedoteditions.com
+FN:Line Dot sales
+N:sales;Line;Dot;;
+item1.X-ABLABEL:
+END:VCARD

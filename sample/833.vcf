@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8fe35c9803c20c6bb39d43648a309a7b
+item1.EMAIL;TYPE=INTERNET:abbetts@gmail.com
+FN:Andrew Betts
+N:Betts;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

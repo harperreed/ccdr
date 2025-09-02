@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:55433c8dfc4c1d75c0d420751dd1ab7f
+item1.EMAIL;TYPE=INTERNET:mmanor@thoughtbot.com
+FN:Michael Manor
+N:Manor;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

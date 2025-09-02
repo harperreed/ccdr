@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fd48d28b71e7969f881d313b8fc3cef8
+item1.EMAIL;TYPE=INTERNET:jason@jasonwebley.com
+EMAIL;TYPE=INTERNET,HOME:jason.webley@gmail.com
+FN:Jason Webley
+N:Webley;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

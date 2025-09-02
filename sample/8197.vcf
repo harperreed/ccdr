@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cf4ca50f287f6d7f4e665bd7373795b3
+item1.EMAIL;TYPE=INTERNET:thomasmuller@me.com
+FN:Thomas Muller
+N:Muller;Thomas;;;
+item1.X-ABLABEL:
+END:VCARD

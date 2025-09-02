@@ -1,0 +1,35 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:af284975ac09794b15b990d352bdaa03
+ADR;TYPE=HOME:;;;;Tokyo;142-0063;Japan
+ADR;TYPE=HOME:;;Tokyo Japan Tokyo;;Tokyo;142-0063;Japan
+ADR;TYPE=HOME:;;Tokyo;;Tokyo;142-0063;Japan
+ADR;TYPE=HOME:;;Tokyo Tokyo;;Tokyo;142-0063;Japan
+ADR;TYPE=WORK:;;EBIYA BLDG 6F. 5-1-28 Minomi-Aoyama;Minato-ku;Tokyo;107-006
+ 2;JAPAN
+BDAY:19750218
+EMAIL;TYPE=INTERNET:kodaman@gmail.com
+EMAIL;TYPE=INTERNET:kodaman@lopan-hopper.com
+EMAIL;TYPE=INTERNET:kodaman@i.softbank.jp
+FN:Tsutomu Kodama
+N:Kodama;Tsutomu;;;
+NOTE:japan-hopper.com\;\n\nWorked for IBM Japan -> Nasdaq Japan -> KPFA Rad
+ io in San francisco -> woked as a Radio DJ \, a writer on C-net Japan -> J
+ apan-hopper-> started Kotodamaya.com\n\nMy life is adventure!\nLocation: n
+ ull\nFacebook: tsutomu.kodama\nWebsite: \nHometown: null
+item2.ORG:japan-hopper.com
+item3.ORG:japan-hopper.com\\eof
+item5.ORG:Kotodamaya.com
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzEjQmmpwH7TY1iuYQys_n0slaDkjA0rIlMTWcKE0h9llJJ17g-V
+TEL;TYPE=CELL:+819014681302
+item1.TEL:+81334797726
+item4.TITLE:Director
+item6.TITLE:Podcast/Writ/Webmast+er
+URL;TYPE=WORK://www.japan-hopper.com
+item1.X-ABLABEL:workFax
+item2.X-ABLABEL:Other
+item3.X-ABLABEL:Work
+item4.X-ABLABEL:Work
+item5.X-ABLABEL:Work
+item6.X-ABLABEL:Work
+END:VCARD

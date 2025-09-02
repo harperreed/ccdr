@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0dbc41754d5eac89339b5d8eef865e96
+item1.EMAIL;TYPE=INTERNET:grove@grove.io
+FN:Grove Team
+N:Team;Grove;;;
+item1.X-ABLABEL:
+END:VCARD

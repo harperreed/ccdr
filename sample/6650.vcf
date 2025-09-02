@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:15b3426df72ee82bf80dddaac13aab28
+item1.EMAIL;TYPE=INTERNET:reno@wiseful.co
+item2.EMAIL;TYPE=INTERNET:reno@bewiseful.com
+FN:Reno Perry
+N:Perry;Reno;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

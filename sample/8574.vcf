@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a8f90c8092c85f7afffd064cbc4451b7
+item1.EMAIL;TYPE=INTERNET:vlad@sitalo.org
+FN:Vladyslav Sitalo
+N:Sitalo;Vladyslav;;;
+item1.X-ABLABEL:
+END:VCARD

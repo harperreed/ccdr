@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:484e23dee340f167f59ae933cc8a0fdb
+item1.EMAIL;TYPE=INTERNET:ronaldho@google.com
+FN:Ronald Ho
+N:Ho;Ronald;;;
+item1.X-ABLABEL:
+END:VCARD

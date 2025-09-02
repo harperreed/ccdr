@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7765edf148dfaa5142cb00d72edd27b7
+item1.EMAIL;TYPE=INTERNET:jack@haz.com
+FN:Jack Hazzard
+N:Hazzard;Jack;;;
+item1.X-ABLABEL:
+END:VCARD

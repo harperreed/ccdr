@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a6e0a4add3f29ade0eae1909cbcfe2e2
+item1.EMAIL;TYPE=INTERNET:root@a10k.co
+FN:Travis Dent
+N:Dent;Travis;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a0f753b4ac6e6d4993535753f05d26ea
+item1.EMAIL;TYPE=INTERNET:mike@chicagobifold.com
+FN:Mike Wallace
+N:Wallace;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

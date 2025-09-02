@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1bb0d0f273dde4bfcae17a23a1c8b378
+item1.EMAIL;TYPE=INTERNET:andy@indinero.com
+FN:Andy Su
+N:Su;Andy;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:279f9983a9225ebaf1b5505b35060ef4
+item1.EMAIL;TYPE=INTERNET:michael@wapolabs.com
+FN:Michael Ferguson
+N:Ferguson;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

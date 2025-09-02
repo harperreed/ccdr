@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8aa59bfdbda9aa8774c4ecaefb46d293
+item1.EMAIL;TYPE=INTERNET:jim.bentz@oncloudone.net
+FN:Jim Bentz
+N:Bentz;Jim;;;
+item1.X-ABLABEL:
+END:VCARD

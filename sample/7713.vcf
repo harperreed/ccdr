@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:01bd2b2f9fbaec7bb95c68f78b56a0ff
+item1.EMAIL;TYPE=INTERNET:Orders@sonos.com
+FN:Sonos Orders
+N:Orders;Sonos;;;
+item1.X-ABLABEL:
+END:VCARD

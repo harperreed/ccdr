@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bbb39ebefa37f7f309edef2f3c5ae7f9
+item1.EMAIL;TYPE=INTERNET:viola.werner@credit-suisse.com
+FN:Werner
+N:Werner;Viola;;;
+item1.X-ABLABEL:
+END:VCARD

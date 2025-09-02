@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6e78595fe082283f3b5cff7c76aa3e69
+item1.EMAIL;TYPE=INTERNET:hello@theinformation.com
+FN:Jessica Lessin
+N:Lessin;Jessica;;;
+item1.X-ABLABEL:
+END:VCARD

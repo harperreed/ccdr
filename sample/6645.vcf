@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:667cc57d5a4bf54e846d0679dab14307
+item1.EMAIL;TYPE=INTERNET:remi@8tracks.com
+EMAIL;TYPE=INTERNET,HOME:rgabillet@gmail.com
+FN:Remi Gabillet
+N:Gabillet;Remi;;;
+item1.X-ABLABEL:
+END:VCARD

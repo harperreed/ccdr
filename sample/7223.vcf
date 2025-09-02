@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ce397dbaf92b66db552d27496f882f5e
+item1.EMAIL;TYPE=INTERNET:russ@userglue.com
+FN:Russ Unger
+N:Unger;Russ;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a864579aae739ac29b08b02eccc8b4cb
+item1.EMAIL;TYPE=INTERNET:frank@spacecurve.com
+FN:Frank Giuliano
+N:Giuliano;Frank;;;
+item1.X-ABLABEL:
+END:VCARD

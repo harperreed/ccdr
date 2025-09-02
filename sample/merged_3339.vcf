@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:431fc826-4bb2-437b-937b-15ceec0f1da2
+item1.EMAIL;TYPE=INTERNET:harper.reed@getbraintree.com
+EMAIL:harper.reed@getbraintree.com
+EMAIL:harper@getbraintree.com
+FN:harper.reed
+N:reed;harper.;;;
+END:VCARD

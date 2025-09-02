@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2d98fe5f235b123ee2d32108c1171aeb
+item1.EMAIL;TYPE=INTERNET:ebeug@etsy.com
+FN:Eric Beug
+N:Beug;Eric;;;
+item1.X-ABLABEL:
+END:VCARD

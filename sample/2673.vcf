@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a99c48223dd1526a346a4e16dfe1c3f8
+item1.EMAIL;TYPE=INTERNET:hello@eleventhirtyshop.com
+FN:Eleven Thirty
+N:Thirty;Eleven;;;
+item1.X-ABLABEL:
+END:VCARD

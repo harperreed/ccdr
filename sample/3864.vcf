@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8490dee187b1c7379b190f6fa1ed4ab7
+item1.EMAIL;TYPE=INTERNET:me@jfiedler.com
+FN:Jason Fiedler
+N:Fiedler;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

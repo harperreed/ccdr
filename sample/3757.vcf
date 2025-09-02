@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fc092f6d5445d12dcf36ac7efe1a2966
+item1.EMAIL;TYPE=INTERNET:jakub@estimote.com
+FN:Jakub Krzych
+N:Krzych;Jakub;;;
+item1.X-ABLABEL:
+END:VCARD

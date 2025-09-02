@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3c43741096cce005d178ab0a14ee2bef
+item1.EMAIL;TYPE=INTERNET:joe@chicagohumanities.org
+FN:Joe Engleman
+N:Engleman;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

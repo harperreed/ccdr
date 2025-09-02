@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:027e636f364df2ecc282da70c9abe781
+item1.EMAIL;TYPE=INTERNET:steve@guipeople.com
+FN:Steve Ablett
+N:Ablett;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

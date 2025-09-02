@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:10c5b18e78ff34d78201a26bedc91ed2
+item1.EMAIL;TYPE=INTERNET:s@estimote.com
+item2.EMAIL;TYPE=INTERNET:steve@estimote.com
+FN:Steve Cheney
+N:Cheney;Steve;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

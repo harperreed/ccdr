@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7d71a7145b22379f0ea3a62b4c3cd68f
+item1.EMAIL;TYPE=INTERNET:jim@syncsolver.com
+FN:Jim McAndrew
+N:McAndrew;Jim;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:942203deb16be70075e15251a59c6879
+item1.EMAIL;TYPE=INTERNET:support@withings.com
+FN:Withings Support
+N:Support;Withings;;;
+item1.X-ABLABEL:
+END:VCARD

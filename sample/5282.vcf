@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:626e251463d3e8f0a7dfac0ae9ad33d5
+item1.EMAIL;TYPE=INTERNET:mark@kohort.com
+FN:Mark Davis
+N:Davis;Mark;;;
+item1.X-ABLABEL:
+END:VCARD

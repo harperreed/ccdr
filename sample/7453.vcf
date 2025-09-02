@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:719a5fda2dbe7b5fe489324169c328a0
+item1.EMAIL;TYPE=INTERNET:info@meetup.com
+FN:Scott Heiferman
+N:HQ;Scott;Heiferman\, Meetup;;
+item1.X-ABLABEL:
+END:VCARD

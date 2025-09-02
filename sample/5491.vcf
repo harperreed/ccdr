@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cbd91dabbe89aaa87d2b698f2d702f7b
+item1.EMAIL;TYPE=INTERNET:tholl@theeuropean.de
+item2.EMAIL;TYPE=INTERNET:Max.Tholl@extern.tagesspiegel.de
+FN:Max Tholl
+N:Tholl;Max;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

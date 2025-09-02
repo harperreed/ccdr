@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:76b47ba9b8565d63e9a42eb35076b0a2
+item1.EMAIL;TYPE=INTERNET:moishel@google.com
+FN:Moishe Lettvin
+N:Lettvin;Moishe;;;
+item1.X-ABLABEL:
+END:VCARD

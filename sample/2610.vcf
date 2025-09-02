@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d65fa210f68f26ba7a3968d22f7cad33
+item1.EMAIL;TYPE=INTERNET:subscriptions@service.economist.com
+FN:The Economist
+N:Economist;;;The;
+item1.X-ABLABEL:
+END:VCARD

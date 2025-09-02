@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:52ee91c309255771cd7f79d1693fbfc2
+item1.EMAIL;TYPE=INTERNET:sims.peter@gmail.com
+FN:Peter Sims
+N:Sims;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

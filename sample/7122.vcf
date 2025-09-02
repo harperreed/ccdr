@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6918c6b0c3f0d88eaa328cfe510dada3
+item1.EMAIL;TYPE=INTERNET:bob@redflash.com
+FN:Robert Jordan
+N:Jordan;Robert;;;
+NOTE:Location: Northbrook\, Illinois\nFacebook: interimCEO\nWebsite: \nHome
+ town:
+item1.X-ABLABEL:
+END:VCARD

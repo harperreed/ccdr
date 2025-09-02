@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:dc26e71a66a94c131f8e4875e73d66d8
+item1.EMAIL;TYPE=INTERNET:patrick@kooperative-berlin.de
+FN:Patrick Stegemann KOOPERATIVE BERLIN
+N:BERLIN;Patrick;Stegemann KOOPERATIVE;;
+item1.X-ABLABEL:
+END:VCARD

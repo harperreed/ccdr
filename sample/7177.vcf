@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3eee90f01a196c6d78786924338cbe0c
+item1.EMAIL;TYPE=INTERNET:roman@termius.com
+FN:Roman Kudiyarov
+N:Kudiyarov;Roman;;;
+item1.X-ABLABEL:
+END:VCARD

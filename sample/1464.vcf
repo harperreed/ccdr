@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:25ad7cae1344c1f61c8d022b45d47c5f
+item1.EMAIL;TYPE=INTERNET:brian@weremagnetic.com
+FN:brian schultz
+N:schultz;brian;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:50321bf0-c9c3-40e7-83ea-3b06e75743cf
+item1.EMAIL;TYPE=INTERNET:esvelt@media.mit.edu
+EMAIL:esvelt@media.mit.edu
+EMAIL:esvelt@mit.edu
+FN:Kevin Esvelt
+N:Esvelt;Kevin;;;
+END:VCARD

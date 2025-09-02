@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0cab766c111ea3768e08fd11aa25a50d
+item1.EMAIL;TYPE=INTERNET:harry@citybureau.org
+FN:Harry Backlund
+N:Backlund;Harry;;;
+item1.X-ABLABEL:
+END:VCARD

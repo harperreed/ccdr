@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2c83c71cec64617a526c97714a7d65df
+item1.EMAIL;TYPE=INTERNET:m01rjl26h3bm6e814700fc163b73689735ef78b486135@rep
+ ly.kickstarter.com
+item2.EMAIL;TYPE=INTERNET:m031g826h3bm687b12a5606d0fe4b35e73e038cc21220@rep
+ ly.kickstarter.com
+item3.EMAIL;TYPE=INTERNET:m02p5xi6h3bm6934c11ee5e6d972911302412070bd09d@rep
+ ly.kickstarter.com
+FN:Reply Through Kickstarter
+N:Kickstarter;Reply;Through;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8f5e1d7ea7de3c7e0a723610490d4eb3
+item1.EMAIL;TYPE=INTERNET:pedrolopes@cs.uchicago.edu
+FN:Pedro Lopes
+N:Lopes;Pedro;;;
+item1.X-ABLABEL:
+END:VCARD

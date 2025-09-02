@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7ccb81ec15380568c4bb0069d899d709
+item1.EMAIL;TYPE=INTERNET:contact@pendleradio.org
+FN:Pendle Radio
+N:Radio;Pendle;;;
+item1.X-ABLABEL:
+END:VCARD

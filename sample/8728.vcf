@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1db20f3fc191dafb03fbb82a05d0bb15
+item1.EMAIL;TYPE=INTERNET:masumoto@elephant-design.com
+FN:Yosuke Masumoto
+N:Masumoto;Yosuke;;;
+item1.X-ABLABEL:
+END:VCARD

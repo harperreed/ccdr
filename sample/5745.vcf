@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6dff74ee2ef98a7998753da618081b7a
+item1.EMAIL;TYPE=INTERNET:mgodlewski@ideo.com
+FN:Mike Godlewski
+N:Godlewski;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

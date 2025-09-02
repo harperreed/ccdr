@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:43befea2013192c3e65970638091770f
+item1.EMAIL;TYPE=INTERNET:om@gigaom.com
+item2.EMAIL;TYPE=INTERNET:gigaom@gmail.com
+FN:Om Malik
+N:Malik;Om;;;
+item3.URL:http\\://www.google.com/profiles/103171849011748425097
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

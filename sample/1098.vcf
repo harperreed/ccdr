@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d29f15a03d6dd4febd9a54d931e3ba54
+item1.EMAIL;TYPE=INTERNET:austin@racket.com
+FN:Austin Petersmith
+N:Petersmith;Austin;;;
+item1.X-ABLABEL:
+END:VCARD

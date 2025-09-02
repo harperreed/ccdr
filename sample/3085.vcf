@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c888755b41ab4565519c112f4d6f32cf
+item1.EMAIL;TYPE=INTERNET:gjlevitt@gmail.com
+EMAIL;TYPE=INTERNET,HOME:gary@madmimi.com
+FN:Gary
+N:;Gary;;;
+item1.X-ABLABEL:
+END:VCARD

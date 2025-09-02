@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b5a91fe7331cc716db6518243806a281
+item1.EMAIL;TYPE=INTERNET:todd.morrill@staunchrobots.com
+EMAIL;TYPE=INTERNET,HOME:todd@toddmorrill.com
+FN:Todd Morrill
+N:Morrill;Todd;;;
+item1.X-ABLABEL:
+END:VCARD

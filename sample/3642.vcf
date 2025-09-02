@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:255c83c5503ed2fcf03c41e0c53cb459
+item1.EMAIL;TYPE=INTERNET:InstituteCalendar@cso.org
+FN:Institute Calendar
+N:Calendar;Institute;;;
+item1.X-ABLABEL:
+END:VCARD

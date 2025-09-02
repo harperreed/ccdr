@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:237fd87fdc8d08b75e8d23941a0d1f5f
+item1.EMAIL;TYPE=INTERNET:fiona-8u02@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:fiona-c90o@reply.artsy.net
+item3.EMAIL;TYPE=INTERNET:fiona-blvx@reply.artsy.net
+FN:Fiona Peischl
+N:Peischl;Fiona;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

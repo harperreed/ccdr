@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bdb8d14938d8266b96b4ef17673ac345
+item1.EMAIL;TYPE=INTERNET:josh.hendler@purpose.com
+FN:Josh Hendler
+N:Hendler;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

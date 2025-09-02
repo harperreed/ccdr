@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f32a6a44608d5106509ed94faf738a2e
+item1.EMAIL;TYPE=INTERNET:alex@openaxis.com
+FN:Alex Damianou
+N:Damianou;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

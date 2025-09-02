@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8308508ea43995021ab7608dba62e09d
+item1.EMAIL;TYPE=INTERNET:genek@itrevolution.net
+FN:Gene Kim
+N:Kim;Gene;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cc15f9d83c3bc6665d1956592e3e7f4d
+item1.EMAIL;TYPE=INTERNET:steve@steveklabnik.com
+FN:Steve Klabnik
+N:Klabnik;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

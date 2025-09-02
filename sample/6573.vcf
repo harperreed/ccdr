@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ebc59b1b087f7c35406e9f5357b8edde
+item1.EMAIL;TYPE=INTERNET:rdegges@telephonyresearch.com
+EMAIL;TYPE=INTERNET,HOME:rdegges@gmail.com
+FN:Randall Degges
+N:Degges;Randall;;;
+item1.X-ABLABEL:
+END:VCARD

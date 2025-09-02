@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:26ada5c3d4d16e3fe80298929ef24f07
+item1.EMAIL;TYPE=INTERNET:help@taskrabbit.com
+FN:TaskRabbit Support
+N:Support;TaskRabbit;;;
+item1.X-ABLABEL:
+END:VCARD

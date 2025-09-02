@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6dd36478da1f36c8df2ffb239dddb5cf
+item1.EMAIL;TYPE=INTERNET:info@birchbox.com
+FN:Birchbox Info
+N:Info;Birchbox;;;
+item1.X-ABLABEL:
+END:VCARD

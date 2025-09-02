@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7ecac8a14932e4c07a3f9502d0b39f8e
+item1.EMAIL;TYPE=INTERNET:eloeb@salesforce.com
+FN:Eric Loeb
+N:Loeb;Eric;;;
+item1.X-ABLABEL:
+END:VCARD

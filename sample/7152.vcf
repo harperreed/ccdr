@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d2ebd0ed593a964fb09dade4a6e7e257
+item1.EMAIL;TYPE=INTERNET:robyn@team-arc.com
+item2.EMAIL;TYPE=INTERNET:robyn@stgresults.com
+FN:Robyn Kanner
+N:Kanner;Robyn;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

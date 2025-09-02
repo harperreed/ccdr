@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1c49e47127408aca0b3c539a237624cc
+item1.EMAIL;TYPE=INTERNET:liyan@filepicker.io
+EMAIL;TYPE=INTERNET,HOME:ldchang@gmail.com
+FN:Liyan David Chang
+N:Chang;Liyan;David;;
+item1.X-ABLABEL:
+END:VCARD

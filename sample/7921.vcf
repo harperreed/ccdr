@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:42e061e885c69b3b9dc24cd39b30338d
+item1.EMAIL;TYPE=INTERNET:support@airtable.com
+FN:Support
+N:;Support;;;
+item1.X-ABLABEL:
+END:VCARD

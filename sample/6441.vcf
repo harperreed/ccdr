@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b738621d817e4cc2cf5a153cfeb37063
+item1.EMAIL;TYPE=INTERNET:news@pitchbook.com
+FN:PitchBook News
+N:News;PitchBook;;;
+item1.X-ABLABEL:
+END:VCARD

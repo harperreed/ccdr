@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:233db1682b9b7158e3b12a0eee57db57
+item1.EMAIL;TYPE=INTERNET:mik@tattoodo.com
+EMAIL;TYPE=INTERNET,HOME:mik@mitoca.com
+FN:Mik Thobo-Carlsen
+N:Thobo-Carlsen;Mik;;;
+item1.X-ABLABEL:
+END:VCARD

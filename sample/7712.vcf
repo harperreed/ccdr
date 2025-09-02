@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6ad7be38e35768c08eeeb8e5a82e26a2
+item1.EMAIL;TYPE=INTERNET:betateam@sonos.com
+FN:Sonos Beta Team
+N:Team;Sonos;Beta;;
+item1.X-ABLABEL:
+END:VCARD

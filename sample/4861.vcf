@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1a6fc8323185a61b4955f42cc14f44db
+item1.EMAIL;TYPE=INTERNET:Larry.Higgs@tfa.edu
+FN:Larry Higgs
+N:Higgs;Larry;;;
+item1.X-ABLABEL:
+END:VCARD

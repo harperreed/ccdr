@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1c590c9f3d61e041dc5ddbcf0a33c849
+item1.EMAIL;TYPE=INTERNET:taylor@mailgunhq.com
+FN:Taylor Wakefield
+N:Wakefield;Taylor;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f6bf8725b9a8f21371126d44dd1d7b19
+item1.EMAIL;TYPE=INTERNET:success@digitalocean.com
+FN:Tyler @ DigitalOcean
+N:DigitalOcean;Tyler;@;;
+item1.X-ABLABEL:
+END:VCARD

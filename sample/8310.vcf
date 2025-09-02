@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f68e0b306b2dbdd893f57075fb6ff7d3
+item1.EMAIL;TYPE=INTERNET:tom.f.milner@gmail.com
+FN:Tom Milner
+N:Milner;Tom;;;
+item1.X-ABLABEL:
+END:VCARD

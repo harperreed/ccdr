@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9be55c31fd18565bd33aecf8464ee269
+item1.EMAIL;TYPE=INTERNET:enigma@turingstudio.com
+FN:alex black
+N:black;alex;;;
+item1.X-ABLABEL:
+END:VCARD

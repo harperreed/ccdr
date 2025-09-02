@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e6f54a6dd4f1a1175784af9e7c93c8c7
+item1.EMAIL;TYPE=INTERNET:peter.rees@yahoo.com
+FN:Peter Rees
+N:Rees;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1f2a64cf18c5d4ddb1d98b3bcfa372e7
+item1.EMAIL;TYPE=INTERNET:korewireless@service-now.com
+FN:KORE Service Portal
+N:Portal;KORE;Service;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5d328dec53cc34dad136f005114b473a
+item1.EMAIL;TYPE=INTERNET:v.norris@whistles.co.uk
+FN:Virginia Norris
+N:Norris;Virginia;;;
+item1.X-ABLABEL:
+END:VCARD

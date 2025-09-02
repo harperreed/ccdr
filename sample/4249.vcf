@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:aa9e1864f33848ee01b639a116027e14
+item1.EMAIL;TYPE=INTERNET:henshaw@gmail.com
+FN:Jon Henshaw
+N:Henshaw;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e412c1ad186dcaa336158e4c3806058b
+item1.EMAIL;TYPE=INTERNET:kashishg@hightouch.io
+item2.EMAIL;TYPE=INTERNET:kashishg@carry.travel
+FN:Kash Gupta
+N:Gupta;Kash;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

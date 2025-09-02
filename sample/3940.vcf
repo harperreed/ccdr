@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8beae04bcfac820f62e79b1ba3ac911d
+item1.EMAIL;TYPE=INTERNET:jm@jeffreymillman.com
+EMAIL;TYPE=INTERNET,HOME:jeff@jeffreymillman.com
+FN:Jeff Millman
+N:Millman;Jeff;;;
+item1.X-ABLABEL:
+END:VCARD

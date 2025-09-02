@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:31f43bd5d8ed815c6ba57231ee74dfbc
+item1.EMAIL;TYPE=INTERNET:alex@yourdocumentor.com
+FN:DocuMentor Engineering
+N:Engineering;DocuMentor;;;
+item1.X-ABLABEL:
+END:VCARD

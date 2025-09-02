@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:65646cc3b7839aa032bedd482808bce8
+item1.EMAIL;TYPE=INTERNET:richard@claralabs.com
+FN:Richard Doyle
+N:Doyle;Richard;;;
+item1.X-ABLABEL:
+END:VCARD

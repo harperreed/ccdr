@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9e793745bff4cb44166365dae2f65c04
+item1.EMAIL;TYPE=INTERNET:diego@beachmint.com
+FN:Diego Berdakin
+N:Berdakin;Diego;;;
+item1.X-ABLABEL:
+END:VCARD

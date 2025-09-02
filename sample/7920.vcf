@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9b848dbe85fea4c2014e054c27513be0
+item1.EMAIL;TYPE=INTERNET:support@privacy.com
+FN:Support
+N:;Support;;;
+item1.X-ABLABEL:
+END:VCARD

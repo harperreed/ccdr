@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e2eafc03-d0bc-4653-a91c-7a192d783df5
+item1.EMAIL;TYPE=INTERNET:nick@madeworn.com
+EMAIL:nick@madeworn.com
+EMAIL:info@madeworn.com
+FN:MadeWorn
+N:;MadeWorn;;;
+END:VCARD

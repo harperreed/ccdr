@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7f9e06660cb90541ea0f874bc43ecd94
+item1.EMAIL;TYPE=INTERNET:cs@inventables.com
+FN:Cust.Service
+N:Service;Cust.;;;
+item1.X-ABLABEL:
+END:VCARD

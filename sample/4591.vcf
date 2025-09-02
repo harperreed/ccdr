@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2dfe17805f93689b338ecfe2301ca588
+item1.EMAIL;TYPE=INTERNET:rebecca@rsquaredcommunication.com
+item2.EMAIL;TYPE=INTERNET:katie@rsquaredcommunication.com
+FN:Katie Wattie
+N:Wattie;Katie;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

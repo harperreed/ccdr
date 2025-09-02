@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1bbb7c16af754a91b089143756b3fd90
+item1.EMAIL;TYPE=INTERNET:support@wealthfront.com
+FN:Wealthfront Support
+N:Support;Wealthfront;;;
+item1.X-ABLABEL:
+END:VCARD

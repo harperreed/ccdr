@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:80bac9588d4e13144425ad7e62ff5ac3
+item1.EMAIL;TYPE=INTERNET:toni@joingenesis.org
+FN:Toni Witt
+N:Witt;Toni;;;
+item1.X-ABLABEL:
+END:VCARD

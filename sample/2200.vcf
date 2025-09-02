@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:480cb10d35f347dd5fa624126ef6a1c1
+item1.EMAIL;TYPE=INTERNET:bryanparkdesign@gmail.com
+item2.EMAIL;TYPE=INTERNET:daniel.puissant@hhgroup.us
+FN:daniel puissant
+N:puissant;daniel;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

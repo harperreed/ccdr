@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c853da5d9e3a149729a462cd1fdb5e78
+item1.EMAIL;TYPE=INTERNET:chris@bloomfilter.app
+FN:Chris Stoll
+N:Stoll;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

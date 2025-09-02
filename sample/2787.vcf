@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2c93e1fead0f8b41cae12e60245095c0
+item1.EMAIL;TYPE=INTERNET:erichanna@gmail.com
+EMAIL;TYPE=INTERNET,HOME:eric@sorbie.com
+FN:eric hanna
+N:hanna;eric;;;
+item1.X-ABLABEL:
+END:VCARD

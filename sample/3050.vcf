@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:552f7793604a3c5e136ab4656884d31b
+item1.EMAIL;TYPE=INTERNET:hello@fuzzymath.com
+FN:fuzzy math
+N:math;fuzzy;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9cc97a6a8b688367e2f53d7e6c2fd121
+item1.EMAIL;TYPE=INTERNET:james@pinweel.com
+EMAIL;TYPE=INTERNET,HOME:james.tillinghast@gmail.com
+FN:James Tillinghast
+N:Tillinghast;James;;;
+item1.X-ABLABEL:
+END:VCARD

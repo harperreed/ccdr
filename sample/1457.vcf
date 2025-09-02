@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fc49f3bf33e898238acdc85fc7674140
+item1.EMAIL;TYPE=INTERNET:brian@simple.com
+FN:Brian Merritt
+N:Merritt;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

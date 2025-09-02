@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0bcd9ce865af79a572654277d9b07fd0
+item1.EMAIL;TYPE=INTERNET:michael@sxsw.com
+FN:Michael Brown
+N:Brown;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

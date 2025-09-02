@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6fe3deb4f8d481840de7c41ad33364d4
+item1.EMAIL;TYPE=INTERNET:support@dreamhost.com
+FN:DreamHost Customer Support Team
+N:Team;DreamHost;Customer Support;;
+item1.X-ABLABEL:
+END:VCARD

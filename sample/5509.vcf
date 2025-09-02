@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a8662bbf9b0a890ba82d297a6ee8efac
+item1.EMAIL;TYPE=INTERNET:emily@ted.com
+FN:McManus Emily
+N:Emily;McManus;;;
+item1.X-ABLABEL:
+END:VCARD

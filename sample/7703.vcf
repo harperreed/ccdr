@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ff08056ee14d5d1ba821a8e0d4d36482
+item1.EMAIL;TYPE=INTERNET:solomon@dotcloud.com
+EMAIL;TYPE=INTERNET,HOME:solomon.hykes@gmail.com
+FN:Solomon Hykes
+N:Hykes;Solomon;;;
+item1.X-ABLABEL:
+END:VCARD

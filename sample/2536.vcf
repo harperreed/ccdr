@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:26712edb2426b067b38d25fb52d64f20
+item1.EMAIL;TYPE=INTERNET:doug@randpaul.com
+item2.EMAIL;TYPE=INTERNET:doug@randpaul2016.com
+FN:Doug Stafford
+N:Stafford;Doug;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

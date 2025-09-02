@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1c62839980f68e0e8b1e587f9227844a
+item1.EMAIL;TYPE=INTERNET:shickey@blurb.com
+FN:Sarah Hickey
+N:Hickey;Sarah;;;
+item1.X-ABLABEL:
+END:VCARD

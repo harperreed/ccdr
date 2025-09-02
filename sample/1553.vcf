@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:681bdb78786d50446cc8ccee9697c398
+item1.EMAIL;TYPE=INTERNET:hey@cal.com
+FN:Cal.com
+N:com;Cal.;;;
+item1.X-ABLABEL:
+END:VCARD

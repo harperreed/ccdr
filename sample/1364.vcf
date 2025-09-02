@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9215c3ebdd934df12d3f287a057af5d8
+item1.EMAIL;TYPE=INTERNET:brad@bradfrost.com
+FN:Brad Frost
+N:Frost;Brad;;;
+item1.X-ABLABEL:
+END:VCARD

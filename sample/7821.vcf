@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3e155118411cdb1bba200b124b2eff34
+item1.EMAIL;TYPE=INTERNET:sgoode@es2.com
+FN:Stephen Goode
+N:Goode;Stephen;;;
+item1.X-ABLABEL:
+END:VCARD

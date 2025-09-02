@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0123bc95a860b469abaffcda3b92ead8
+item1.EMAIL;TYPE=INTERNET:blitherocher@gmail.com
+FN:Blithe Rocher
+N:Rocher;Blithe;;;
+item1.X-ABLABEL:
+END:VCARD

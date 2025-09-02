@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fb9202e08e49bd369c4d02d19f7e7724
+item1.EMAIL;TYPE=INTERNET:lohr@nytimes.com
+FN:Lohr
+N:Lohr;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

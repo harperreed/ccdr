@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f81426f64ec49cbfe3de7d6cd58bfe04
+item1.EMAIL;TYPE=INTERNET:mark@zynga.com
+FN:Mark Pincus
+N:Pincus;Mark;;;
+item2.URL:http\\://www.google.com/profiles/101094440579835956866
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

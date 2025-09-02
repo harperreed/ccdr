@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0e3dc90ee25aec018526b69181583d87
+item1.EMAIL;TYPE=INTERNET:jeff@noredink.com
+EMAIL;TYPE=INTERNET,HOME:jscheur@gmail.com
+FN:Jeff Scheur
+N:Scheur;Jeff;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:23ea840a302b7be9038ba60aa24fde1f
+item1.EMAIL;TYPE=INTERNET:derian@thestyleceo.com
+item2.EMAIL;TYPE=INTERNET:derian@mensstylelab.com
+FN:Derian Baugh
+N:Baugh;Derian;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e030756012bf64eef55ebe5177debe53
+item1.EMAIL;TYPE=INTERNET:kyle@ycombinator.com
+FN:Kyle Corbitt
+N:Corbitt;Kyle;;;
+item1.X-ABLABEL:
+END:VCARD

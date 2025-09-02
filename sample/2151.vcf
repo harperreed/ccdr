@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7d95c4b2c1f54f68b1b61ad5c4b62430
+item1.EMAIL;TYPE=INTERNET:dan@phiffer.org
+FN:Dan Phiffer
+N:Phiffer;Dan;;;
+item1.X-ABLABEL:
+END:VCARD

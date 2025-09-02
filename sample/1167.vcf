@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:da7101d5dd2f5557caa15cea33f12d6f
+item1.EMAIL;TYPE=INTERNET:support@fabric.io
+item2.EMAIL;TYPE=INTERNET:bear.douglas@fabric.io
+FN:Bear Douglas
+N:Douglas;Bear;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

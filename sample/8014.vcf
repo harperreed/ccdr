@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2f4a58476a3893485911baae3c3a6376
+item1.EMAIL;TYPE=INTERNET:susan@tech.co
+FN:Susan Cooney
+N:Cooney;Susan;;;
+item1.X-ABLABEL:
+END:VCARD

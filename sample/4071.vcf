@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0af96992f797ff632c51cb37b1abbd44
+item1.EMAIL;TYPE=INTERNET:jessie@yourkarma.com
+FN:Jessie Goldberg
+N:Goldberg;Jessie;;;
+item1.X-ABLABEL:
+END:VCARD

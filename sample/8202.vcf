@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e0bfac069cc69c8d2c891036b98adc80
+item1.EMAIL;TYPE=INTERNET:thomas@twilio.com
+FN:Thomas Schiavone
+N:Schiavone;Thomas;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:feb8e727199be6ea4bf7db40eb3b64dc
+item1.EMAIL;TYPE=INTERNET:tmarler@rand.org
+FN:Marler
+N:Marler;Tim;;;
+item1.X-ABLABEL:
+END:VCARD

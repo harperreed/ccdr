@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:55eed50e31fe1164d2b1b59a1e10aa82
+EMAIL;TYPE=INTERNET,HOME:scottv@gmail.com
+EMAIL;TYPE=INTERNET:scottv@skinnycorp.com
+EMAIL;TYPE=INTERNET:scottv@threadless.com
+EMAIL;TYPE=INTERNET:scottvdp@aim.com
+FN:Scott Van Den Plas
+N:Van Den Plas;Scott;;;
+item1.URL:http\\://www.google.com/profiles/106781081076334029374
+item1.X-ABLABEL:PROFILE
+END:VCARD

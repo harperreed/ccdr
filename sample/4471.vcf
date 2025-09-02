@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cb59f9f359ffa64cc3a71482925886a4
+item1.EMAIL;TYPE=INTERNET:justus@capeinclusion.com
+item2.EMAIL;TYPE=INTERNET:justus.thompson@capeinclusion.com
+FN:Justus Thompson
+N:Thompson;Justus;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

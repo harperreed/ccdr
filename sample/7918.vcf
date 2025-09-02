@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0fb053a1238653b0bbee00c1088ad5c3
+item1.EMAIL;TYPE=INTERNET:support@flavors.me
+FN:support
+N:;support;;;
+item1.X-ABLABEL:
+END:VCARD

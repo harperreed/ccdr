@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1a628e38c49f5426ac36075e2fc8f011
+item1.EMAIL;TYPE=INTERNET:ryan@internal.commerceguys.com
+item2.EMAIL;TYPE=INTERNET:ryan@platform.sh
+item3.EMAIL;TYPE=INTERNET:ryan@commerceguys.com
+FN:Ryan Szrama
+N:Szrama;Ryan;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

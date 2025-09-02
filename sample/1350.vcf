@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f80c09eb823a353d14934949550b93d1
+item1.EMAIL;TYPE=INTERNET:boris@pathful.com
+EMAIL;TYPE=INTERNET,HOME:boris.w.lau@gmail.com
+FN:Boris Lau
+N:Lau;Boris;;;
+item1.X-ABLABEL:
+END:VCARD

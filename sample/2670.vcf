@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:640d09eeaa2eedbeab58a5bed2bcd1c2
+item1.EMAIL;TYPE=INTERNET:membership@eff.org
+FN:Electronic Frontier Foundation
+N:Foundation;Electronic;Frontier;;
+item1.X-ABLABEL:
+END:VCARD

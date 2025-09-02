@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1b21f13b279ae26b2c17d068ae3f67b2
+item1.EMAIL;TYPE=INTERNET:service@titanvine.com
+FN:Titan Vine Service
+N:Service;Titan;Vine;;
+item1.X-ABLABEL:
+END:VCARD

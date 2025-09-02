@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8cc1d4a9bfbfcd7e2985f757fb4580ba
+item1.EMAIL;TYPE=INTERNET:thomas@akk.io
+FN:Thomas Meyer
+N:Meyer;Thomas;;;
+item1.X-ABLABEL:
+END:VCARD

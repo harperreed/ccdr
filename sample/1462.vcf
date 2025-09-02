@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:01cd4b74d5cc8bd08227242206dcd4b8
+item1.EMAIL;TYPE=INTERNET:bri@nrowen.com
+item2.EMAIL;TYPE=INTERNET:brian@discovercircle.com
+FN:Brian Rowen
+N:Rowen;Brian;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

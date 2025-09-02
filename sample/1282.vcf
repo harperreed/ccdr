@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d9aacc9700bd60dce7b390d45555acb5
+item1.EMAIL;TYPE=INTERNET:bill.boebel@rackspace.com
+FN:Bill Boebel
+N:Boebel;Bill;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9441466d3e6c59c6f785f841dc391678
+item1.EMAIL;TYPE=INTERNET:brett@brettneese.com
+item2.EMAIL;TYPE=INTERNET:brett@brneese.com
+item3.EMAIL;TYPE=INTERNET:brneese@brneese.com
+FN:Brett Neese
+N:Neese;Brett;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

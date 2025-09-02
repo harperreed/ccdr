@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c77d0c381126cd75f27c9c3d942d083b
+item1.EMAIL;TYPE=INTERNET:scott@share.vc
+FN:Scott Howard
+N:Howard;Scott;;;
+item1.X-ABLABEL:
+END:VCARD

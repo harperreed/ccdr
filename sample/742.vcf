@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e5eab893c4c1fa58ac82f829effa642c
+item1.EMAIL;TYPE=INTERNET:amanda@f.ounders.com
+item2.EMAIL;TYPE=INTERNET:amanda@websummit.net
+item3.EMAIL;TYPE=INTERNET:amanda@thesummit.co
+FN:Amanda Ann Connolly
+N:Connolly;Amanda;Ann;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

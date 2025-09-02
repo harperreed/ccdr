@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:82abc7440434fcfa6b235b4fca1758aa
+item1.EMAIL;TYPE=INTERNET:mail@chrisabrams.com
+FN:Chris Abrams
+N:Abrams;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

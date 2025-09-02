@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a88a43737da7a5280f1c0afdf3c4d4d2
+item1.EMAIL;TYPE=INTERNET:chris@chrisbarton.net
+FN:Chris Barton
+N:Barton;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

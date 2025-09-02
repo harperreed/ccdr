@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:492b75d2477f97737e25d77863cfedb8
+item1.EMAIL;TYPE=INTERNET:mickey@mojolive.com
+FN:Mickey Skelton
+N:Skelton;Mickey;;;
+item1.X-ABLABEL:
+END:VCARD

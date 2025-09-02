@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c2561798870005b5913ea5ddf205ec99
+item1.EMAIL;TYPE=INTERNET:agrismer@greeleyschools.org
+item2.EMAIL;TYPE=INTERNET:alackey@greeleyschools.org
+FN:ANGIE LACKEY
+N:LACKEY;ANGIE;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

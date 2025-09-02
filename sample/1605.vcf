@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c2d8e148111aedb5248815e17a57e843
+item1.EMAIL;TYPE=INTERNET:carols@google.com
+FN:Carol Smith
+N:Smith;Carol;;;
+item1.X-ABLABEL:
+END:VCARD

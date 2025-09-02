@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b91a3e70b419d48c3b99d533cfcf0c15
+item1.EMAIL;TYPE=INTERNET:sam@granola.so
+FN:Sam Stephenson
+N:Stephenson;Sam;;;
+item1.X-ABLABEL:
+END:VCARD

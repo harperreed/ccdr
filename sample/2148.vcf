@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:05fd7dd4bf02f660979a4fe607185562
+item1.EMAIL;TYPE=INTERNET:blah@opentech.fund
+FN:Dan Meredith
+N:Meredith;Dan;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:55bc695b5a838886a4fbc9aae26589ef
+item1.EMAIL;TYPE=INTERNET:sylvain@sylvainzimmer.com
+EMAIL;TYPE=INTERNET,HOME:sylvinus@gmail.com
+FN:Sylvain Zimmer
+N:Zimmer;Sylvain;;;
+item1.X-ABLABEL:
+END:VCARD

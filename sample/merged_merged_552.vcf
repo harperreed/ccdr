@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ebe6e0e0-2fc9-40ce-b234-88a10de329a8
+item1.EMAIL;TYPE=INTERNET:a@adriandoran.com
+EMAIL:a@adriandoran.com
+FN:Adrian Doran
+N:Doran;Adrian;;;
+END:VCARD

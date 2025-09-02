@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ea437b4368b55c6efaef04f490658835
+item1.EMAIL;TYPE=INTERNET:Mary.Snyder@sas.com
+FN:Mary Snyder
+N:Snyder;Mary;;;
+item1.X-ABLABEL:
+END:VCARD

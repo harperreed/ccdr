@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d8345761ea44b4f04141627a97fbcfe4
+item1.EMAIL;TYPE=INTERNET:loup@uchicago.edu
+FN:Paul Lou
+N:Lou;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:76451129140305b8d65cbfa9d3d7ea75
+item1.EMAIL;TYPE=INTERNET:jose@nestlabs.com
+FN:Jose Cong
+N:Cong;Jose;;;
+item1.X-ABLABEL:
+END:VCARD

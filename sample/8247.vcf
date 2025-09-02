@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c5bca15f0b798307ed175762756d3fd3
+item1.EMAIL;TYPE=INTERNET:ssfoo@oreilly.com
+FN:Tim O'Reilly and the Social Science Foo Camp team
+N:team;Tim;O'Reilly and the Social Science Foo Camp;;
+item1.X-ABLABEL:
+END:VCARD

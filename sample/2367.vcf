@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5a65f2ead4e42f8524da679054c3dbc0
+item1.EMAIL;TYPE=INTERNET:deannagoldstein@corp.sparkart.com
+item2.EMAIL;TYPE=INTERNET:deanna@sparkart.com
+FN:Deanna Goldstein
+N:Goldstein;Deanna;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

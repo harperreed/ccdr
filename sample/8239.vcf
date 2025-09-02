@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:77de9cbc882d2a012af10ec79308204e
+item1.EMAIL;TYPE=INTERNET:tim.kohn@gmail.com
+FN:Tim Kohn
+N:Kohn;Tim;;;
+item1.X-ABLABEL:
+END:VCARD

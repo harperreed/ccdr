@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:04cee34d3541d10f60a72c1473dc7453
+item1.EMAIL;TYPE=INTERNET:john@matchup.io
+FN:John@matchup.io
+N:;John@matchup.io;;;
+item1.X-ABLABEL:
+END:VCARD

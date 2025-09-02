@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b691aac7880fd5f6f1a0c3f00b57f051
+item1.EMAIL;TYPE=INTERNET:rob.all3n@gmail.com
+EMAIL;TYPE=INTERNET,HOME:imperator.omnis@gmail.com
+FN:rob allen
+N:allen;rob;;;
+item1.X-ABLABEL:
+END:VCARD

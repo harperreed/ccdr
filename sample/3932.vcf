@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e3c36a44c9e10a614f6eb13b1af5f1dd
+item1.EMAIL;TYPE=INTERNET:jeff.field@gmail.com
+FN:Jeff Field
+N:Field;Jeff;;;
+item1.X-ABLABEL:
+END:VCARD

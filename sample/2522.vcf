@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2bcfbece29056582d0ccd2109ffec852
+item1.EMAIL;TYPE=INTERNET:hello@doorbird.com
+FN:DoorBird Helpdesk
+N:Helpdesk;DoorBird;;;
+item1.X-ABLABEL:
+END:VCARD

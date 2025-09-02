@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0637147fad391e5647028e4f9c910c2c
+item1.EMAIL;TYPE=INTERNET:sallykhudairi@yahoo.com
+item2.EMAIL;TYPE=INTERNET:sk@apache.org
+FN:Sally Khudairi
+N:Khudairi;Sally;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

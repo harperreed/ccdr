@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cca765d68fd5d9ab763a66eb02c1d612
+item1.EMAIL;TYPE=INTERNET:robert@meloncard.com
+FN:Robert Leshner
+N:Leshner;Robert;;;
+item1.X-ABLABEL:
+END:VCARD

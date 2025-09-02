@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ec73791900c7a45e6569709d7bcc711f
+item1.EMAIL;TYPE=INTERNET:jpotter@hillaryclinton.com
+item2.EMAIL;TYPE=INTERNET:jeff@jeffpotter.org
+FN:Jeff Potter
+N:Potter;Jeff;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

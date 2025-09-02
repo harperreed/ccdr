@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a412c9a7e11599cf0e277a57750ca1f8
+item1.EMAIL;TYPE=INTERNET:scott@grativerse.io
+FN:Scott Kirker
+N:Kirker;Scott;;;
+item1.X-ABLABEL:
+END:VCARD

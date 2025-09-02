@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:929aa7a2-8470-4398-ab26-0478e54b7345
+item1.EMAIL;TYPE=INTERNET:admin@montaigne.io
+EMAIL:hello@montaigne.io
+EMAIL:admin@montaigne.io
+FN:montaigne
+N:;montaigne;;;
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f96ecb52df84ec4d0447e8db3283dead
+item1.EMAIL;TYPE=INTERNET:alexpompe@fb.com
+FN:Alex Pompe
+N:Pompe;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

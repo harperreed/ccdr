@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:25aec886ab1d76d16240467fcf33f72d
+item1.EMAIL;TYPE=INTERNET:mposard@rand.org
+FN:Posard
+N:Posard;Marek;;;
+item1.X-ABLABEL:
+END:VCARD

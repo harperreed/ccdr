@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a8220671c1e7bb6f269b2772931ead1a
+item1.EMAIL;TYPE=INTERNET:1865420_b26b14ee-309e-4f83-9e12-bea18d67ed3b@repl
+ y.linkedin.com
+item2.EMAIL;TYPE=INTERNET:1865420_878364d3-71a8-4802-af20-0da7624c8045@repl
+ y.linkedin.com
+item3.EMAIL;TYPE=INTERNET:1865420_7c50abc0-ff3a-4b2b-ac57-7e5949570509@repl
+ y.linkedin.com
+FN:Matthew Morgan (via LinkedIn)
+N:Morgan;Matthew;;;(via LinkedIn)
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

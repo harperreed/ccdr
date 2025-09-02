@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:078bb9d0d900ebc37c4354399835bb1f
+item1.EMAIL;TYPE=INTERNET:ryan@signalgenius.com
+EMAIL;TYPE=INTERNET,HOME:angilly@gmail.com
+FN:Ryan Angilly
+N:Angilly;Ryan;;;
+item1.X-ABLABEL:
+END:VCARD

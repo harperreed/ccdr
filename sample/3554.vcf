@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3f492339f14a2601e67accf4884ac616
+item1.EMAIL;TYPE=INTERNET:ileana@storkescrow.com
+item2.EMAIL;TYPE=INTERNET:ileana@tsemci.com
+FN:Ileana Torres
+N:Torres;Ileana;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:55d94efd57f2a8a576f7442ae3b85d0a
+item1.EMAIL;TYPE=INTERNET:zach@warp.dev
+FN:Zach from Warp
+N:Warp;Zach;from;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4877a0745440e81c2c6d8c746aabc0e2
+item1.EMAIL;TYPE=INTERNET:max@new-bamboo.co.uk
+item2.EMAIL;TYPE=INTERNET:max@pusher.com
+FN:Max Williams
+N:Williams;Max;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:34e1c0889e7ae8af2a0e416cc0abbd4b
+item1.EMAIL;TYPE=INTERNET:w@williamspear.com
+item2.EMAIL;TYPE=INTERNET:william@fortunateblessings.org
+FN:William Spear
+N:Spear;William;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

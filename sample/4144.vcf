@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:003d355bf745e10f8c864b791c46daee
+item1.EMAIL;TYPE=INTERNET:joe@artlung.com
+FN:Joe Crawford
+N:Crawford;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

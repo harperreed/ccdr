@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5d1790310e36573cf932c29996f5cc80
+item1.EMAIL;TYPE=INTERNET:albert@usv.com
+FN:Albert Wenger
+N:Wenger;Albert;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b6d7c1e431b2f2959c334a05254a1e52
+item1.EMAIL;TYPE=INTERNET:daniel.weisman@bernstein.com
+FN:Weisman
+N:Weisman;Daniel;;;
+item1.X-ABLABEL:
+END:VCARD

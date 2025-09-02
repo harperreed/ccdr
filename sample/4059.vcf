@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:554928813e2dd077ee3cd51e0ffd65b4
+item1.EMAIL;TYPE=INTERNET:jess@dabble.co
+item2.EMAIL;TYPE=INTERNET:jess@dabblehq.com
+FN:Jessica Lybeck
+N:Lybeck;Jessica;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:17a76ec6a960d21a179ccb2a26a71645
+item1.EMAIL;TYPE=INTERNET:paul@betaworks.com
+FN:Paul Murphy
+N:Murphy;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

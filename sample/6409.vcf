@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5c35223ca0016390b927bbae47cd0cea
+item1.EMAIL;TYPE=INTERNET:phil@netlify.com
+FN:Phil Hawksworth
+N:Hawksworth;Phil;;;
+item1.X-ABLABEL:
+END:VCARD

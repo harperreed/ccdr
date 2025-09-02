@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6c7b7b4ab5d8682a43185918eaf6fe01
+item1.EMAIL;TYPE=INTERNET:brad@reflect.io
+FN:Brad Heller
+N:Heller;Brad;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fbf61d547b762c06b5f1482c943ff0d5
+item1.EMAIL;TYPE=INTERNET:contact@printathing.com
+FN:Print a Thing
+N:Thing;Print;a;;
+item1.X-ABLABEL:
+END:VCARD

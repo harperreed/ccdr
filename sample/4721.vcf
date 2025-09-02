@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e8f4b1f534cfdc16a463af0fc6c674fd
+item1.EMAIL;TYPE=INTERNET:isis.arias@complex.com
+item2.EMAIL;TYPE=INTERNET:kim.robinson@complex.com
+FN:Kim.Robinson
+N:Robinson;Kim.;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

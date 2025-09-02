@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3675fe0ff7f3438538b84efa5d00ca30
+item1.EMAIL;TYPE=INTERNET:bill.mill@gmail.com
+FN:Bill Mill
+N:Mill;Bill;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f54bffc475f825fb0fe62ceecc64a7b5
+item1.EMAIL;TYPE=INTERNET:daniel.buth@sohohouse.com
+FN:Daniel Buth
+N:Buth;Daniel;;;
+item1.X-ABLABEL:
+END:VCARD

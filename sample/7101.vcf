@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5b96d47c6539770ff721d32df6469afb
+item1.EMAIL;TYPE=INTERNET:Rob.Norman@groupm.com
+FN:Rob Norman
+N:Norman;Rob;;;
+item1.X-ABLABEL:
+END:VCARD

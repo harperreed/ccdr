@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f292e9d76457d91837ee8bc8219575a8
+item1.EMAIL;TYPE=INTERNET:contact@covid-watch.org
+FN:Covid Watch
+N:Watch;Covid;;;
+item1.X-ABLABEL:
+END:VCARD

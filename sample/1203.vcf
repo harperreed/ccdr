@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:665ab0c5e9a2e5e4b6af50eeb454206b
+item1.EMAIL;TYPE=INTERNET:ben@thoughtbot.com
+FN:Ben Orenstein
+N:Orenstein;Ben;;;
+item1.X-ABLABEL:
+END:VCARD

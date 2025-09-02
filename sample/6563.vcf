@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5e8af70d0b944a527b2cc561e190def3
+item1.EMAIL;TYPE=INTERNET:contact@rainwise.net
+FN:Rainwise Support
+N:Support;Rainwise;;;
+item1.X-ABLABEL:
+END:VCARD

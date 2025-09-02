@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:eaa12a081da64e9daa1fd8ec791cd559
+item1.EMAIL;TYPE=INTERNET:dan@dns.com
+FN:Dan Kimball
+N:Kimball;Dan;;;
+item1.X-ABLABEL:
+END:VCARD

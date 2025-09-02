@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2f71cf055cdafa9a0125507f0d7aacc5
+item1.EMAIL;TYPE=INTERNET:scott@northmanholdings.com
+FN:Scott Berry
+N:Berry;Scott;;;
+item1.X-ABLABEL:
+END:VCARD

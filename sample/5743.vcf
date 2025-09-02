@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c9876fa879b3641e26fe130ecc7a0598
+item1.EMAIL;TYPE=INTERNET:mike@centercode.com
+FN:Mike Fine
+N:Fine;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

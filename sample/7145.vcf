@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f89eb8e99200efc5b3ab42d687ff3e5b
+item1.EMAIL;TYPE=INTERNET:r.roehm@apheris.com
+FN:Robin Roehm
+N:Roehm;Robin;;;
+item1.X-ABLABEL:
+END:VCARD

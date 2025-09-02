@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8a3bc140e863b4883ea00884f8655dc0
+item1.EMAIL;TYPE=INTERNET:newsfoo@oreilly.com
+FN:Tim O'Reilly
+N:Winge;Tim;O'Reilly\, John S. Bracken\, Richard Gingras\, and Sara;;
+item1.X-ABLABEL:
+END:VCARD

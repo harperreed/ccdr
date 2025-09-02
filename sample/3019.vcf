@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7079f52ea5aac3cf7a26e954e86edbd4
+item1.EMAIL;TYPE=INTERNET:frank@iu-hq.com
+FN:Frank Lampen
+N:Lampen;Frank;;;
+item1.X-ABLABEL:
+END:VCARD

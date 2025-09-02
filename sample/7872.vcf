@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:68bb773c787a0123be1215111b2bebc5
+item1.EMAIL;TYPE=INTERNET:stijn@stdout.be
+FN:Stijn Debrouwere
+N:Debrouwere;Stijn;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b1f1c80ea01f7415749587a0779ab2b4
+item1.EMAIL;TYPE=INTERNET:aseabrook@gmail.com
+item2.EMAIL;TYPE=INTERNET:ASeabrook@npr.org
+FN:Andrea Seabrook
+N:Seabrook;Andrea;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

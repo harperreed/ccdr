@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b06d995db5ebcae067bb06fe5b60c2b2
+item1.EMAIL;TYPE=INTERNET:team@madhacks.io
+item2.EMAIL;TYPE=INTERNET:team@madhacks.org
+FN:MadHacks Team
+N:Team;MadHacks;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

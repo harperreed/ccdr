@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0e6e43b26b51ba4d2ef70bbc7e8dcda4
+item1.EMAIL;TYPE=INTERNET:sales@klim.co.nz
+item2.EMAIL;TYPE=INTERNET:kris@klim.co.nz
+FN:Kris Sowersby
+N:Sowersby;Kris;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ba2af4567591bc9cde5b31410b8353b5
+item1.EMAIL;TYPE=INTERNET:orders@henrymask.com
+FN:Henry Mask
+N:Mask;Henry;;;
+item1.X-ABLABEL:
+END:VCARD

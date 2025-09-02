@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4a9202b7885fdda3f343df1efc9808fb
+item1.EMAIL;TYPE=INTERNET:bart@bartcoleman.com
+FN:Bart Coleman
+N:Coleman;Bart;;;
+item1.X-ABLABEL:
+END:VCARD

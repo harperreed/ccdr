@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b04a31a053f964404e8250d276b92571
+item1.EMAIL;TYPE=INTERNET:georgeivanov@google.com
+FN:George Ivanov
+N:Ivanov;George;;;
+item1.X-ABLABEL:
+END:VCARD

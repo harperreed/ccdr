@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5290365e9c10505931040084dd431b24
+item1.EMAIL;TYPE=INTERNET:sam@37signals.com
+FN:Sam Stephenson
+N:Stephenson;Sam;;;
+item1.X-ABLABEL:
+END:VCARD

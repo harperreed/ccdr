@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f45fb71bd67920223057f0cc8498f390
+item1.EMAIL;TYPE=INTERNET:jakub@mrgugu.com
+FN:Jakub Chmielniak
+N:Chmielniak;Jakub;;;
+item1.X-ABLABEL:
+END:VCARD

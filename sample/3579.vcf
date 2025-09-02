@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:de8bf509d622c6a1631274008d9f8398
+item1.EMAIL;TYPE=INTERNET:hello@indie.vc
+FN:Indie.vc
+N:vc;Indie.;;;
+item1.X-ABLABEL:
+END:VCARD

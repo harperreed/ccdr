@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4e03a8eb579d60b861bcb0e6f1fb264e
+item1.EMAIL;TYPE=INTERNET:jasmine@1871.com
+item2.EMAIL;TYPE=INTERNET:jasmine@charlieapp.com
+FN:Jasmine Slivka
+N:Slivka;Jasmine;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

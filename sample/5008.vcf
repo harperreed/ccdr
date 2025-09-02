@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fd660362da862e4b19b21edf31457e88
+item1.EMAIL;TYPE=INTERNET:lindsay@foundation.app
+item2.EMAIL;TYPE=INTERNET:lindsay@withfoundation.com
+FN:Lindsay Howard
+N:Howard;Lindsay;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

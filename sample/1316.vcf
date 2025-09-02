@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8867be2ab37769ac46ff634d886e24d2
+item1.EMAIL;TYPE=INTERNET:support@blisshq.com
+FN:bliss support
+N:support;bliss;;;
+item1.X-ABLABEL:
+END:VCARD

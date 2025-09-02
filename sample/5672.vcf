@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3890397a1c24f662edb7a4f5499d260d
+item1.EMAIL;TYPE=INTERNET:mike@prescient-ai.io
+FN:Michael True
+N:True;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

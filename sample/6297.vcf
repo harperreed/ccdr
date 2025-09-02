@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:dd59aee0503ebc9dfb8e5cd702ea9410
+item1.EMAIL;TYPE=INTERNET:pglootz@stripe.com
+FN:Paul Glootz
+N:Glootz;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

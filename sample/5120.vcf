@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6f7ca9060459ed2e68d76b7d0d498f75
+item1.EMAIL;TYPE=INTERNET:lukas.schor@gnosis-safe-12cecf66ef42.intercom-mai
+ l.com
+FN:Lukas from Gnosis Safe
+N:Safe;Lukas;from Gnosis;;
+item1.X-ABLABEL:
+END:VCARD

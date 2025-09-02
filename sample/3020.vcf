@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cfb74baa4b1234932bee44182c203c67
+item1.EMAIL;TYPE=INTERNET:fl2@nyu.edu
+FN:Frank Lopresti
+N:Lopresti;Frank;;;
+item1.X-ABLABEL:
+END:VCARD

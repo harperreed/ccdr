@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1068fa4242e3bc198b61331ba32207c3
+item1.EMAIL;TYPE=INTERNET:slevitt@uchicago.edu
+FN:Steve Levitt
+N:Levitt;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

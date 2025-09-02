@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6d6fcc900b484b670282927c17aa1b61
+item1.EMAIL;TYPE=INTERNET:josh@interjosh.com
+FN:Josh Hendler
+N:Hendler;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:66a894fe4f5d7cac4bdf4de7eb8e7d61
+item1.EMAIL;TYPE=INTERNET:support@hellowallet.com
+FN:HelloWallet Customer Support
+N:Support;HelloWallet;Customer;;
+item1.X-ABLABEL:
+END:VCARD

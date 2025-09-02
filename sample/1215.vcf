@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:26c74dbb55ebcb810e021efff04d8445
+item1.EMAIL;TYPE=INTERNET:WilliamsB@timesmedia.co.za
+EMAIL;TYPE=INTERNET,HOME:ben@book.co.za
+FN:Ben Williams
+N:Williams;Ben;;;
+item1.X-ABLABEL:
+END:VCARD

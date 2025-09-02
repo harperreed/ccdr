@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b821257604f2fa18616a36a585dfde1b
+item1.EMAIL;TYPE=INTERNET:belle@hellocode.co
+FN:Belle at Hello Code
+N:Code;Belle;at Hello;;
+item1.X-ABLABEL:
+END:VCARD

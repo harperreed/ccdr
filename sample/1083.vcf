@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e948aa935c4f0533315075a0ea1ff148
+item1.EMAIL;TYPE=INTERNET:acarter@oreilly.com
+item2.EMAIL;TYPE=INTERNET:amontenegro@oreilly.com
+FN:Audra Montenegro
+N:Montenegro;Audra;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

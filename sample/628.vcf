@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f2fe29ce69fa2c13188b7403e77a07f9
+item1.EMAIL;TYPE=INTERNET:alex@banyanbranch.com
+FN:Alex Garcia
+N:Garcia;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

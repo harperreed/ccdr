@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d18b8946b60fcbf5437c0f1fd9c2419b
+item1.EMAIL;TYPE=INTERNET:fitz@tockhq.com
+FN:Brian Fitzpatrick
+N:Fitzpatrick;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

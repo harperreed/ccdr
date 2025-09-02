@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9d80120a1af9957197254e89103a9e0d
+item1.EMAIL;TYPE=INTERNET:eliza@airdog.com
+FN:Eliza Team Airdog
+N:Airdog;Eliza;Team;;
+item1.X-ABLABEL:
+END:VCARD

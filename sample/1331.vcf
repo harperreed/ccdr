@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:01f7421aed36558a8af731846267474f
+item1.EMAIL;TYPE=INTERNET:Bob.Gillespie@swiftexpo.com
+item2.EMAIL;TYPE=INTERNET:bob@theg.ws
+FN:Bob Gillespie
+N:Gillespie;Bob;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

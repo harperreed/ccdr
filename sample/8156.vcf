@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:eca91d246e27ad50169e58207bd964a6
+item1.EMAIL;TYPE=INTERNET:terry@illinoistech.org
+FN:Terry Howerton (ITA)
+N:Howerton;Terry;;;(ITA)
+item1.X-ABLABEL:
+END:VCARD

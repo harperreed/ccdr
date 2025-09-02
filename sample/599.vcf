@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:89e2f2f9ee818a560b7ccd40f422d2dd
+item1.EMAIL;TYPE=INTERNET:alan@ipaddr.org
+FN:Alan Braithwaite
+N:Braithwaite;Alan;;;
+item1.X-ABLABEL:
+END:VCARD

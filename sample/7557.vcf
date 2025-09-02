@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d308ef4c5e90d8dbce5e8f38315f9844
+item1.EMAIL;TYPE=INTERNET:ssmith@hotdocs.ca
+FN:Shane Smith
+N:Smith;Shane;;;
+item1.X-ABLABEL:
+END:VCARD

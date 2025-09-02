@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c45b732ff69eda991e97bd35237ad2a1
+item1.EMAIL;TYPE=INTERNET:george@retool.com
+FN:George Kunthara
+N:Kunthara;George;;;
+item1.X-ABLABEL:
+END:VCARD

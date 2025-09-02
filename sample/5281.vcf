@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7ad7a45b9766cc60476cfb5ee2c28dcf
+item1.EMAIL;TYPE=INTERNET:mdm@mail-list.com
+item2.EMAIL;TYPE=INTERNET:mdm@internet-tools.com
+FN:mark david mcCreary
+N:mcCreary;mark;david;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

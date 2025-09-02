@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2cccd70c1cc106448ee1d009780305af
+item1.EMAIL;TYPE=INTERNET:steve@yohanan.org
+FN:Steve Yohanan
+N:Yohanan;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

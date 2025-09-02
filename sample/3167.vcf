@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cb805eda188fed7969648a139c1a73e7
+item1.EMAIL;TYPE=INTERNET:glenweyl@microsoft.com
+FN:Glen Weyl
+N:Weyl;Glen;;;
+item1.X-ABLABEL:
+END:VCARD

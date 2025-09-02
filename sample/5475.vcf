@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d9a2a6da6f4862d28dcc3f7edbfc0db6
+item1.EMAIL;TYPE=INTERNET:mo.evans@gmail.com
+FN:Maureen Evans
+N:Evans;Maureen;;;
+item1.X-ABLABEL:
+END:VCARD

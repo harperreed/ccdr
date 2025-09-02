@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a94aa958fda16178f48649a285e94b96
+item1.EMAIL;TYPE=INTERNET:fraud@twilio.com
+FN:Twilio Fraud Operations
+N:Operations;Twilio;Fraud;;
+item1.X-ABLABEL:
+END:VCARD

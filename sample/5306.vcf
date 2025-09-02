@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f1cad2483835e02d632c115fc3eecf16
+item1.EMAIL;TYPE=INTERNET:mark@mozillafoundation.org
+FN:Mark Surman
+N:Surman;Mark;;;
+item1.X-ABLABEL:
+END:VCARD

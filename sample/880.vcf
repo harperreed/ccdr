@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:93b7c9dfff3719f5e0c2ecbdbd4ed7cc
+item1.EMAIL;TYPE=INTERNET:andy@printathing.com
+FN:Andy Doucette
+N:Doucette;Andy;;;
+item1.X-ABLABEL:
+END:VCARD

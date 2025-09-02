@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8c54088dc9a6f87cfe196ed1b339f301
+item1.EMAIL;TYPE=INTERNET:applications@ehf.org
+FN:Andre from EHF
+N:EHF;Andre;from;;
+item1.X-ABLABEL:
+END:VCARD

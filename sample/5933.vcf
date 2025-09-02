@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8a90eab2924f679377ce379cfe31175e
+item1.EMAIL;TYPE=INTERNET:naren@cs.vt.edu
+EMAIL;TYPE=INTERNET,HOME:naren.ramakrishnan@gmail.com
+FN:Naren Ramakrishnan
+N:Ramakrishnan;Naren;;;
+item1.X-ABLABEL:
+END:VCARD

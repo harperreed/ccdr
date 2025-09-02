@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:21cdb5e2-e16d-4c0e-a0ba-b6caf4e4ffd0
+item1.EMAIL;TYPE=INTERNET:john.felushko@gmail.com
+EMAIL:john.felushko@gmail.com
+EMAIL:john@felushko.com
+EMAIL:jfelushko@blueforcegear.com
+FN:John Felushko
+N:Felushko;John;;;
+END:VCARD

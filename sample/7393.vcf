@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8fd2ef4f251d2d290a8daaff710c01b1
+item1.EMAIL;TYPE=INTERNET:sarah@netlify.com
+FN:Sarah Drasner
+N:Drasner;Sarah;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:847c31c79978792ca652c6f3bf14b45d
+item1.EMAIL;TYPE=INTERNET:jonlee@crossmint.io
+FN:Jon Lee
+N:Lee;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

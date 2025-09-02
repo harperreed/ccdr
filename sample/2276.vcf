@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:45e4800c132b7f87710a669c3ee68708
+item1.EMAIL;TYPE=INTERNET:dave@chopraforva.com
+FN:Dave Stroup
+N:Stroup;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

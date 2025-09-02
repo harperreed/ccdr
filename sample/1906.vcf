@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:21717723bee23d920a9ef8a669e57789
+item1.EMAIL;TYPE=INTERNET:Hello@claralabs.com
+FN:Clara Labs Team
+N:Team;Clara;Labs;;
+item1.X-ABLABEL:
+END:VCARD

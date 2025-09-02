@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:be574d0650dc96b015c2561318d9f57b
+item1.EMAIL;TYPE=INTERNET:drew@drewfalkman.com
+FN:Drew Falkman
+N:Falkman;Drew;;;
+item1.X-ABLABEL:
+END:VCARD

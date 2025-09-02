@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7666b1d264e50781c33e0b8dd556d181
+item1.EMAIL;TYPE=INTERNET:simon.nyi@ilhumanities.org
+item2.EMAIL;TYPE=INTERNET:simon.nyi@prairie.org
+FN:Simon Nyi
+N:Nyi;Simon;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

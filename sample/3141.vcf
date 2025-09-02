@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:85209158df79b508c5849b0758b5c29c
+item1.EMAIL;TYPE=INTERNET:robot@calamityware.com
+FN:Giant Robot
+N:Robot;Giant;;;
+item1.X-ABLABEL:
+END:VCARD

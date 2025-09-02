@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0cabf202c9c39fd1e016b1e805622c52
+item1.EMAIL;TYPE=INTERNET:boos@arago.co
+FN:Hans-Christian Boos
+N:Boos;Hans-Christian;;;
+item1.X-ABLABEL:
+END:VCARD

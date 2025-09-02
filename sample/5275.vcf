@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:76b969d0c40ec3003a2dc0fa2e9224b6
+item1.EMAIL;TYPE=INTERNET:marksbertrand@gmail.com
+item2.EMAIL;TYPE=INTERNET:me@marksbertrand.com
+FN:Mark Bertrand
+N:Bertrand;Mark;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

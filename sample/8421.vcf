@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cc43ee36f2516455ae30820c86579e5f
+item1.EMAIL;TYPE=INTERNET:support+id12452607@twilio.zendesk.com
+FN:Twilio Support
+N:Support;Twilio;;;
+item1.X-ABLABEL:
+END:VCARD

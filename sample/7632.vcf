@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e05cca8875cee5b8562a5fc827941ea3
+item1.EMAIL;TYPE=INTERNET:ss@e-dialog.group
+item2.EMAIL;TYPE=INTERNET:ss@e-dialog.at
+FN:Siegfried Stepke
+N:Stepke;Siegfried;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

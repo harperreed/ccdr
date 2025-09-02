@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a78f87f265b4d60bbe3a67c05ea2db1a
+item1.EMAIL;TYPE=INTERNET:barryboyer@me.com
+FN:Barry Boyer
+N:Boyer;Barry;;;
+item1.X-ABLABEL:
+END:VCARD

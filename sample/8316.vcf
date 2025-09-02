@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:54d66e24bd27e1092c405d45a60ab960
+item1.EMAIL;TYPE=INTERNET:tom@ioix.com
+FN:Tom Takihi
+N:Takihi;Tom;;;
+item1.X-ABLABEL:
+END:VCARD

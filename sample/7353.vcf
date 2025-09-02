@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c0c0ad34195e1ab3628ae3b26bca6a99
+item1.EMAIL;TYPE=INTERNET:sam@futurehouse.org
+FN:Samuel Rodriques
+N:Rodriques;Samuel;;;
+item1.X-ABLABEL:
+END:VCARD

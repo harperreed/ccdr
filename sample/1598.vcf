@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a3fabc57b3a6ddc5cd5b9698099fc6b2
+item1.EMAIL;TYPE=INTERNET:carlos.velazquez@ilhumanities.org
+item2.EMAIL;TYPE=INTERNET:cav@prairie.org
+FN:Carlos Velázquez
+N:Velázquez;Carlos;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

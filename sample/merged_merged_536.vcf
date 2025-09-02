@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b20ea811-71c9-4514-8dfa-d32773f6c0a3
+item1.EMAIL;TYPE=INTERNET:adam.schwarz@weltwoche.ch
+EMAIL:adam.schwarz@weltwoche.ch
+FN:Adam Schwarz
+N:Schwarz;Adam;;;
+END:VCARD

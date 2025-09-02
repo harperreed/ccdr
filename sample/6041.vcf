@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1dfbcfb0cb6acef90b4e5c13ebf80281
+item1.EMAIL;TYPE=INTERNET:Nick.Lucius@cityofchicago.org
+FN:Nick Lucius
+N:Lucius;Nick;;;
+item1.X-ABLABEL:
+END:VCARD

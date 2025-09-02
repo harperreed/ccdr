@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3cde2f658625dce9afa7eb12afa44f73
+item1.EMAIL;TYPE=INTERNET:jevans@uchicago.edu
+FN:James Allen Evans
+N:Evans;James;Allen;;
+item1.X-ABLABEL:
+END:VCARD

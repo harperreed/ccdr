@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:59f5b707bc6776b292ad0e9d5cc6a48d
+item1.EMAIL;TYPE=INTERNET:alberto.fernandez@me.com
+FN:Alberto Fernandez
+N:Fernandez;Alberto;;;
+item1.X-ABLABEL:
+END:VCARD

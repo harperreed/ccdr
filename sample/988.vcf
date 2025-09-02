@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:889d0585a29115b31d48772409d01c3f
+item1.EMAIL;TYPE=INTERNET:receipt@email.app.net
+FN:App.net
+N:net;App.;;;
+item1.X-ABLABEL:
+END:VCARD

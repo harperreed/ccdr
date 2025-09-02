@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8d714770ba4c27c3fda5cfc996ff0e87
+item1.EMAIL;TYPE=INTERNET:Andy@wilderworld.com
+FN:Andy Lee
+N:Lee;Andy;;;
+item1.X-ABLABEL:
+END:VCARD

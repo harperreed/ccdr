@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3145324adc4fb4a3720617f1ccd0871d
+item1.EMAIL;TYPE=INTERNET:m@madhavaji.com
+item2.EMAIL;TYPE=INTERNET:madhavaji@gmail.com
+item3.EMAIL;TYPE=INTERNET:madhavaji@googlemail.com
+FN:Michael Bailey
+N:Bailey;Michael;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

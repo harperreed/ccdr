@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ba07f470-b85b-4ecc-a7e8-0067e0aea5ce
+item1.EMAIL;TYPE=INTERNET:info@aerolite.org
+EMAIL:info@aerolite.org
+FN:Aerolite Info
+N:Info;Aerolite;;;
+END:VCARD

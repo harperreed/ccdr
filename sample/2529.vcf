@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9d28a37c89375a1dd9abe11e652485f3
+item1.EMAIL;TYPE=INTERNET:dbradbury2@8thlight.com
+item2.EMAIL;TYPE=INTERNET:dbradbury-suspended@8thlight.com
+item3.EMAIL;TYPE=INTERNET:dbradbury@8thlight.com
+FN:Doug Bradbury
+N:Bradbury;Doug;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

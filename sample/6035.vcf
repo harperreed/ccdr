@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cb7f4c85c2f79c43980f7d453dc992e6
+item1.EMAIL;TYPE=INTERNET:feamster@uchicago.edu
+FN:Nick Feamster
+N:Feamster;Nick;;;
+item1.X-ABLABEL:
+END:VCARD

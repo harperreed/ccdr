@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f8c754b064d3133ed40a8e3c7b8b0c45
+item1.EMAIL;TYPE=INTERNET:danny@allthingsopen.org
+EMAIL;TYPE=INTERNET,HOME:dannyperezcaballero@gmail.com
+FN:Danny Perez-Caballero
+N:Perez-Caballero;Danny;;;
+item1.X-ABLABEL:
+END:VCARD

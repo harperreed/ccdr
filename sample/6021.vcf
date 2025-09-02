@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ec3b7c331d68988bb8fda7d47b9ea5d6
+item1.EMAIL;TYPE=INTERNET:nicholas.piazza@gmail.com
+FN:Nicholas Piazza
+N:Piazza;Nicholas;;;
+item2.URL:http\\://www.google.com/profiles/116462128432564693269
+item1.X-ABLABEL:
+item2.X-ABLABEL:PROFILE
+END:VCARD

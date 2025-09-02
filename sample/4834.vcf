@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5adfe9b0c80e83bac675affe49bf0998
+item1.EMAIL;TYPE=INTERNET:kyle@keen.io
+FN:Kyle Wild
+N:Wild;Kyle;;;
+item1.X-ABLABEL:
+END:VCARD

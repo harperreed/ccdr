@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f8960e02f89e3d5481df5f1caff4accb
+item1.EMAIL;TYPE=INTERNET:support@clerk.dev
+FN:Braden Sidoti
+N:Sidoti;Braden;;;
+item1.X-ABLABEL:
+END:VCARD

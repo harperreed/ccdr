@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e22e54a170ba711f3596a53a75e642c5
+item1.EMAIL;TYPE=INTERNET:ethankap@murmurs.com
+FN:Ethan Kaplan
+N:Kaplan;Ethan;;;
+item1.X-ABLABEL:
+END:VCARD

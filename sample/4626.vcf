@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9da81fbfabca735324f9de4ce2a60f79
+item1.EMAIL;TYPE=INTERNET:keith@newformula.org
+FN:Keith Mason
+N:Mason;Keith;;;
+item1.X-ABLABEL:
+END:VCARD

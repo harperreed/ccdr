@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:af67dca0e88263808686f5df5a06a5b6
+item1.EMAIL;TYPE=INTERNET:terar@amazon.com
+item2.EMAIL;TYPE=INTERNET:terarandall@gmail.com
+FN:Randall
+N:Randall;Tera;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

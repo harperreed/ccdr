@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6511cba904c525dec22182411c65ec6f
+item1.EMAIL;TYPE=INTERNET:Eric.Phillips@cityofchicago.org
+item2.EMAIL;TYPE=INTERNET:ephillips@chicago2011.org
+FN:Phillips
+N:Phillips;Eric;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

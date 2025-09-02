@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:33fcbbbffd72fbb07a47161c5d265801
+item1.EMAIL;TYPE=INTERNET:dshevock@connectedhealth.com
+FN:David Shevock
+N:Shevock;David;;;
+item1.X-ABLABEL:
+END:VCARD

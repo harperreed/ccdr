@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:20aa03b6d69659b9efb353e237fb193f
+item1.EMAIL;TYPE=INTERNET:david@leitko.net
+FN:David Leitko
+N:Leitko;David;;;
+item1.X-ABLABEL:
+END:VCARD

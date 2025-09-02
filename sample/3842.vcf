@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:05b9c13f27c9e14813b054f97fd122b0
+item1.EMAIL;TYPE=INTERNET:jrodcohen@yahoo.com
+item2.EMAIL;TYPE=INTERNET:jaredcohen@google.com
+FN:Jared Cohen
+N:Cohen;Jared;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

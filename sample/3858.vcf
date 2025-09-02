@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d212d99626166a6d44d90509ed4fd0d8
+item1.EMAIL;TYPE=INTERNET:jcarpentier@gmail.com
+FN:Jason Carpentier
+N:Carpentier;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

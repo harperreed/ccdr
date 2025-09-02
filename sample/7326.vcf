@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:27538afbeb20184338318982ab163f30
+item1.EMAIL;TYPE=INTERNET:sam@betaworks.com
+FN:Sam Mandel
+N:Mandel;Sam;;;
+item1.X-ABLABEL:
+END:VCARD

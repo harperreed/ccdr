@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0b618c89d226ff9c38f12ff6e1d5bbf4
+item1.EMAIL;TYPE=INTERNET:HelpDesk@barackobama.com
+FN:Help Desk
+N:Desk;Help;;;
+item1.X-ABLABEL:
+END:VCARD

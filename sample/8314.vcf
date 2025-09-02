@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:28af964ca19a79496248f1a110a56142
+item1.EMAIL;TYPE=INTERNET:tom@github.com
+FN:Tom Preston-Werner
+N:Preston-Werner;Tom;;;
+item1.X-ABLABEL:
+END:VCARD

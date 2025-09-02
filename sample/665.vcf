@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:340e872ff4f9f8bf3b34e6978e62cf55
+item1.EMAIL;TYPE=INTERNET:alex.webber@me.com
+FN:Alexander Webber
+N:Webber;Alexander;;;
+item1.X-ABLABEL:
+END:VCARD

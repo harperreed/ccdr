@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c205ba89eed188fd93f2f1034dc4a60c
+item1.EMAIL;TYPE=INTERNET:rjchen@ideo.com
+FN:Jason Chen
+N:Chen;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

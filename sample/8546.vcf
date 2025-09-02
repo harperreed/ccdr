@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b405443b93f686a2f30de4085b0502f0
+item1.EMAIL;TYPE=INTERNET:victoria.mejia-dai@sada.com
+item2.EMAIL;TYPE=INTERNET:victoria.mejia-dai@sadasystems.com
+FN:Victoria Mejia-Dai
+N:Mejia-Dai;Victoria;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

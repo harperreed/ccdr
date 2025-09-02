@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c92d77c6c65c4abca51a51ff0728bcef
+item1.EMAIL;TYPE=INTERNET:michael@tokutek.com
+item2.EMAIL;TYPE=INTERNET:bender@cs.stonybrook.edu
+FN:Michael Bender
+N:Bender;Michael;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

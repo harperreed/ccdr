@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2b28b759e3a3082d8971edd61b07a2c3
+item1.EMAIL;TYPE=INTERNET:jack@websummit.net
+item2.EMAIL;TYPE=INTERNET:jack@f.ounders.com
+FN:Jack Paterson
+N:Paterson;Jack;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

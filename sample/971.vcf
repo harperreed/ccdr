@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f21aabdf564271d128e959cfba074d83
+item1.EMAIL;TYPE=INTERNET:anthony@matchup.io
+FN:Anthony Knierim
+N:Knierim;Anthony;;;
+item1.X-ABLABEL:
+END:VCARD

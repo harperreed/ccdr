@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:19e4ec6699991846ca2968917551a895
+item1.EMAIL;TYPE=INTERNET:akomarov@me.com
+FN:Alexander Komarov
+N:Komarov;Alexander;;;
+item1.X-ABLABEL:
+END:VCARD

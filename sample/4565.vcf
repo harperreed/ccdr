@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7e6804383643ca09d48e370437b4bb21
+item1.EMAIL;TYPE=INTERNET:kathryn@lightbank.com
+item2.EMAIL;TYPE=INTERNET:kathryn@roniin.com
+FN:Kathryn Saluke
+N:Saluke;Kathryn;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

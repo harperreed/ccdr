@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1ad708aed9bf725b12e0d3a1f44392b8
+item1.EMAIL;TYPE=INTERNET:trevor@bedford.io
+FN:Trevor Bedford
+N:Bedford;Trevor;;;
+item1.X-ABLABEL:
+END:VCARD

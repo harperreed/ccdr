@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4fe5c45d7d1e22ed96ffa298c10c06a6
+item1.EMAIL;TYPE=INTERNET:dlin_old@barbariangroup.com
+item2.EMAIL;TYPE=INTERNET:dlin@barbariangroup.com
+FN:Daphne Lin
+N:Lin;Daphne;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

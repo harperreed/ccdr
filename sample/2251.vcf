@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e185161e22ae66607a559de4799667ef
+item1.EMAIL;TYPE=INTERNET:dsmith@lettuce.com
+FN:Darryl Smith
+N:Smith;Darryl;;;
+item1.X-ABLABEL:
+END:VCARD

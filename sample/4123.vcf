@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:885f4bfd20528e5e45808c1622ca2800
+item1.EMAIL;TYPE=INTERNET:jm@jmason.org
+EMAIL;TYPE=INTERNET,HOME:jmason@gmail.com
+FN:jm@jmason.org
+N:;jm@jmason.org;;;
+item1.X-ABLABEL:
+END:VCARD

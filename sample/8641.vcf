@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0d6bb263b701e6fae4b897e3aa4d8c54
+item1.EMAIL;TYPE=INTERNET:wb@startupbootcamp.org
+item2.EMAIL;TYPE=INTERNET:wilken@avuba.de
+FN:Wilken Bruns
+N:Bruns;Wilken;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:43ed844f3c4017ba11439e018bbb4413
+item1.EMAIL;TYPE=INTERNET:ryan.bukstein@atelierace.com
+item2.EMAIL;TYPE=INTERNET:ryan.bukstein@acehotel.com
+FN:Ryan Bukstein
+N:Bukstein;Ryan;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bb5c6cc04342fdcac04604fd89b3c895
+item1.EMAIL;TYPE=INTERNET:ben@links.org
+FN:Ben Laurie
+N:Laurie;Ben;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b5ac99e252f31d3ea1f7bcef1aaf55de
+item1.EMAIL;TYPE=INTERNET:brian@behlendorf.com
+FN:Brian Behlendorf
+N:Behlendorf;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

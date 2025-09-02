@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:da1a1c5c14477c2269bf369af9579bb1
+item1.EMAIL;TYPE=INTERNET:JKaufmann@wgnradio.com
+item2.EMAIL;TYPE=INTERNET:jkaufmann@wbez.org
+FN:Kaufmann
+N:Kaufmann;Justin;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1b2751cc3fc2f3aae836e7988b152338
+item1.EMAIL;TYPE=INTERNET:jon.nolen@gmail.com
+FN:Jon Nolen
+N:Nolen;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

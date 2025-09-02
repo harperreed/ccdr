@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:09e8163719987918da39ed010491814d
+item1.EMAIL;TYPE=INTERNET:jnorman@motownini.com
+EMAIL;TYPE=INTERNET,HOME:motown.ini@gmail.com
+FN:Motown Initiative
+N:Initiative;Motown;;;
+item1.X-ABLABEL:
+END:VCARD

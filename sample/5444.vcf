@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8c4794e470a6394a7039372002cf3a91
+item1.EMAIL;TYPE=INTERNET:matthew.costa@circonus.com
+FN:Matthew Costa
+N:Costa;Matthew;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8e6fa9c4a2e33356f6866ffb1d21cc52
+item1.EMAIL;TYPE=INTERNET:mattmeeker@barkbox.com
+FN:Matt from BarkBox
+N:BarkBox;Matt;from;;
+item1.X-ABLABEL:
+END:VCARD

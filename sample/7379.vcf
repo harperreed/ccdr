@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:04d9f49f550f04f7a1a8de309f4d0f65
+item1.EMAIL;TYPE=INTERNET:sara@firebase.com
+FN:Sara Robinson
+N:Robinson;Sara;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bd05134cda6dd8d32ff505f3ecd453fc
+item1.EMAIL;TYPE=INTERNET:joe@tagkast.com
+FN:Joe Matthews
+N:Matthews;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

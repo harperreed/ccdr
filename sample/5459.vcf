@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fb95ebd5f85e4aa4263ced8d28b6907c
+item1.EMAIL;TYPE=INTERNET:matthew.rosenberg@nytimes.com
+FN:Rosenberg
+N:Rosenberg;Matthew;;;
+item1.X-ABLABEL:
+END:VCARD

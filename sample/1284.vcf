@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d3e931d0825b17debbf5a03993333c16
+item1.EMAIL;TYPE=INTERNET:bill@billduane.com
+FN:Bill Duane
+N:Duane;Bill;;;
+item1.X-ABLABEL:
+END:VCARD

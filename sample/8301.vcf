@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:799bf76b065c8aeb132b6c913dc50965
+item1.EMAIL;TYPE=INTERNET:tom@thebaobabnetwork.com
+FN:Tom Fairburn
+N:Fairburn;Tom;;;
+item1.X-ABLABEL:
+END:VCARD

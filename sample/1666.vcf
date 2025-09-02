@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e8e4881d07ca08cf6129ba97ef2ccfc9
+item1.EMAIL;TYPE=INTERNET:cforrest@rand.org
+FN:Forrester
+N:Forrester;Cecilia;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1af88acd7d22e1bf8a3f77c771c77f4b
+item1.EMAIL;TYPE=INTERNET:dmehrman@codeacademy.org
+FN:Dave Mehrman
+N:Mehrman;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

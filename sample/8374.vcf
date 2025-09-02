@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3dc4ff4de8203a46aea373ef1ad3f227
+item1.EMAIL;TYPE=INTERNET:support@travis-ci.com
+FN:Travis CI Support
+N:Support;Travis;CI;;
+item1.X-ABLABEL:
+END:VCARD

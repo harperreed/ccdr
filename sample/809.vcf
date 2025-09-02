@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ee31b94e970f8f8b3ed32215860eb080
+item1.EMAIL;TYPE=INTERNET:asabbagh2018@ebclosion.com
+item2.EMAIL;TYPE=INTERNET:asabbagh@ebclosion.com
+FN:Andre Sabbagh
+N:Sabbagh;Andre;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

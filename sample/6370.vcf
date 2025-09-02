@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f8af30692f57b23118aaf689292112a0
+item1.EMAIL;TYPE=INTERNET:pete@rapleaf.com
+FN:Pete Schlaefer
+N:Schlaefer;Pete;;;
+item1.X-ABLABEL:
+END:VCARD

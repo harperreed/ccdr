@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:56dca4e0c742c09527bae4579581e9f6
+item1.EMAIL;TYPE=INTERNET:andreas.wiegner@gmail.com
+item2.EMAIL;TYPE=INTERNET:andreas.wiegner@googlemail.com
+FN:Andreas Wiegner
+N:Wiegner;Andreas;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

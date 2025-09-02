@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4f81078b398e4d8ce17d17cba412528c
+item1.EMAIL;TYPE=INTERNET:alopez@codeeval.com
+FN:Apple Lopez
+N:Lopez;Apple;;;
+item1.X-ABLABEL:
+END:VCARD

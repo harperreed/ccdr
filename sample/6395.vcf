@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c51e7ee3a7913e0b59ad558696d647d7
+item1.EMAIL;TYPE=INTERNET:peter@plancast.com
+FN:Peter Sauer
+N:Sauer;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

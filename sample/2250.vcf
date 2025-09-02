@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fcc5cb42fb4bd17f4986ea21ddc7e465
+item1.EMAIL;TYPE=INTERNET:darren.stein@news.com.au
+FN:Stein
+N:Stein;Darren;;;
+item1.X-ABLABEL:
+END:VCARD

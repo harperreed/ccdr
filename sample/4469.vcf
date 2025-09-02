@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0b64bcef083a962ed7fb47e90c3ae805
+item1.EMAIL;TYPE=INTERNET:justin@sysadmincasts.com
+FN:Justin Weissig
+N:Weissig;Justin;;;
+item1.X-ABLABEL:
+END:VCARD

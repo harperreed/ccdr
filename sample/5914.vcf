@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a9bf6013de98aa14845d87d894fe8fb0
+item1.EMAIL;TYPE=INTERNET:support@name.com
+FN:Name.com Support
+N:Support;Name.;com;;
+item1.X-ABLABEL:
+END:VCARD

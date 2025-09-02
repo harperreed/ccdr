@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3ffdfbb92c601b30b51ac5bee016bbaf
+item1.EMAIL;TYPE=INTERNET:lori@path.com
+FN:Lori Unterberg
+N:Unterberg;Lori;;;
+item1.X-ABLABEL:
+END:VCARD

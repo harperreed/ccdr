@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4fe86602b91a8bef783f2a09a3e2e060
+item1.EMAIL;TYPE=INTERNET:kim@legalpad.io
+FN:Kim Mcgurn
+N:Mcgurn;Kim;;;
+item1.X-ABLABEL:
+END:VCARD

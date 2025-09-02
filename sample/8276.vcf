@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:588f8d34a5af48e98644b2f5e1a86917
+item1.EMAIL;TYPE=INTERNET:tobias@vanschneider.com
+FN:Tobias van Schneider
+N:van Schneider;Tobias;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a7df266ce0f867b8fe7471cadb235a6a
+item1.EMAIL;TYPE=INTERNET:tech@wisp.net.au
+FN:Technical Support
+N:Support;Technical;;;
+item1.X-ABLABEL:
+END:VCARD

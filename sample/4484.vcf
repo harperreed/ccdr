@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a09a42ffbc8a1c1dd82a1cd9ff9ec649
+item1.EMAIL;TYPE=INTERNET:kai@parasol.xyz
+FN:Kai Chen
+N:Chen;Kai;;;
+item1.X-ABLABEL:
+END:VCARD

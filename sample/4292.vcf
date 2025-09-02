@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2fd7805d242e5298103a5fcfc372d0c5
+item1.EMAIL;TYPE=INTERNET:jonathan@patrickmcmullan.com
+EMAIL;TYPE=INTERNET,HOME:quirble@gmail.com
+FN:Jonathan Metzelaar
+N:Metzelaar;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

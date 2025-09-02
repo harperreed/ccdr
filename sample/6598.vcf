@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0837ed152b636ac5f4ebdfc4102dd449
+item1.EMAIL;TYPE=INTERNET:rth@rayhightower.com
+item2.EMAIL;TYPE=INTERNET:rth@wisdomgroup.com
+FN:Raymond Hightower
+N:Hightower;Raymond;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

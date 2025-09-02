@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5afde871a8d3de0eeaf327ea781bb618
+item1.EMAIL;TYPE=INTERNET:hello@cron.com
+FN:Team Cron
+N:Cron;Team;;;
+item1.X-ABLABEL:
+END:VCARD

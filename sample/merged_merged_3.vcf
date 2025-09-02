@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ae5c0c89-5781-4a55-bdc6-15f2bf9ff0ad
+item1.EMAIL;TYPE=INTERNET:adam@wonderverse.xyz
+EMAIL:adam@wonderverse.xyz
+FN:Adam Hayes
+N:Hayes;Adam;;;
+END:VCARD

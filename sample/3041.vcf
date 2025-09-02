@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:dddd9c042ef05e8d2dc03078ef29d5ad
+item1.EMAIL;TYPE=INTERNET:fritz@outcold.com
+FN:Fritz Heffinger
+N:Heffinger;Fritz;;;
+item1.X-ABLABEL:
+END:VCARD

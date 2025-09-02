@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8982828f195f49c5a5f138966c727c8e
+item1.EMAIL;TYPE=INTERNET:ethan.resnick@gmail.com
+EMAIL;TYPE=INTERNET,HOME:studip101@gmail.com
+FN:Ethan Resnick
+N:Resnick;Ethan;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fb9774ea059fb00a2035ea889e36c9f8
+item1.EMAIL;TYPE=INTERNET:support+id28472@eero.zendesk.com
+item2.EMAIL;TYPE=INTERNET:support+id15058@eero.zendesk.com
+FN:eero Customer Support
+N:Support;eero;Customer;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

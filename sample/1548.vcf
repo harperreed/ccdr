@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:af20ac0a9247e4c51cb508418486c96d
+item1.EMAIL;TYPE=INTERNET:caitlin.fitzsimmons@nine.com.au
+item2.EMAIL;TYPE=INTERNET:caitlin.fitzsimmons@fairfaxmedia.com.au
+FN:Caitlin Fitzsimmons
+N:Fitzsimmons;Caitlin;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

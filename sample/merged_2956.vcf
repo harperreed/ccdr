@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c2a23d70-c82f-434b-a03c-4b581f79fae5
+item1.EMAIL;TYPE=INTERNET:felix.marquardt@blcklphnt.com
+EMAIL:felix.marquardt@blcklphnt.com
+EMAIL:f@blcklphnt.com
+FN:Felix Marquardt
+N:Marquardt;Felix;;;
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:335e414b101553b21b5c4de1eccb2850
+item1.EMAIL;TYPE=INTERNET:nbruns@sandboxindustries.com
+FN:Nick Bruns
+N:Bruns;Nick;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:06a331a9c8033aae26dc4fd4fcd496f7
+item1.EMAIL;TYPE=INTERNET:andrew.chow@time.com
+FN:Andrew Chow
+N:Chow;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

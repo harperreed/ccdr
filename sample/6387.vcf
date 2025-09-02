@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:994db032773c14462c9ce4fa37bb02d8
+item1.EMAIL;TYPE=INTERNET:pfanner@uic.edu
+FN:Peter Pfanner
+N:Pfanner;Peter;;;
+item1.X-ABLABEL:
+END:VCARD

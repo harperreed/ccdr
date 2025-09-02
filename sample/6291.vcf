@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e7cfb09dcfd20fa5290ed0cbbbdd9a9f
+item1.EMAIL;TYPE=INTERNET:paul@foundation.app
+item2.EMAIL;TYPE=INTERNET:paul@withfoundation.com
+FN:Paul Cowgill
+N:Cowgill;Paul;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

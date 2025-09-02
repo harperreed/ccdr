@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5bf02021d85ef99c77cc7d816b9cc6e0
+item1.EMAIL;TYPE=INTERNET:jim@themessinagroup.com
+FN:Jim Messina
+N:Messina;Jim;;;
+item1.X-ABLABEL:
+END:VCARD

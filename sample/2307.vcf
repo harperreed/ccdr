@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2d707599021e9ede65e79fdfe235b6cb
+item1.EMAIL;TYPE=INTERNET:David.Lange@georgetown.edu
+FN:David Lange
+N:Lange;David;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1e200b9a02037e968200d7cb7a014c1c
+item1.EMAIL;TYPE=INTERNET:wxiao@college.harvard.edu
+EMAIL;TYPE=INTERNET,HOME:willy@chenxiao.us
+FN:Willy Xiao
+N:Xiao;Willy;;;
+item1.X-ABLABEL:
+END:VCARD

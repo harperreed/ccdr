@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d1bdc72b8674e338e1335ab6f32d1873
+item1.EMAIL;TYPE=INTERNET:service@bludot.com
+FN:Blu Dot Customer Service
+N:Service;Blu;Dot Customer;;
+item1.X-ABLABEL:
+END:VCARD

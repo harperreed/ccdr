@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bcb2ef76ad7e8e916e7e18351c853f5c
+item1.EMAIL;TYPE=INTERNET:kevin.roose@nytimes.com
+FN:Roose
+N:Roose;Kevin;;;
+item1.X-ABLABEL:
+END:VCARD

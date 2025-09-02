@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:79aefdeeb551b810f10a5a637f9cdf15
+item1.EMAIL;TYPE=INTERNET:henry@reclaim.intercom-mail.com
+FN:Henry from Reclaim
+N:Reclaim;Henry;from;;
+item1.X-ABLABEL:
+END:VCARD

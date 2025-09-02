@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9a66e3006069575ad77377f4c7cdd457
+item1.EMAIL;TYPE=INTERNET:tim.miller@irvols.org
+FN:Tim Miller
+N:Miller;Tim;;;
+item1.X-ABLABEL:
+END:VCARD

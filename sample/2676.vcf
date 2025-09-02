@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:98311f5c7a6623e9758a728e06d545bd
+item1.EMAIL;TYPE=INTERNET:eli@daybreaker.com
+item2.EMAIL;TYPE=INTERNET:eli@dybrkr.com
+FN:Eli Clark-Davis
+N:Clark-Davis;Eli;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

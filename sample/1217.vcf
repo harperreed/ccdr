@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4ce1d95cdfe3d59391efd0a35fbe7d3f
+item1.EMAIL;TYPE=INTERNET:ben@dns.com
+FN:Ben Woolley
+N:Woolley;Ben;;;
+item1.X-ABLABEL:
+END:VCARD

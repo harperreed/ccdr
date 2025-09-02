@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a01444dc318ad8ba2a35f99732a7a7c6
+item1.EMAIL;TYPE=INTERNET:rbiederman@google.com
+FN:Robert Biederman
+N:Biederman;Robert;;;
+item1.X-ABLABEL:
+END:VCARD

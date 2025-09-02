@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3f8b89f0395211984c321c0ae28bc516
+item1.EMAIL;TYPE=INTERNET:sberry@lyft.com
+FN:Sean Berry
+N:Berry;Sean;;;
+item1.X-ABLABEL:
+END:VCARD

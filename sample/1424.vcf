@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:64ab6edeccee75b3fe7139968cb4e028
+item1.EMAIL;TYPE=INTERNET:brian@motherboard.tv
+FN:Brian Anderson
+N:Anderson;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

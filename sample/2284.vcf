@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b708af068ffc5e0e88c85c8b2612daf4
+item1.EMAIL;TYPE=INTERNET:dbarrett@expensify.com
+FN:David Barrett
+N:Barrett;David;;;
+item1.X-ABLABEL:
+END:VCARD

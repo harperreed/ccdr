@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:693c2bee48aba533719b9224cdc0ca63
+item1.EMAIL;TYPE=INTERNET:thomas@sanebox.com
+FN:Thomas Yuan
+N:Yuan;Thomas;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ddc84037d12c3dee474bc171792250c8
+item1.EMAIL;TYPE=INTERNET:chad@thoughtbot.com
+FN:Chad Pytel
+N:Pytel;Chad;;;
+item1.X-ABLABEL:
+END:VCARD

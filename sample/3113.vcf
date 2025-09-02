@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b67e5158ace37a25591226112b827d86
+item1.EMAIL;TYPE=INTERNET:gg@garrick.com
+FN:George Garrick
+N:Garrick;George;;;
+item1.X-ABLABEL:
+END:VCARD

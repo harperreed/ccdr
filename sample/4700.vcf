@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a13875eb776873d63f7111b4fb3a7ed8
+item1.EMAIL;TYPE=INTERNET:kevin@exceleratelabs.com
+FN:Kevin Wang
+N:Wang;Kevin;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b55b5de821e514594a4c5223df807f6e
+item1.EMAIL;TYPE=INTERNET:conor@tribedynamics.com
+item2.EMAIL;TYPE=INTERNET:conor@trib3.com
+FN:Conor Begley
+N:Begley;Conor;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

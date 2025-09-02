@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3b27541ca3f98c0fbb8175d5d6722f90
+item1.EMAIL;TYPE=INTERNET:ecohen@kandrip.com
+FN:Eric Cohen
+N:Cohen;Eric;;;
+item1.X-ABLABEL:
+END:VCARD

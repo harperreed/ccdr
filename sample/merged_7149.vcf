@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:64c16402-1f03-42d7-b6e3-3820a089c250
+item1.EMAIL;TYPE=INTERNET:support@robinhood.com
+EMAIL:help@robinhood.com
+EMAIL:support@robinhood.com
+FN:Robinhood
+N:;Robinhood;;;
+END:VCARD

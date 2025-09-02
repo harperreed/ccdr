@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6dd45806ce95cd7f78f7ad43c17c98b2
+item1.EMAIL;TYPE=INTERNET:Andrew.Trister@gatesfoundation.org
+FN:Andrew Trister
+N:Trister;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

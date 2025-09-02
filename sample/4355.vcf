@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:43ae043ea2af261db1878ce22e83851e
+item1.EMAIL;TYPE=INTERNET:joshuam@princeton.edu
+EMAIL;TYPE=INTERNET,HOME:josh.alexander.miller@gmail.com
+FN:Josh Miller
+N:Miller;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fceebbc2e1850bf2379939a8bc6f7194
+item1.EMAIL;TYPE=INTERNET:daniel@aeropay.com
+FN:Daniel Muller
+N:Muller;Daniel;;;
+item1.X-ABLABEL:
+END:VCARD

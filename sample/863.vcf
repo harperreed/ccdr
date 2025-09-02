@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ecfd62e2521f89d01c3bd0edbd47c0d3
+item1.EMAIL;TYPE=INTERNET:Andrew.Strand@dtz.com
+FN:Andrew Strand
+N:Strand;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

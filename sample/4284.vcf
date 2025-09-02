@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:731778e8024af922d10e4f95253b760b
+item1.EMAIL;TYPE=INTERNET:handler@a9.com
+FN:Handler
+N:Handler;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:adc2aeed344e13289deabe284c2dccc5
+ADR;TYPE=HOME:;;1183;Buenos Aires;Buenos Aires;;Argentina
+ADR;TYPE=HOME:;;1183;Buenos Aires;Buenos Aires;;Argentina
+ADR;TYPE=HOME:;;;Buenos Aires Buenos Aires\, Distrito Federal;1183;;Argenti
+ na
+ADR;TYPE=HOME:;;;Buenos Aires Distrito Federal;1183;;Argentina
+EMAIL;TYPE=INTERNET:peter@strutt.com
+FN:Peter Strutt
+N:Strutt;Peter;;;
+NOTE:Facebook: peter.strutt\nWebsite: \nHometown:
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzHX6CK0bJp6sQRvvLsr7hCAfMckfj5nmNwEfBCJ6WJpa2cHXs4A
+END:VCARD

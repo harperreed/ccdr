@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d09fbb923a6359c2bf9ef8a422b6eed6
+item1.EMAIL;TYPE=INTERNET:gordonwrightmusic@gmail.com
+FN:Gordon
+N:;Gordon;;;
+item2.URL:http\\://www.google.com/profiles/118209362102957119145
+item1.X-ABLABEL:
+item2.X-ABLABEL:PROFILE
+END:VCARD

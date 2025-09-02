@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f476b72e6093ece1ade73f81e8459a98
+item1.EMAIL;TYPE=INTERNET:bill@tagcommercialbroker.com
+item2.EMAIL;TYPE=INTERNET:bill@tenantadgrp.com
+FN:bill@tenantadgrp.com
+N:;bill@tenantadgrp.com;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

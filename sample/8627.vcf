@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cd2750630ffa94ee1b4d6b83964654d3
+item1.EMAIL;TYPE=INTERNET:Whitney@firstround.com
+item2.EMAIL;TYPE=INTERNET:whitney.zavilla@firstround.com
+FN:Whitney Cook
+N:Cook;Whitney;;;
+item1.X-ABLABEL:Obsolete
+item2.X-ABLABEL:
+END:VCARD

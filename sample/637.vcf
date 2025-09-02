@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ce1e561948d37074bc2e99892adfb5ad
+item1.EMAIL;TYPE=INTERNET:mynameisalex@me.com
+FN:Alex Mitchell
+N:Mitchell;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

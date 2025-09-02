@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:88cd85eebb3b339b32be5b4570e10ad4
+item1.EMAIL;TYPE=INTERNET:daveburke@google.com
+FN:Dave Burke
+N:Burke;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cfce9bdca43c8abfdf63d0c2ecf051a1
+item1.EMAIL;TYPE=INTERNET:msg@mail.supercalendar.com
+EMAIL;TYPE=INTERNET,HOME:msg@superhuman.io
+FN:Michael Galpert | SuperCalendar
+N:SuperCalendar;Michael;Galpert |;;
+item1.X-ABLABEL:
+END:VCARD

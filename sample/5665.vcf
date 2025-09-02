@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e0de70bf013b15bbb8161e3bc9b6ea00
+item1.EMAIL;TYPE=INTERNET:mike@blueventurefund.com
+item2.EMAIL;TYPE=INTERNET:mspadafore@sandboxindustries.com
+FN:Michael Spadafore
+N:Spadafore;Michael;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

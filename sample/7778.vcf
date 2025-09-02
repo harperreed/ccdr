@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5b21b24ac4592b906260882b1357ad81
+item1.EMAIL;TYPE=INTERNET:Stan.Freck@microsoft.com
+FN:Stan Freck
+N:Freck;Stan;;;
+item1.X-ABLABEL:
+END:VCARD

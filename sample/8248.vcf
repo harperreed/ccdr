@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:480ad0e467cf27d9cfaaeab5584316cc
+item1.EMAIL;TYPE=INTERNET:fooeast@oreilly.com
+FN:Tim O'Reilly
+N:team;Tim;O'Reilly\, Gus Weber\, and the Foo East;;
+item1.X-ABLABEL:
+END:VCARD

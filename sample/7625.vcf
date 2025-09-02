@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:314bf3a8592cca917620fe371e64f629
+item1.EMAIL;TYPE=INTERNET:info@venmo.com
+EMAIL;TYPE=INTERNET,HOME:shreyans@venmo.com
+FN:Shreyans Bhansali
+N:Bhansali;Shreyans;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ace2af22b34ed38a88884a85c5d98e60
+item1.EMAIL;TYPE=INTERNET:archive.bdennen@wealthfront.com
+item2.EMAIL;TYPE=INTERNET:brian@wealthfront.com
+item3.EMAIL;TYPE=INTERNET:brian.dennen@wealthfront.com
+FN:Brian Dennen
+N:Dennen;Brian;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+item3.X-ABLABEL:Obsolete
+END:VCARD

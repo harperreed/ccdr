@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:860d52cc51dbf5625bf099f650526e53
+item1.EMAIL;TYPE=INTERNET:requests+id340236@zirtualinc.zendesk.com
+item2.EMAIL;TYPE=INTERNET:requests+id237946@zirtualinc.zendesk.com
+FN:Your Zirtual Dashboard
+N:Dashboard;Your;Zirtual;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

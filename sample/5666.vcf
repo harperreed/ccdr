@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a8269e5478e66bc1ee43ad37563072a1
+item1.EMAIL;TYPE=INTERNET:mike@spertus.com
+FN:Michael Spertus
+N:Spertus;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b762d6efbcfab2800b1b611b1bb67ea1
+item1.EMAIL;TYPE=INTERNET:heather.corcoran@rhizome.org
+EMAIL;TYPE=INTERNET,HOME:corcoran.heather@gmail.com
+FN:Heather Corcoran
+N:Corcoran;Heather;;;
+item1.X-ABLABEL:
+END:VCARD

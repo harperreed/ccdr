@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5c54b1c8ab1969341ac363a68aefa239
+item1.EMAIL;TYPE=INTERNET:chris@keen.io
+FN:Chris Walsh
+N:Walsh;Chris;;;
+item1.X-ABLABEL:
+END:VCARD

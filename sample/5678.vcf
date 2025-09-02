@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:641c2ce6ddadea1af4cc7e175d059d22
+item1.EMAIL;TYPE=INTERNET:mike@tempo-db.com
+FN:Michael Yagley
+N:Yagley;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

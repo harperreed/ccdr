@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3010c609e70d76c4a5483bf0b4450e91
+item1.EMAIL;TYPE=INTERNET:ephips@gmail.com
+FN:Eric David Phillips
+N:Phillips;Eric;David;;
+item2.URL:http\\://www.google.com/profiles/113092805648952630359
+item1.X-ABLABEL:
+item2.X-ABLABEL:PROFILE
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4180f401bce0d0dfac5dd93152d2a2bc
+item1.EMAIL;TYPE=INTERNET:Jane.Nicholson@propublica.org
+FN:Jane Nicholson
+N:Nicholson;Jane;;;
+item1.X-ABLABEL:
+END:VCARD

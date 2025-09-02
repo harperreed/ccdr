@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b8d91e123ce07f5a3d6899ea8191d1da
+item1.EMAIL;TYPE=INTERNET:service@mrmaria.com
+FN:Mr Maria | Support
+N:Support;Maria;|;Mr;
+item1.X-ABLABEL:
+END:VCARD

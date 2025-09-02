@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2897bd6274261573f4ec0cb125d63424
+item1.EMAIL;TYPE=INTERNET:harj@ycombinator.com
+EMAIL;TYPE=INTERNET,HOME:harjeet.taggar@gmail.com
+FN:Y Combinator
+N:Combinator;Y;;;
+item1.X-ABLABEL:
+END:VCARD

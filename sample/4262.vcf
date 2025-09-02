@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8bd75068ae5abd457e0f5f097b3e0d3a
+item1.EMAIL;TYPE=INTERNET:smithson.jonathon@gmail.com
+FN:Jon Smithson
+N:Smithson;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

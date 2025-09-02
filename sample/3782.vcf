@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5b393d7f9c77adb1d30eaa5644fe787b
+item1.EMAIL;TYPE=INTERNET:james.ryerson@nytimes.com
+FN:James Ryerson
+N:Ryerson;James;;;
+item1.X-ABLABEL:
+END:VCARD

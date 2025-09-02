@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:779a3a77226893b172908099acc3b79d
+item1.EMAIL;TYPE=INTERNET:apatel34@iit.edu
+item2.EMAIL;TYPE=INTERNET:apatel34@kaplan.iit.edu
+FN:Akshar Patel
+N:Patel;Akshar;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

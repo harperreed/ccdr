@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:981f8eb96139053acaaed7ab517a8bb3
+item1.EMAIL;TYPE=INTERNET:dave@sandboxindustries.com
+item2.EMAIL;TYPE=INTERNET:dss.shapiro@gmail.com
+FN:David S Shapiro
+N:Shapiro;David;S;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

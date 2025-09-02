@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6afdf7b8144e022379eb4d47459807d2
+item1.EMAIL;TYPE=INTERNET:colin.reynolds@bennettday.org
+item2.EMAIL;TYPE=INTERNET:colinwreynolds@gmail.com
+FN:Colin Reynolds
+N:Reynolds;Colin;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

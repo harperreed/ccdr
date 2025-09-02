@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ba10bed9e11ceedc38b47a56dfd2e78e
+item1.EMAIL;TYPE=INTERNET:christopher.lloyd@gmail.com
+item2.EMAIL;TYPE=INTERNET:chris@minefold.com
+FN:Chris Lloyd
+N:Lloyd;Chris;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

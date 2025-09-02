@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b5c0283df74a1ca8d5f67776e5e6267d
+item1.EMAIL;TYPE=INTERNET:marcus@switzercg.com
+item2.EMAIL;TYPE=INTERNET:mswitzer@hillaryclinton.com
+FN:Marcus Switzer
+N:Switzer;Marcus;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:76ca9c6cbfea2a2a30ba84210ae0bf6a
+item1.EMAIL;TYPE=INTERNET:pepper@reppep.com
+item2.EMAIL;TYPE=INTERNET:Chris.Pepper@turner.com
+FN:Pepper
+N:Pepper;Chris;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

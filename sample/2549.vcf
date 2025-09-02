@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4cf3d4ce11acb62e614f68458c29ae39
+item1.EMAIL;TYPE=INTERNET:sir@cmpwn.com
+FN:Drew DeVault
+N:DeVault;Drew;;;
+item1.X-ABLABEL:
+END:VCARD

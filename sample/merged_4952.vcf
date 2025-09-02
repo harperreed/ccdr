@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b56df1ab-c9bb-450b-b8e1-09a3427e7d98
+item1.EMAIL;TYPE=INTERNET:lena.petersen@smvgroup.com
+EMAIL:lena.petersen@smvgroup.com
+EMAIL:LENA@medialink.com
+FN:Lena Petersen
+N:Petersen;Lena;;;
+END:VCARD

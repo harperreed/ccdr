@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:82c4a6acfcc9c3b4b29eb9c0aa556b4b
+item1.EMAIL;TYPE=INTERNET:jason@queso.com
+FN:Jason Levine
+N:Levine;Jason;;;
+item1.X-ABLABEL:
+END:VCARD

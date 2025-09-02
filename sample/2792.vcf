@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ec45f1536a96b3fb05116c94f4b68949
+item1.EMAIL;TYPE=INTERNET:Eric@mail.rit.edu
+FN:Eric Lang
+N:Lang;Eric;;;
+item1.X-ABLABEL:
+END:VCARD

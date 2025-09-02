@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:20adcc1c07bd08e82434f94f65098ae8
+item1.EMAIL;TYPE=INTERNET:robin@arr1.com
+FN:Robin von Halle
+N:von Halle;Robin;;;
+item1.X-ABLABEL:
+END:VCARD

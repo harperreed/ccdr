@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:50263fa6d1be16bc7df0e083ccc7264c
+item1.EMAIL;TYPE=INTERNET:mike@oneforty.com
+FN:Mike Champion
+N:Champion;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

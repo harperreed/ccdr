@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:90ee0e64bfab8097bb1ffc2d0080e4eb
+item1.EMAIL;TYPE=INTERNET:thomas.wiegand@hhi.fraunhofer.de
+FN:Wiegand
+N:Wiegand;Thomas;;;
+item1.X-ABLABEL:
+END:VCARD

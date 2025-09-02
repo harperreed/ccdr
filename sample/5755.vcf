@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5b96e10a173545e970498e4e1d370217
+item1.EMAIL;TYPE=INTERNET:mcdonald@firebase.com
+FN:Mike McDonald
+N:McDonald;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

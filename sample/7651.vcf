@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:edaa46738caf8708ea5ab3005cd2393c
+item1.EMAIL;TYPE=INTERNET:scott@thenounproject.com
+item2.EMAIL;TYPE=INTERNET:scott@simplescott.com
+FN:SimpleScott
+N:;SimpleScott;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

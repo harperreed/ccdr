@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ef0c4c82834eb1ec4a518c48eb4703b0
+item1.EMAIL;TYPE=INTERNET:memberservices@clearme.com
+FN:Member Services (Clear Me)
+N:Services;Member;;;(Clear Me)
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4225bf19-db77-46a6-ab7f-abf073c60778
+item1.EMAIL;TYPE=INTERNET:adrien@mlon.com
+EMAIL:adrien@mlon.com
+FN:Adrien Friggeri
+N:Friggeri;Adrien;;;
+END:VCARD

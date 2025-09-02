@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0bfc2cd28f614d73547a7a4849530c25
+item1.EMAIL;TYPE=INTERNET:ethan@ecfa.com
+FN:Ethan Cohen
+N:Cohen;Ethan;;;
+item1.X-ABLABEL:
+END:VCARD

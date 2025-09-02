@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3c2ee5a58ca484f204be9bc855d1bd40
+item1.EMAIL;TYPE=INTERNET:brian.walker@grainger.com
+FN:Brian Walker
+N:Walker;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

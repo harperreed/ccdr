@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c8ea9ec3032854a326985d72ca2c391f
+item1.EMAIL;TYPE=INTERNET:ask@hosted-ci.com
+EMAIL;TYPE=INTERNET,HOME:vgrichina@gmail.com
+FN:Vladimir from hosted-ci.com
+N:com;Vladimir;from hosted-ci.;;
+item1.X-ABLABEL:
+END:VCARD

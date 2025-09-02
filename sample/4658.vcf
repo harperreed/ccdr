@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d715ddac338dc55f41b8017cb319b89f
+item1.EMAIL;TYPE=INTERNET:kbigger@ala.org
+FN:Ken Bigger
+N:Bigger;Ken;;;
+item1.X-ABLABEL:
+END:VCARD

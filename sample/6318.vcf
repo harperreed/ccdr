@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1d8c0a47bb7103eea6348dfbcd8c0ae8
+item1.EMAIL;TYPE=INTERNET:paul@ivy.com
+FN:Paul Sabayrac
+N:Sabayrac;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

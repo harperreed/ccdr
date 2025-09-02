@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8803f00f1fb33b1dd66ba5e3cc21071d
+item1.EMAIL;TYPE=INTERNET:matt@tap.me
+FN:Matt Spiegel
+N:Spiegel;Matt;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7f14678ff0b6fe1835b6942303d29ae1
+item1.EMAIL;TYPE=INTERNET:jacek.tacik@post.pl
+FN:Jacek Tacik
+N:Tacik;Jacek;;;
+item1.X-ABLABEL:
+END:VCARD

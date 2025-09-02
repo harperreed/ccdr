@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:310c12eebf06c5f5280353f156bae471
+item1.EMAIL;TYPE=INTERNET:david.newman@minefold-2.mail.intercom.io
+item2.EMAIL;TYPE=INTERNET:ddangerous@gmail.com
+FN:David Newman
+N:Newman;David;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

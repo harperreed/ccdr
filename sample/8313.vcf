@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1a0c1796c3d62609c97a6f198ad18e05
+item1.EMAIL;TYPE=INTERNET:tomperriello@gmail.com
+FN:Tom Perriello
+N:Perriello;Tom;;;
+item1.X-ABLABEL:
+END:VCARD

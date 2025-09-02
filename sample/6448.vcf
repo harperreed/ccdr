@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c2f3b6f469fb8c0be9ddb077a932faee
+item1.EMAIL;TYPE=INTERNET:sales@plumen.com
+FN:Plumen Sales
+N:Sales;Plumen;;;
+item1.X-ABLABEL:
+END:VCARD

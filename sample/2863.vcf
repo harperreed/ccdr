@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ef77cbd5ef31e404166843bf40b84943
+item1.EMAIL;TYPE=INTERNET:ethan@flowtown.com
+EMAIL;TYPE=INTERNET,HOME:ethan.bloch@gmail.com
+item2.EMAIL;TYPE=INTERNET:ethan.bloch@digit-5addbd084724.mail.intercom.io
+FN:Ethan Bloch
+N:Bloch;Ethan;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

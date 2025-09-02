@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6b5da2eb458d5b29d3af6f8167915c6c
+item1.EMAIL;TYPE=INTERNET:Dan@codeschool.com
+EMAIL;TYPE=INTERNET,HOME:dan@envylabs.com
+FN:Dan McGaw
+N:McGaw;Dan;;;
+item1.X-ABLABEL:
+END:VCARD

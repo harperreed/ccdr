@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e0f8d02e5d7e0df343b2d0d143dea90b
+item1.EMAIL;TYPE=INTERNET:matt@netlify.com
+FN:Mathias Biilmann Christensen
+N:Christensen;Mathias;Biilmann;;
+item1.X-ABLABEL:
+END:VCARD

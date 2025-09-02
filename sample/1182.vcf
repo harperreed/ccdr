@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f904157e9ef0bbc31d9b910eb729622d
+item1.EMAIL;TYPE=INTERNET:ben@getexceptional.com
+item2.EMAIL;TYPE=INTERNET:ben@exceptional.io
+FN:Ben Arent
+N:Arent;Ben;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

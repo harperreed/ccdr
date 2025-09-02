@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:52c505b08ae6fceda92df3b5d0175733
+item1.EMAIL;TYPE=INTERNET:phkirk@cisco.com
+FN:Philip J Kirk (phkirk)
+N:Kirk;Philip;J;;(phkirk)
+item1.X-ABLABEL:
+END:VCARD

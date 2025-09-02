@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:908ef354698ec3d9137c513469e1241c
+item1.EMAIL;TYPE=INTERNET:jason@kinetic-group.co
+item2.EMAIL;TYPE=INTERNET:jason@startupinstitute.com
+FN:Jason Henrichs
+N:Henrichs;Jason;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

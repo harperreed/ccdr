@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a6d2cb02b712ff9e890007d114371138
+item1.EMAIL;TYPE=INTERNET:jsanchez@cato.org
+FN:Julian Sanchez
+N:Sanchez;Julian;;;
+item1.X-ABLABEL:
+END:VCARD

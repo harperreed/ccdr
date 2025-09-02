@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2a5671af41c1ca4e5b3afdbd29b81d7d
+item1.EMAIL;TYPE=INTERNET:bbehlendorf@linuxfoundation.org
+FN:Brian Behlendorf
+N:Behlendorf;Brian;;;
+item1.X-ABLABEL:
+END:VCARD

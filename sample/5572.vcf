@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c3c7599269c48cf380bf42cb5325a1bc
+item1.EMAIL;TYPE=INTERNET:member.services@sohohouse.com
+FN:Member Services
+N:Services;Member;;;
+item1.X-ABLABEL:
+END:VCARD

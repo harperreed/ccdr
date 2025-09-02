@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c986e3bc0c59deb7c6f0ab910ffab287
+item1.EMAIL;TYPE=INTERNET:geoff@welchavenue.com
+item2.EMAIL;TYPE=INTERNET:geoff@siliconprairienews.com
+FN:Geoff Wood
+N:Wood;Geoff;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

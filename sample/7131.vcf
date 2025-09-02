@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6a3d72c63dbec3171c3950587e5bc3d4
+item1.EMAIL;TYPE=INTERNET:robert@svangel.com
+FN:Robert Pollak
+N:Pollak;Robert;;;
+item1.X-ABLABEL:
+END:VCARD

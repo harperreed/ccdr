@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c7a5c653f9376b34bd2698e04a194727
+item1.EMAIL;TYPE=INTERNET:theartplug-c7sc@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:theartplug-aing@reply.artsy.net
+item3.EMAIL;TYPE=INTERNET:theartplug-9ygc@reply.artsy.net
+FN:Marcel Katz
+N:Katz;Marcel;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+END:VCARD

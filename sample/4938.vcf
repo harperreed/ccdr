@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4caeddfa89767f812bdbd36ed34d55d8
+item1.EMAIL;TYPE=INTERNET:lee@leehoffman.com
+FN:Lee Hoffman
+N:Hoffman;Lee;;;
+item1.X-ABLABEL:
+END:VCARD

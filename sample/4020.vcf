@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7d1bc6ef2ae21d3a10184ae9a8a5e64b
+item1.EMAIL;TYPE=INTERNET:jeremy@tuxmachine.com
+FN:Jeremy Baron
+N:Baron;Jeremy;;;
+item1.X-ABLABEL:
+END:VCARD

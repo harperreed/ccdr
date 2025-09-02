@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5eec90540aadb25e04a8b233e030ae0a
+item1.EMAIL;TYPE=INTERNET:pvine@salesforce.com
+FN:Paul Vine
+N:Vine;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

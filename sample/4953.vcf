@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7505c2ddf84dcdb56aee83a9f3d32ed0
+item1.EMAIL;TYPE=INTERNET:lena.m.tom@gmail.com
+FN:Lena Tom
+N:Tom;Lena;;;
+item1.X-ABLABEL:
+END:VCARD

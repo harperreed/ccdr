@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0b62de3dff28235a08eae48958648631
+item1.EMAIL;TYPE=INTERNET:bookings_archive@pana.com
+item2.EMAIL;TYPE=INTERNET:bookings@pana.com
+FN:Pana Bookings
+N:Bookings;Pana;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

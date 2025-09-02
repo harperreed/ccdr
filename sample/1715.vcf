@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:16e580b49528b2b071df591542db1595
+item1.EMAIL;TYPE=INTERNET:charlie@blustairs.com
+item2.EMAIL;TYPE=INTERNET:charlie@bolstr.com
+FN:Charlie Tribbett
+N:Tribbett;Charlie;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

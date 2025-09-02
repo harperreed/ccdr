@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2e7a62990cff40968e1943c6ca156024
+item1.EMAIL;TYPE=INTERNET:InstituteBoard@cso.org
+FN:Institute Board
+N:Board;Institute;;;
+item1.X-ABLABEL:
+END:VCARD

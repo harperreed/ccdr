@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:80299cb123c460663a2632724d3349ef
+EMAIL;TYPE=INTERNET:Tom@redrobot.com
+EMAIL;TYPE=INTERNET:tom@audio-magus.com
+FN:Tom Tom@redrobot. com
+N:com;Tom;Tom@redrobot.;;
+item1.ORG:Red Robot
+item1.X-ABLABEL:Other
+END:VCARD

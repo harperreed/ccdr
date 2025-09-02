@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:27ceb79157c15d1088750d2fe25fcb71
+item1.EMAIL;TYPE=INTERNET:blogiurato@businessinsider.com
+item2.EMAIL;TYPE=INTERNET:bplogiurato@gmail.com
+FN:Brett LoGiurato
+N:LoGiurato;Brett;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

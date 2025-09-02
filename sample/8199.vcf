@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:25ce95dc485ea7f7acb048096d2c72f4
+item1.EMAIL;TYPE=INTERNET:thomas@sockpuppet.org
+item2.EMAIL;TYPE=INTERNET:tqbf@matasano.com
+FN:Thomas Ptacek
+N:Ptacek;Thomas;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

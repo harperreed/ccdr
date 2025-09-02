@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ba68e74a-ed9b-4b29-9137-946e26628863
+item1.EMAIL;TYPE=INTERNET:amallinger@emcap.com
+EMAIL:amallinger@emcap.com
+FN:Adrian Mallinger
+N:Mallinger;Adrian;;;
+END:VCARD

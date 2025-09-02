@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a1d5d384a7b7953d06ebd943e9de5766
+item1.EMAIL;TYPE=INTERNET:nikolas@toaberlin.com
+item2.EMAIL;TYPE=INTERNET:woischni@amazon.com
+FN:Woischnik
+N:Woischnik;Nikolas;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

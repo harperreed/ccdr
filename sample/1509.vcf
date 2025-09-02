@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:654ceeacfb04d1472533cf4d95f578d9
+item1.EMAIL;TYPE=INTERNET:bruno.white@kodero.com
+FN:Bruno White
+N:White;Bruno;;;
+item1.X-ABLABEL:
+END:VCARD

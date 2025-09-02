@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cf93e1cb47c270a6836ac091f3693452
+item1.EMAIL;TYPE=INTERNET:alex@purposely.ai
+FN:Alex Kennedy
+N:Kennedy;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

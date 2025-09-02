@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:05eccb965a3c58709d34d5c4d9cbcb6c
+item1.EMAIL;TYPE=INTERNET:kjell.lindgren@gmail.com
+FN:Kjell Lindgren
+N:Lindgren;Kjell;;;
+item1.X-ABLABEL:
+END:VCARD

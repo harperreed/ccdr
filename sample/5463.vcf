@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:fd4e679116a87b597a97bbecf2d70200
+item1.EMAIL;TYPE=INTERNET:matt@rocnation.com
+FN:Matthew Siegel
+N:Siegel;Matthew;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:dd3a4fea76131e0161350bdf331d5d15
+item1.EMAIL;TYPE=INTERNET:carlf@google.com
+FN:Carl Franklin
+N:Franklin;Carl;;;
+item1.X-ABLABEL:
+END:VCARD

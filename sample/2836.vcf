@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:36ea9f47cfcff9b2cb101f478779c6e2
+item1.EMAIL;TYPE=INTERNET:ebarnes@ioby.org
+FN:Erin Barnes
+N:Barnes;Erin;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2f87a7dc0118b0c6ae2e0fcfa8422ec6
+item1.EMAIL;TYPE=INTERNET:Steve.Schneider@dtz.com
+FN:Steve Schneider
+N:Schneider;Steve;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3aaa230f0b0aea5ed169132bdc9989b1
+item1.EMAIL;TYPE=INTERNET:jmrobins@paypal.com
+FN:Robins
+N:Robins;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

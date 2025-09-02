@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9af1295838a57c6e71f65d1dd43ea614
+item1.EMAIL;TYPE=INTERNET:jeff@dumbstruck.com
+FN:Jeff Tetrault (jeff@dumbstruck.com)
+N:Tetrault;Jeff;;;(jeff@dumbstruck.com)
+item1.X-ABLABEL:
+END:VCARD

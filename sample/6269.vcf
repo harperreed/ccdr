@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5f02297af54f0a037f26701ef1d2d78e
+item1.EMAIL;TYPE=INTERNET:patrick@irevolutions.org
+FN:Patrick Meier
+N:Meier;Patrick;;;
+item1.X-ABLABEL:
+END:VCARD

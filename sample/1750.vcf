@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4fd65e6eb375a9785d73808b85cf24fd
+item1.EMAIL;TYPE=INTERNET:tickets@chicagoideas.com
+FN:Chicago Ideas Week
+N:Week;Chicago;Ideas;;
+item1.X-ABLABEL:
+END:VCARD

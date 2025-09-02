@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ffa66a023c35f18cfcc9e0fc02ea4a7c
+item1.EMAIL;TYPE=INTERNET:travis.fabian@salesforce.com
+FN:Travis Fabian
+N:Fabian;Travis;;;
+item1.X-ABLABEL:
+END:VCARD

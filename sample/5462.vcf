@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e6aeb2c573df53ae71e3129932ae35a9
+item1.EMAIL;TYPE=INTERNET:mshelp@rand.org
+FN:Shelp
+N:Shelp;Matthew;;;
+item1.X-ABLABEL:
+END:VCARD

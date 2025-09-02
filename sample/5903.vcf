@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1aa3bf98081e97f581ef4f8890ff9134
+item1.EMAIL;TYPE=INTERNET:support@mylollc.com
+item2.EMAIL;TYPE=INTERNET:support+id15908@mylio.zendesk.com
+item3.EMAIL;TYPE=INTERNET:support+id16274@mylio.zendesk.com
+item4.EMAIL;TYPE=INTERNET:support@mylio.com
+FN:Mylio Support
+N:Support;Mylio;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:
+item4.X-ABLABEL:
+END:VCARD

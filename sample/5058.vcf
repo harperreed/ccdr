@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bb2a5eac0f35593f4651be899645d1c6
+item1.EMAIL;TYPE=INTERNET:ltaylor@netelder.com
+item2.EMAIL;TYPE=INTERNET:lloyd.taylor@originate.com
+FN:Lloyd Taylor
+N:Taylor;Lloyd;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

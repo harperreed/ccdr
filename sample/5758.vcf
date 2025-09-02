@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7facdf3780f24006c325f110fb8f957b
+item1.EMAIL;TYPE=INTERNET:mike.nuttall@moo.com
+FN:Mike Nuttall
+N:Nuttall;Mike;;;
+item1.X-ABLABEL:
+END:VCARD

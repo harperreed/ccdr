@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:161ea0bd3b051122ab21e7a837691396
+item1.EMAIL;TYPE=INTERNET:david@nitefloat.com
+item2.EMAIL;TYPE=INTERNET:drcairns@gmail.com
+FN:David Cairns
+N:Cairns;David;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

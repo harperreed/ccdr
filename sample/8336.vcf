@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9949c90155cdbdec0e8b6831350d3c35
+item1.EMAIL;TYPE=INTERNET:tony@parasol.xyz
+FN:Tony Chen
+N:Chen;Tony;;;
+item1.X-ABLABEL:
+END:VCARD

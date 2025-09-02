@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:dbd18e598908fa6a147f1d165d345a3b
+item1.EMAIL;TYPE=INTERNET:jon@entelo.com
+EMAIL;TYPE=INTERNET,HOME:jonbischke@gmail.com
+FN:Jon Bischke
+N:Bischke;Jon;;;
+item1.X-ABLABEL:
+END:VCARD

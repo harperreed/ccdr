@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:28a2cb551dde2b8e9cd1e03e24dfbd9b
+item1.EMAIL;TYPE=INTERNET:dmyers@prgs.edu
+FN:Myers
+N:Myers;Diana;;;
+item1.X-ABLABEL:
+END:VCARD

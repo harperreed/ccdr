@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ed8817ffc168c55837cee9deef8e9b43
+item1.EMAIL;TYPE=INTERNET:brad.wilkening@devmynd.com
+item2.EMAIL;TYPE=INTERNET:brad@bbss.io
+item3.EMAIL;TYPE=INTERNET:brad@ctopowered.com
+FN:Brad Wilkening
+N:Wilkening;Brad;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

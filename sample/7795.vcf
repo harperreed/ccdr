@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:55efd23a63d1737c7196b4ede95103e9
+item1.EMAIL;TYPE=INTERNET:stefano.marzani@dquid.com
+FN:Stefano Marzani
+N:Marzani;Stefano;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6a2e36c8cc4de0447e871eec7dce82c5
+item1.EMAIL;TYPE=INTERNET:sogrady@redmonk.com
+FN:stephen o'grady
+N:o'grady;stephen;;;
+item1.X-ABLABEL:
+END:VCARD

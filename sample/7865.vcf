@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:66cea11c6251b2cfaf65d499a0a05715
+item1.EMAIL;TYPE=INTERNET:steven@yourkarma.com
+FN:Steven van Wel
+N:van Wel;Steven;;;
+item1.X-ABLABEL:
+END:VCARD

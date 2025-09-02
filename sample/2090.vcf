@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:223ecd9712995505f7bc74c9ab9a3b4a
+item1.EMAIL;TYPE=INTERNET:customerservice@edenfoods.com
+FN:Customer Service
+N:Service;Customer;;;
+item1.X-ABLABEL:
+END:VCARD

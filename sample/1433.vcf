@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9fdf9f104f322c19c7577fee03e88889
+item1.EMAIL;TYPE=INTERNET:brian@1871.com
+item2.EMAIL;TYPE=INTERNET:brian@chicagolandec.org
+FN:Brian Crump
+N:Crump;Brian;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

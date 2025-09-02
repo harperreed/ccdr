@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9ded14e3838adbebaa12b5092476e7c2
+item1.EMAIL;TYPE=INTERNET:jason@twit.tv
+item2.EMAIL;TYPE=INTERNET:karsten@twit.tv
+FN:Karsten Bondy
+N:Bondy;Karsten;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

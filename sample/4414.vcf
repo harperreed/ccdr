@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:431532fb2bfad4f058354f99d1e1d745
+item1.EMAIL;TYPE=INTERNET:julia@weareakta.com
+item2.EMAIL;TYPE=INTERNET:julia@akta.com
+FN:Julia Montag
+N:Montag;Julia;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4dd64533f35a11f1ce11c579c6bc33a6
+item1.EMAIL;TYPE=INTERNET:jpasek@umich.edu
+FN:Josh Pasek
+N:Pasek;Josh;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a084a998e90cbba320cc818c8cd3eac2
+item1.EMAIL;TYPE=INTERNET:jack@derbymanagement.com
+FN:Jack Derby
+N:Derby;Jack;;;
+item1.X-ABLABEL:
+END:VCARD

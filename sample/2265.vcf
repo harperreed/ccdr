@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a8bd996b99fef4b621bed0ce8e0d2c1d
+item1.EMAIL;TYPE=INTERNET:dgoodman@gmail.com
+FN:Dave Goodman
+N:Goodman;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

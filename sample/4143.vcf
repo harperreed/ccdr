@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:418e68dc2c2a43883ff825d1e0b9a709
+item1.EMAIL;TYPE=INTERNET:joe@sourcepad.com
+FN:Joe Chin
+N:Chin;Joe;;;
+item1.X-ABLABEL:
+END:VCARD

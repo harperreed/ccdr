@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:9dc7ee18c051be4062dbb9376f4050e3
+item1.EMAIL;TYPE=INTERNET:sq@squareup.com
+FN:Sam Quigley
+N:Quigley;Sam;;;
+item1.X-ABLABEL:
+END:VCARD

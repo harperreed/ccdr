@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:621d468a1cd7dacdc30900376b2f10ea
+item1.EMAIL;TYPE=INTERNET:avi@old.captainu.com
+item2.EMAIL;TYPE=INTERNET:Anne@captainu.com
+item3.EMAIL;TYPE=INTERNET:avi@captainu.com
+FN:Avi Stopper
+N:Stopper;Avi;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+item3.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2a0b5106c4ce9490f7ca39da933ab024
+item1.EMAIL;TYPE=INTERNET:john@techvictim.net
+FN:John Lyons
+N:Lyons;John;;;
+item1.X-ABLABEL:
+END:VCARD

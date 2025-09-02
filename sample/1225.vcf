@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a485eeeca7f3220c8bab2b23b0627ce2
+item1.EMAIL;TYPE=INTERNET:Benjamin.Dippe@doit.de
+FN:Benjamin Dippe (DO IT!)
+N:Dippe;Benjamin;;;(DO IT!)
+item1.X-ABLABEL:
+END:VCARD

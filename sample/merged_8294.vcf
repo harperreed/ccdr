@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e02988b7-7515-4e56-8ed3-01fbb960719f
+item1.EMAIL;TYPE=INTERNET:tom.bartel@irvols.org
+EMAIL:tom.bartel@gmail.com
+EMAIL:tom.bartel@irvols.org
+FN:Tom Bartel
+N:Bartel;Tom;;;
+END:VCARD

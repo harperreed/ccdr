@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:23212b0a3f9d073cbe105ac0a59786cd
+item1.EMAIL;TYPE=INTERNET:dave@eightbitstudios.com
+FN:Dave Seidler
+N:Seidler;Dave;;;
+item1.X-ABLABEL:
+END:VCARD

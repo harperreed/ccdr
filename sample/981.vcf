@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:eb68c564608a1aadeb5fce0e3b65f4a2
+item1.EMAIL;TYPE=INTERNET:aoileann@cilabs.com
+item2.EMAIL;TYPE=INTERNET:aoileann@websummit.net
+FN:Aoileann Ní Chuilleanáin
+N:Chuilleanáin;Aoileann;Ní;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ff3abe38a3c2dd8a7fad37b2d588e00d
+item1.EMAIL;TYPE=INTERNET:david.schneider@zalando.de
+FN:David Schneider
+N:Schneider;David;;;
+item1.X-ABLABEL:
+END:VCARD

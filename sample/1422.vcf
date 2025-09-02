@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6ec7ea4e0130eb61dfc2488dd77bee50
+item1.EMAIL;TYPE=INTERNET:support@brex.com
+FN:Brex Support
+N:Support;Brex;;;
+item1.X-ABLABEL:
+END:VCARD

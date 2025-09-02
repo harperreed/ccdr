@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c9930c43e9597fbca00a7a998e8faea3
+item1.EMAIL;TYPE=INTERNET:james.carlin@jpmorgan.com
+FN:Carlin
+N:Carlin;James;;;
+item1.X-ABLABEL:
+END:VCARD

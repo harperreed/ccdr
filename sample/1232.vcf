@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7e3bd9108e5f0b76f18d934374ec5d30
+item1.EMAIL;TYPE=INTERNET:brahn@stripe.com
+FN:Benjamin Rahn
+N:Rahn;Benjamin;;;
+item1.X-ABLABEL:
+END:VCARD

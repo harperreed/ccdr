@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:2e219485f42428dd8c1164e753663fcd
+item1.EMAIL;TYPE=INTERNET:sandy@mojolive.com
+FN:Sandy Smith
+N:Smith;Sandy;;;
+item1.X-ABLABEL:
+END:VCARD

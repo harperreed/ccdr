@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5f17a4a6-4845-43d2-8ce2-5d457813d513
+item1.EMAIL;TYPE=INTERNET:ahmed@lazy.so
+EMAIL:ahmed@lazy.so
+FN:Ahmed Men
+N:Men;Ahmed;;;
+END:VCARD

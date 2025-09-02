@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:aecef942303256c704c572fa0ffb3c5f
+item1.EMAIL;TYPE=INTERNET:david.smith@theguardian.com
+FN:David Smith
+N:Smith;David;;;
+item1.X-ABLABEL:
+END:VCARD

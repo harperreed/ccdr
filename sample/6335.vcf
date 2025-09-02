@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5ca0344408837e6fa37e2c87e1b69865
+item1.EMAIL;TYPE=INTERNET:payson@heyframe.com
+item2.EMAIL;TYPE=INTERNET:payson@kanjumedia.net
+FN:Payson
+N:;Payson;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

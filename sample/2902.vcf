@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bf5a825e9a728c7460d95d76d97ceeed
+item1.EMAIL;TYPE=INTERNET:veryevilnick@googlemail.com
+FN:Evil Nick
+N:Nick;Evil;;;
+item1.X-ABLABEL:
+END:VCARD

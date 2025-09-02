@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3192059042acc4259dad2e9d058a1a57
+item1.EMAIL;TYPE=INTERNET:help@yoshirt.com
+item2.EMAIL;TYPE=INTERNET:sales@yoshirt.com
+FN:YoShirt Sales
+N:Sales;YoShirt;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

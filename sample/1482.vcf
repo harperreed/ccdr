@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:0da10c9f60b28acd70601f752d1b4ffc
+item1.EMAIL;TYPE=INTERNET:brie@langchain.dev
+FN:Brie Wolfson
+N:Wolfson;Brie;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4b97b81c6cc8e29c2e435686ea37a260
+item1.EMAIL;TYPE=INTERNET:foo@oreilly.com
+FN:Tim O'Reilly and the Foo Camp team
+N:team;Tim;O'Reilly and the Foo Camp;;
+item1.X-ABLABEL:
+END:VCARD

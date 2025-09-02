@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:e4b984d97ddbbe2fac02eb78f9536686
+item1.EMAIL;TYPE=INTERNET:info@chop-it.de
+FN:Chop it
+N:it;Chop;;;
+item1.X-ABLABEL:
+END:VCARD

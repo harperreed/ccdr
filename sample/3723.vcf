@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:94c79b5f746eba580c01cce85dbd7c73
+item1.EMAIL;TYPE=INTERNET:jhuang@rand.org
+FN:Jacob Huang
+N:Huang;Jacob;;;
+item1.X-ABLABEL:
+END:VCARD

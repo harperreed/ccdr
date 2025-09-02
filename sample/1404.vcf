@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b94f6d151df353999c9681630bbadc01
+item1.EMAIL;TYPE=INTERNET:Brendan.Jones@rate.com
+FN:Brendan Jones
+N:Jones;Brendan;;;
+item1.X-ABLABEL:
+END:VCARD

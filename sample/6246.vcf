@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:226b757fdb34cf21445eba98eddc787a
+item1.EMAIL;TYPE=INTERNET:customerservice@henrymask.com
+item2.EMAIL;TYPE=INTERNET:paolo@henrymask.com
+FN:Paolo Delgado
+N:Delgado;Paolo;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

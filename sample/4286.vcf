@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3bab89dc154efcba3f83e1ca7011bd28
+item1.EMAIL;TYPE=INTERNET:jch1@cs.cmu.edu
+EMAIL;TYPE=INTERNET,HOME:jhuang11@gmail.com
+FN:Jonathan Huang
+N:Huang;Jonathan;;;
+item1.X-ABLABEL:
+END:VCARD

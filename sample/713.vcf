@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:70b68d82e43c13ba70e01f714ba84e61
+item1.EMAIL;TYPE=INTERNET:allan@bergart.co
+FN:Allan Weinberger
+N:Weinberger;Allan;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:b066f5e6ce41f7d1692d27be8dd54908
+item1.EMAIL;TYPE=INTERNET:support@minefold.com
+item2.EMAIL;TYPE=INTERNET:dave@minefold.com
+EMAIL;TYPE=INTERNET,HOME:dave@partycloud.com
+FN:Dave Newman
+N:Newman;Dave;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

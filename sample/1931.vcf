@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:aef6bcf52669fd67673437e1ed752791
+item1.EMAIL;TYPE=INTERNET:me.clintecker.com@fleep.io
+FN:Clint
+N:;Clint;;;
+item1.X-ABLABEL:
+END:VCARD

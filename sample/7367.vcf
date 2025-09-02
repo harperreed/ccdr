@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ae06a500adb3e6c350e52d6397f42721
+item1.EMAIL;TYPE=INTERNET:sraman@greylock.com
+EMAIL;TYPE=INTERNET,HOME:sanjaygreylock@gmail.com
+FN:Sanjay Raman
+N:Raman;Sanjay;;;
+item1.X-ABLABEL:
+END:VCARD

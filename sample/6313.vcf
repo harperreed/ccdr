@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:985f3556d327506b47927cc4272d6ab0
+item1.EMAIL;TYPE=INTERNET:paul@thefactorynyc.com
+FN:Paul Outlaw
+N:Outlaw;Paul;;;
+item1.X-ABLABEL:
+END:VCARD

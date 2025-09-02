@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:301972ec17be5d979032f58901af373c
+item1.EMAIL;TYPE=INTERNET:sjohnson@mit.edu
+FN:Simon Johnson
+N:Johnson;Simon;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cf7dee139ad200e519da07e4ee1f9e9a
+item1.EMAIL;TYPE=INTERNET:ex-skelly@barbariangroup.com
+item2.EMAIL;TYPE=INTERNET:skelly@barbariangroup.com
+FN:Sophie Kelly
+N:Kelly;Sophie;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

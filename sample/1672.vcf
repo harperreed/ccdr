@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:07c5485b7316686397d163c691382abf
+item1.EMAIL;TYPE=INTERNET:support@centercode.com
+FN:Centercode Beta Team - Stress Test
+N:Test;Centercode;Beta Team - Stress;;
+item1.X-ABLABEL:
+END:VCARD

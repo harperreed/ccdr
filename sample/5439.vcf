@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a37ca75c23ab526a70ecff99005f9728
+item1.EMAIL;TYPE=INTERNET:mbmccall@me.com
+FN:Matthew B. McCall
+N:McCall;Matthew;B.;;
+item1.X-ABLABEL:
+END:VCARD

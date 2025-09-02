@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3baf9ed315b7c831f84ba56d47a7f2ed
+item1.EMAIL;TYPE=INTERNET:magnus@smartthings.com
+FN:Magnus Ekenheim
+N:Ekenheim;Magnus;;;
+item1.X-ABLABEL:
+END:VCARD

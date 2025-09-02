@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:91f83b11ea0918708ba637dda2910700
+item1.EMAIL;TYPE=INTERNET:miller.ham@gmail.com
+FN:Robert Ham
+N:Ham;Robert;;;
+item1.X-ABLABEL:
+END:VCARD

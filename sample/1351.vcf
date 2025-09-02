@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1117b1e61e150dabc6224e989f840dea
+item1.EMAIL;TYPE=INTERNET:boris@nordenstrom.com
+EMAIL;TYPE=INTERNET,HOME:b@nordenstrom.com
+FN:Boris Nordenstrom
+N:Nordenstrom;Boris;;;
+item1.X-ABLABEL:
+END:VCARD

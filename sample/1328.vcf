@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:7cc3400887ed929b6871c51834325ca4
+item1.EMAIL;TYPE=INTERNET:boaz@boaz.org
+item2.EMAIL;TYPE=INTERNET:boaz@boaz.co
+FN:Boaz Hecht
+N:Hecht;Boaz;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:5ada29c4bcaa91a2466d0afdef41d2b4
+item1.EMAIL;TYPE=INTERNET:account-services@hq.bill.com
+FN:BILL
+N:;BILL;;;
+item1.X-ABLABEL:
+END:VCARD

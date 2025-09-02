@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:51eded468fa33cc7fc36df99003bb60c
+item1.EMAIL;TYPE=INTERNET:jane@avantgame.com
+FN:Jane McGonigal
+N:McGonigal;Jane;;;
+item1.X-ABLABEL:
+END:VCARD

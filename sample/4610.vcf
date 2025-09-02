@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ded27adf4053b6c13a8f62283527c85e
+item1.EMAIL;TYPE=INTERNET:keenmos@criken.com
+FN:Keenan Mosimann
+N:Mosimann;Keenan;;;
+item2.TEL:610-331-6155
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

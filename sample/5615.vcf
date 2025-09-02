@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:79a2c28b2be2875f79514adfd7f959e4
+item1.EMAIL;TYPE=INTERNET:michael@grassroutes.app
+FN:Michael DeMarco
+N:DeMarco;Michael;;;
+item1.X-ABLABEL:
+END:VCARD

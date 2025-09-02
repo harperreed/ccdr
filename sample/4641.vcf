@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:865f3aa2f6f14f7312eba6e2f1200c75
+item1.EMAIL;TYPE=INTERNET:kelly@storkescrow.com
+item2.EMAIL;TYPE=INTERNET:kelly@tsemci.com
+FN:Kelly DuMont
+N:DuMont;Kelly;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:3c1300812e4923cbe8c4726eb39bcfb1
+item1.EMAIL;TYPE=INTERNET:jod@poweredxpeople.org
+item2.EMAIL;TYPE=INTERNET:jod@betoorourke.com
+FN:Jen O’Malley Dillon
+N:Dillon;Jen;O’Malley;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:d3e35f4bedffe8c985631a69677ecf23
+item1.EMAIL;TYPE=INTERNET:john.mcdonald@oncloudone.net
+FN:John McDonald
+N:McDonald;John;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a6be6e6548da241ac519546833b2e55f
+item1.EMAIL;TYPE=INTERNET:mary@kiwiblitz.com
+FN:Mary C
+N:C;Mary;;;
+item1.X-ABLABEL:
+END:VCARD

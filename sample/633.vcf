@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4ca3da1b44c195b7695bb11b4422cc39
+item1.EMAIL;TYPE=INTERNET:alex@moon-lab.xyz
+FN:Alex Kwon
+N:Kwon;Alex;;;
+item1.X-ABLABEL:
+END:VCARD

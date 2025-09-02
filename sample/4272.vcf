@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:657bd70ffd7e98238b3679a75c007f02
+item1.EMAIL;TYPE=INTERNET:jonathan@accepton.co
+item2.EMAIL;TYPE=INTERNET:jonathan@accepton.com
+FN:Jonathan @ AcceptOn
+N:AcceptOn;Jonathan;@;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

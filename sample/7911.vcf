@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:daea2d87efbae04d8f69c5b95c497b59
+item1.EMAIL;TYPE=INTERNET:support@taxbit.com
+FN:Support
+N:;Support;;;
+item1.X-ABLABEL:
+END:VCARD

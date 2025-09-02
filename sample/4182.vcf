@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:4c60f014b55b98e1eeffff60f7d4b6db
+item1.EMAIL;TYPE=INTERNET:johannabstein@gmail.com
+FN:Johanna Stein
+N:Stein;Johanna;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:24242761347a84defcdb1ed99e1b190d
+item1.EMAIL;TYPE=INTERNET:lambertd@internet2.edu
+FN:David Lambert
+N:Lambert;David;;;
+item1.X-ABLABEL:
+END:VCARD

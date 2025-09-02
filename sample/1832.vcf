@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a412409f14e395744d04bb4db0aea6a4
+item1.EMAIL;TYPE=INTERNET:christian@decoded.com
+item2.EMAIL;TYPE=INTERNET:christian@decoded.co
+FN:Christian Polman
+N:Polman;Christian;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:Obsolete
+END:VCARD

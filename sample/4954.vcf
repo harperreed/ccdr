@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bbbb2ecf64d89c82c6081101dc902452
+item1.EMAIL;TYPE=INTERNET:lenderservices@gitc.com
+FN:Lender Services
+N:Services;Lender;;;
+item1.X-ABLABEL:
+END:VCARD

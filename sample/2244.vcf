@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:68b9c2ab0f63b2cb163b9febbc2919ca
+item1.EMAIL;TYPE=INTERNET:orders@darkmattercoffee.com
+FN:Dark Matter Coffee
+N:Coffee;Dark;Matter;;
+item1.X-ABLABEL:
+END:VCARD

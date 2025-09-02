@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f3c80f852dce3cf03efd60131801f61e
+item1.EMAIL;TYPE=INTERNET:1865420_9f1fb578-14db-4e1f-99f1-4d358322a10a@repl
+ y.linkedin.com
+item2.EMAIL;TYPE=INTERNET:1865420_e9c372cf-413f-4d65-87ec-f610b8e9e896@repl
+ y.linkedin.com
+FN:Josh Withers (via LinkedIn)
+N:Withers;Josh;;;(via LinkedIn)
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

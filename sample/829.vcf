@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f5e4eb8d8b19df47e427bc20c13a6ad4
+item1.EMAIL;TYPE=INTERNET:andrew@saagara.com
+EMAIL;TYPE=INTERNET,HOME:andrew@saagaradesigns.com
+FN:Andrew Barinov
+N:Barinov;Andrew;;;
+item1.X-ABLABEL:
+END:VCARD

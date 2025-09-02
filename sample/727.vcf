@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:bf95f8974f901bccb12563d1650b304f
+item1.EMAIL;TYPE=INTERNET:AZelman@2013pic.org
+item2.EMAIL;TYPE=INTERNET:allisonzelman@gmail.com
+FN:Allison Zelman
+N:Zelman;Allison;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

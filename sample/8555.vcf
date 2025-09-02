@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:ec438c33367218e795cb9346a8f3490b
+item1.EMAIL;TYPE=INTERNET:vincent@desarthe.com
+FN:Vincent de Sarthe
+N:de Sarthe;Vincent;;;
+item1.X-ABLABEL:
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:282e0d67f37e7b3158b1de2fb868bd7f
+item1.EMAIL;TYPE=INTERNET:bente.kalsnes@media.uio.no
+EMAIL;TYPE=INTERNET,HOME:bente.kalsnes@gmail.com
+FN:Bente Kalsnes
+N:Kalsnes;Bente;;;
+item1.X-ABLABEL:
+END:VCARD

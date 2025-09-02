@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a1d4898e09975f50a20f289fdd5fbf10
+item1.EMAIL;TYPE=INTERNET:julian@julianoliver.com
+FN:Julian Oliver
+N:Oliver;Julian;;;
+item1.X-ABLABEL:
+END:VCARD

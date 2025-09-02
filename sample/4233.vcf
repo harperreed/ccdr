@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:6ebf478a837af6a21323e31785dbe583
+item1.EMAIL;TYPE=INTERNET:john-acqp@reply.artsy.net
+item2.EMAIL;TYPE=INTERNET:john-acqs@reply.artsy.net
+FN:john@marianeibrahim.com
+N:;john@marianeibrahim.com;;;
+item1.X-ABLABEL:
+item2.X-ABLABEL:
+END:VCARD

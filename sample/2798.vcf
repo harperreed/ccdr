@@ -1,0 +1,41 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:72d88cdbfd12ff0f765be785469cf478
+BDAY:19821207
+EMAIL;TYPE=INTERNET:ceolson7@gmail.com
+EMAIL;TYPE=INTERNET:eric@ericjohnolson.com
+EMAIL;TYPE=INTERNET:eric@olsonomics.com
+EMAIL;TYPE=INTERNET:eolson@google.com
+EMAIL;TYPE=INTERNET:ericolson@alum.bentley.edu
+EMAIL;TYPE=INTERNET:eric@eolson.org
+FN:Eric Olson
+N:Olson;Eric;;;
+NOTE:Birthday\\:1982127\n Olson\nOlson\nOlson\nOlson\nOlson\n\nDFJ Portage
+ Venture Partners\;\n\nProduct Manager @ McMaster-Carr\, MBA Student @ U. C
+ hicago\; Board Member @ Open Books\; Economics Wonk\; Drummer\; Husband\nL
+ ocation: Chicago\, Illinois\nFacebook: ericjohnolson\nWebsite: \nHometown:
+  Charlton\, Massachusetts
+item1.ORG:DFJ Portage Venture Partners\\eof
+item3.ORG:DFJ Portage Venture Partners
+item5.ORG:A.T. Kearney
+item7.ORG:McMaster-Carr
+item9.ORG:'McMaster-Carr'
+TEL;TYPE=CELL:1 (508) 335-9221
+item2.TITLE:Associate
+item4.TITLE:Associate
+item6.TITLE:Associate
+item8.TITLE:Project Manager
+item10.TITLE:'Project Manager'
+item11.URL:http\\://www.google.com/profiles/101973757597638527039
+item1.X-ABLABEL:Other
+item2.X-ABLABEL:Other
+item3.X-ABLABEL:Other
+item4.X-ABLABEL:Other
+item5.X-ABLABEL:Other
+item6.X-ABLABEL:Other
+item7.X-ABLABEL:Work
+item8.X-ABLABEL:Work
+item9.X-ABLABEL:Work
+item10.X-ABLABEL:Work
+item11.X-ABLABEL:PROFILE
+END:VCARD

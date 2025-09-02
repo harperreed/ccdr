@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:39dbc0662e335140dfb7ff7dbc4ce8b6
+item1.EMAIL;TYPE=INTERNET:boris@thenextweb.com
+FN:Boris Veldhuijzen van Zanten
+N:van Zanten;Boris;Veldhuijzen;;
+item1.X-ABLABEL:
+END:VCARD

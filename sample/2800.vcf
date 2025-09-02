@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:79769a56caa4eb9f6bcce91eedc27f20
+item1.EMAIL;TYPE=INTERNET:eschreiner@pritzkergroup.com
+FN:Eric Schreiner
+N:Schreiner;Eric;;;
+item1.X-ABLABEL:
+END:VCARD

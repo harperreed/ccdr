@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:cd4edee4c620260fe6da1dc90e91d7cc
+item1.EMAIL;TYPE=INTERNET:christopher@neotenylabs.com
+EMAIL;TYPE=INTERNET,HOME:christopher.lee.adams@gmail.com
+FN:Christopher Adams
+N:Adams;Christopher;;;
+item1.X-ABLABEL:
+END:VCARD

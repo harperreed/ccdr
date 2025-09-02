@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c22c7a41f24705f2074c2e8261480037
+item1.EMAIL;TYPE=INTERNET:charlie.z@ziprecruiter.com
+FN:Charlie @ ZipRecruiter
+N:ZipRecruiter;Charlie;@;;
+item1.X-ABLABEL:
+END:VCARD

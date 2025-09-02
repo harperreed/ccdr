@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:f5b088cebfd3267c49d288c849b2bfef
+item1.EMAIL;TYPE=INTERNET:phil.leggetter@pusher-4.mail.intercom.io
+FN:Phil from Pusher
+N:Pusher;Phil;from;;
+item1.X-ABLABEL:
+END:VCARD

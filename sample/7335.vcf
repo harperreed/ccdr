@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:49b6358d2071f4b884d4112bb55a7ef7
+item1.EMAIL;TYPE=INTERNET:steller@launchpad.la
+FN:Sam Teller
+N:Teller;Sam;;;
+item1.X-ABLABEL:
+END:VCARD

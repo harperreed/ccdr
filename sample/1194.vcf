@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:8b8bd25710a2cde1f0a22630e0a9e25f
+item1.EMAIL;TYPE=INTERNET:benharri@tilde.club
+FN:Ben Harris
+N:Harris;Ben;;;
+item1.X-ABLABEL:
+END:VCARD

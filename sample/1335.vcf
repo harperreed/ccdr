@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:1908da9c8dcf55bf3f6935404e32efd3
+item1.EMAIL;TYPE=INTERNET:bob.ziuchkovski@gmail.com
+FN:Bob Ziuchkovski
+N:Ziuchkovski;Bob;;;
+item1.X-ABLABEL:
+END:VCARD

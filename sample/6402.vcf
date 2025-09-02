@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:a5f6e9c840da442d9fbf26f75c02eea3
+item1.EMAIL;TYPE=INTERNET:tender2+dbac8bdba8329a07f151fed5596037bf3a827871b
+ @tenderapp.com
+FN:Petros Amiridis
+N:Amiridis;Petros;;;
+item1.X-ABLABEL:
+END:VCARD

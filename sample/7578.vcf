@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:69e7d26b982dcf5832a06b42440cc13c
+item1.EMAIL;TYPE=INTERNET:Shawn.Clinger@citrix.com
+FN:Shawn Clinger
+N:Clinger;Shawn;;;
+item1.X-ABLABEL:
+END:VCARD

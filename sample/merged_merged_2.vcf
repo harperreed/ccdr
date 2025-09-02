@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:c5ba139b-36d8-4b1d-b01b-d715f6b18e1f
+item1.EMAIL;TYPE=INTERNET:adam@furmantation.com
+EMAIL:adam@furmantation.com
+FN:Adam Furman
+N:Furman;Adam;;;
+END:VCARD
