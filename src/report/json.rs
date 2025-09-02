@@ -74,8 +74,15 @@ pub struct JsonAffectedItem {
 
 /// Render issues and statistics as a JSON report
 pub fn render_json(issues: &[DetectedIssue], stats: &Statistics) -> crate::Result<JsonReport> {
-    let timestamp = Utc::now();
+    render_json_with_timestamp(issues, stats, Utc::now())
+}
 
+/// Render issues and statistics as a JSON report with specified timestamp
+pub fn render_json_with_timestamp(
+    issues: &[DetectedIssue],
+    stats: &Statistics,
+    timestamp: DateTime<Utc>,
+) -> crate::Result<JsonReport> {
     // Count issues by severity
     let mut severity_counts = JsonSeverityCounts {
         critical: 0,
@@ -106,13 +113,13 @@ pub fn render_json(issues: &[DetectedIssue], stats: &Statistics) -> crate::Resul
     let json_issues: Vec<JsonIssue> = issues
         .iter()
         .map(|issue| JsonIssue {
-            severity: severity_to_string(&issue.severity),
+            severity: severity_to_string(&issue.severity).to_string(),
             description: issue.description.clone(),
             affected_items: issue
                 .affected_items
                 .iter()
                 .map(|item| JsonAffectedItem {
-                    file_path: item.file_path.display().to_string(),
+                    file_path: sanitize_file_path(&item.file_path.display().to_string()),
                     card_index: item.card_index,
                     contact_name: item.contact_name.clone(),
                     contact_email: item.contact_email.clone(),
@@ -143,11 +150,21 @@ pub fn write_jsonl<W: Write>(
     issues: &[DetectedIssue],
     stats: &Statistics,
 ) -> crate::Result<()> {
+    write_jsonl_with_timestamp(writer, issues, stats, Utc::now())
+}
+
+/// Write issues as JSON Lines with specified timestamp
+pub fn write_jsonl_with_timestamp<W: Write>(
+    writer: &mut W,
+    issues: &[DetectedIssue],
+    stats: &Statistics,
+    timestamp: DateTime<Utc>,
+) -> crate::Result<()> {
     // Write summary line first
     let summary_line = serde_json::json!({
         "type": "summary",
         "version": REPORT_SCHEMA_VERSION,
-        "timestamp": Utc::now(),
+        "timestamp": timestamp,
         "total_files": stats.total_files,
         "total_contacts": stats.total_contacts,
         "processing_time_secs": stats.processing_time.as_secs_f64(),
@@ -164,7 +181,7 @@ pub fn write_jsonl<W: Write>(
             "description": issue.description,
             "affected_items": issue.affected_items.iter().map(|item| {
                 serde_json::json!({
-                    "file_path": item.file_path.display().to_string(),
+                    "file_path": sanitize_file_path(&item.file_path.display().to_string()),
                     "card_index": item.card_index,
                     "contact_name": item.contact_name,
                     "contact_email": item.contact_email
@@ -178,14 +195,30 @@ pub fn write_jsonl<W: Write>(
     Ok(())
 }
 
-/// Convert IssueSeverity to string representation
-fn severity_to_string(severity: &IssueSeverity) -> String {
+/// Convert IssueSeverity to string representation (using static strings for performance)
+fn severity_to_string(severity: &IssueSeverity) -> &'static str {
     match severity {
-        IssueSeverity::Critical => "critical".to_string(),
-        IssueSeverity::High => "high".to_string(),
-        IssueSeverity::Medium => "medium".to_string(),
-        IssueSeverity::Low => "low".to_string(),
-        IssueSeverity::Info => "info".to_string(),
+        IssueSeverity::Critical => "critical",
+        IssueSeverity::High => "high",
+        IssueSeverity::Medium => "medium",
+        IssueSeverity::Low => "low",
+        IssueSeverity::Info => "info",
+    }
+}
+
+/// Sanitize file path for privacy protection
+fn sanitize_file_path(file_path: &str) -> String {
+    // Extract only the filename for privacy, unless it's a relative path
+    if file_path.starts_with('/') || file_path.contains('\\') {
+        // Absolute path - extract filename only
+        std::path::Path::new(file_path)
+            .file_name()
+            .and_then(|name| name.to_str())
+            .unwrap_or(file_path)
+            .to_string()
+    } else {
+        // Relative path - keep as-is
+        file_path.to_string()
     }
 }
 

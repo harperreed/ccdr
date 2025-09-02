@@ -5,10 +5,12 @@ use std::time::Duration;
 
 pub mod csv;
 pub mod json;
+pub mod stats;
 pub mod text;
 
 pub use csv::{render_csv_string, write_csv};
 pub use json::{render_json, render_json_string, write_jsonl, JsonReport};
+pub use stats::RunStats;
 pub use text::render_text;
 
 #[cfg(test)]

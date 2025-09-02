@@ -47,7 +47,7 @@ pub fn write_csv<W: Write>(
         if issue.affected_items.is_empty() {
             // Issue with no affected items - write a single record with empty fields
             let record = CsvRecord {
-                severity: severity_str,
+                severity: severity_str.to_string(),
                 description: issue.description.clone(),
                 file: String::new(),
                 card_index: String::new(),
@@ -59,9 +59,9 @@ pub fn write_csv<W: Write>(
             // Write one record per affected item
             for item in &issue.affected_items {
                 let record = CsvRecord {
-                    severity: severity_str.clone(),
+                    severity: severity_str.to_string(),
                     description: issue.description.clone(),
-                    file: item.file_path.display().to_string(),
+                    file: sanitize_file_path(&item.file_path.display().to_string()),
                     card_index: item.card_index.map(|i| i.to_string()).unwrap_or_default(),
                     contact_name: item.contact_name.as_ref().cloned().unwrap_or_default(),
                     email: item.contact_email.as_ref().cloned().unwrap_or_default(),
@@ -102,13 +102,29 @@ fn write_csv_record<W: Write>(writer: &mut Writer<W>, record: &CsvRecord) -> cra
 }
 
 /// Convert IssueSeverity to lowercase string representation for CSV
-fn severity_to_string(severity: &IssueSeverity) -> String {
+fn severity_to_string(severity: &IssueSeverity) -> &'static str {
     match severity {
-        IssueSeverity::Critical => "critical".to_string(),
-        IssueSeverity::High => "high".to_string(),
-        IssueSeverity::Medium => "medium".to_string(),
-        IssueSeverity::Low => "low".to_string(),
-        IssueSeverity::Info => "info".to_string(),
+        IssueSeverity::Critical => "critical",
+        IssueSeverity::High => "high",
+        IssueSeverity::Medium => "medium",
+        IssueSeverity::Low => "low",
+        IssueSeverity::Info => "info",
+    }
+}
+
+/// Sanitize file path for privacy protection
+fn sanitize_file_path(file_path: &str) -> String {
+    // Extract only the filename for privacy, unless it's a relative path
+    if file_path.starts_with('/') || file_path.contains('\\') {
+        // Absolute path - extract filename only
+        std::path::Path::new(file_path)
+            .file_name()
+            .and_then(|name| name.to_str())
+            .unwrap_or(file_path)
+            .to_string()
+    } else {
+        // Relative path - keep as-is
+        file_path.to_string()
     }
 }
 
