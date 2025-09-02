@@ -11,21 +11,25 @@ pub fn render_text(
     stats: &Statistics,
     show_recommendations: bool,
 ) -> String {
-    let mut output = String::new();
+    // Pre-allocate capacity for better performance - estimate ~200 chars per issue + base
+    let estimated_capacity = 1000 + (issues.len() * 200);
+    let mut output = String::with_capacity(estimated_capacity);
 
     // Header
     output.push_str("=== Contact Corruption Detection Report ===\n\n");
 
-    // Summary statistics
-    render_summary(&mut output, issues, stats);
-
     if issues.is_empty() {
-        output.push_str("\n✓ No issues detected. All contacts appear to be valid!\n");
+        // Summary statistics for no issues case
+        render_summary_no_issues(&mut output, stats);
+        output.push_str("\n[✓] No issues detected. All contacts appear to be valid!\n");
         return output;
     }
 
-    // Group issues by severity for deterministic ordering
+    // Group issues by severity once for both summary and sections
     let grouped_issues = group_issues_by_severity(issues);
+
+    // Summary statistics with grouped issues
+    render_summary_with_issues(&mut output, &grouped_issues, stats);
 
     // Render issues by severity (Critical -> High -> Medium -> Low -> Info)
     let severity_order = [
@@ -38,7 +42,7 @@ pub fn render_text(
 
     for severity in &severity_order {
         if let Some(severity_issues) = grouped_issues.get(severity) {
-            render_severity_section(&mut output, severity.clone(), severity_issues);
+            render_severity_section(&mut output, severity, severity_issues);
         }
     }
 
@@ -50,24 +54,52 @@ pub fn render_text(
     output
 }
 
-/// Render summary statistics
-fn render_summary(output: &mut String, issues: &[DetectedIssue], stats: &Statistics) {
+/// Render summary statistics when no issues are found
+fn render_summary_no_issues(output: &mut String, stats: &Statistics) {
     output.push_str("Summary:\n");
     output.push_str(&format!("  Files processed: {}\n", stats.total_files));
     output.push_str(&format!("  Contacts processed: {}\n", stats.total_contacts));
     output.push_str(&format!(
         "  Processing time: {:.2}s\n",
-        stats.processing_time.as_secs_f64()
+        stats.processing_time.as_secs_f64().max(0.0) // Ensure non-negative
     ));
-    output.push_str(&format!("  Issues found: {}\n", issues.len()));
+    output.push_str("  Issues found: 0\n");
+    output.push_str("    Critical: 0, High: 0, Medium: 0, Low: 0, Info: 0\n");
+}
 
-    // Issue counts by severity
-    let grouped = group_issues_by_severity(issues);
-    let critical_count = grouped.get(&IssueSeverity::Critical).map_or(0, |v| v.len());
-    let high_count = grouped.get(&IssueSeverity::High).map_or(0, |v| v.len());
-    let medium_count = grouped.get(&IssueSeverity::Medium).map_or(0, |v| v.len());
-    let low_count = grouped.get(&IssueSeverity::Low).map_or(0, |v| v.len());
-    let info_count = grouped.get(&IssueSeverity::Info).map_or(0, |v| v.len());
+/// Render summary statistics with pre-grouped issues
+fn render_summary_with_issues(
+    output: &mut String,
+    grouped_issues: &BTreeMap<IssueSeverity, Vec<&DetectedIssue>>,
+    stats: &Statistics,
+) {
+    output.push_str("Summary:\n");
+    output.push_str(&format!("  Files processed: {}\n", stats.total_files));
+    output.push_str(&format!("  Contacts processed: {}\n", stats.total_contacts));
+    output.push_str(&format!(
+        "  Processing time: {:.2}s\n",
+        stats.processing_time.as_secs_f64().max(0.0) // Ensure non-negative
+    ));
+
+    let total_issues: usize = grouped_issues.values().map(|v| v.len()).sum();
+    output.push_str(&format!("  Issues found: {}\n", total_issues));
+
+    // Issue counts by severity using pre-grouped data
+    let critical_count = grouped_issues
+        .get(&IssueSeverity::Critical)
+        .map_or(0, |v| v.len());
+    let high_count = grouped_issues
+        .get(&IssueSeverity::High)
+        .map_or(0, |v| v.len());
+    let medium_count = grouped_issues
+        .get(&IssueSeverity::Medium)
+        .map_or(0, |v| v.len());
+    let low_count = grouped_issues
+        .get(&IssueSeverity::Low)
+        .map_or(0, |v| v.len());
+    let info_count = grouped_issues
+        .get(&IssueSeverity::Info)
+        .map_or(0, |v| v.len());
 
     output.push_str(&format!(
         "    Critical: {}, High: {}, Medium: {}, Low: {}, Info: {}\n",
@@ -99,7 +131,7 @@ fn group_issues_by_severity(
 /// Render a section for a specific severity level
 fn render_severity_section(
     output: &mut String,
-    severity: IssueSeverity,
+    severity: &IssueSeverity,
     issues: &[&DetectedIssue],
 ) {
     if issues.is_empty() {
@@ -107,12 +139,13 @@ fn render_severity_section(
     }
 
     output.push('\n');
+    // Use ASCII-compatible indicators instead of Unicode emojis
     let severity_icon = match severity {
-        IssueSeverity::Critical => "🔴",
-        IssueSeverity::High => "🟠",
-        IssueSeverity::Medium => "🟡",
-        IssueSeverity::Low => "🔵",
-        IssueSeverity::Info => "ℹ️",
+        IssueSeverity::Critical => "[!]",
+        IssueSeverity::High => "[H]",
+        IssueSeverity::Medium => "[M]",
+        IssueSeverity::Low => "[L]",
+        IssueSeverity::Info => "[i]",
     };
 
     let severity_name = match severity {
@@ -123,13 +156,15 @@ fn render_severity_section(
         IssueSeverity::Info => "INFO",
     };
 
-    output.push_str(&format!(
-        "{} {} Issues ({}):\n",
+    let header = format!(
+        "{} {} Issues ({})",
         severity_icon,
         severity_name,
         issues.len()
-    ));
-    output.push_str(&format!("{}\n", "=".repeat(50)));
+    );
+    output.push_str(&format!("{}:\n", header));
+    // Dynamic separator length based on header
+    output.push_str(&format!("{}\n", "=".repeat(header.len() + 1)));
 
     for (index, issue) in issues.iter().enumerate() {
         output.push_str(&format!("{}. {}\n", index + 1, issue.description));
@@ -149,11 +184,20 @@ fn render_severity_section(
 fn render_affected_item(output: &mut String, item: &AffectedItem) {
     output.push_str("     - ");
 
-    // File path
+    // File path - safer handling for edge cases
     if let Some(file_name) = item.file_path.file_name() {
-        output.push_str(&format!("File: {}", file_name.to_string_lossy()));
+        let file_name_str = file_name.to_string_lossy();
+        // Handle empty file names
+        if file_name_str.is_empty() {
+            output.push_str(&format!("File: {}", item.file_path.display()));
+        } else {
+            output.push_str(&format!("File: {}", file_name_str));
+        }
     } else {
-        output.push_str(&format!("File: {}", item.file_path.display()));
+        // Fallback to filename only from full path for privacy
+        let display_path = item.file_path.display().to_string();
+        let file_part = display_path.split('/').next_back().unwrap_or(&display_path);
+        output.push_str(&format!("File: {}", file_part));
     }
 
     // Card index
@@ -184,28 +228,37 @@ fn render_recommendations(
     let has_critical = grouped_issues.contains_key(&IssueSeverity::Critical);
     let has_high = grouped_issues.contains_key(&IssueSeverity::High);
     let has_medium = grouped_issues.contains_key(&IssueSeverity::Medium);
+    let has_low = grouped_issues.contains_key(&IssueSeverity::Low);
+    let has_info = grouped_issues.contains_key(&IssueSeverity::Info);
 
     if has_critical {
-        output.push_str("• CRITICAL issues require immediate attention to prevent data loss\n");
+        output.push_str("* CRITICAL issues require immediate attention to prevent data loss\n");
     }
 
     if has_high {
         output
-            .push_str("• HIGH severity issues indicate data corruption that should be resolved\n");
+            .push_str("* HIGH severity issues indicate data corruption that should be resolved\n");
     }
 
     if has_medium {
-        output.push_str("• MEDIUM issues suggest quality problems that may affect usability\n");
+        output.push_str("* MEDIUM issues suggest quality problems that may affect usability\n");
+    }
+
+    if has_low {
+        output.push_str("* LOW severity issues are suggestions for improvement\n");
+    }
+
+    if has_info {
+        output.push_str("* INFO level issues are informational notices\n");
     }
 
     if has_critical || has_high {
-        output.push_str("• Consider running with the --repair flag to fix automatically\n");
-        output.push_str("• Always backup your data before attempting repairs\n");
+        output.push_str("* Consider running with the --repair flag to fix automatically\n");
+        output.push_str("* Always backup your data before attempting repairs\n");
     }
 
-    if grouped_issues.is_empty() {
-        output.push_str("• No issues detected - your contact data appears healthy!\n");
-    }
+    // Note: Removed the impossible condition check for empty grouped_issues
+    // since this function is only called when issues exist
 }
 
 #[cfg(test)]
@@ -242,7 +295,7 @@ mod tests {
         assert!(result.contains("Files processed: 5"));
         assert!(result.contains("Contacts processed: 100"));
         assert!(result.contains("Issues found: 0"));
-        assert!(result.contains("✓ No issues detected"));
+        assert!(result.contains("[✓] No issues detected"));
     }
 
     #[test]
@@ -257,11 +310,11 @@ mod tests {
         let stats = create_test_stats();
         let result = render_text(&issues, &stats, false);
 
-        assert!(result.contains("🔴 CRITICAL Issues (1)"));
-        assert!(result.contains("🟠 HIGH Issues (1)"));
-        assert!(result.contains("🟡 MEDIUM Issues (1)"));
-        assert!(result.contains("🔵 LOW Issues (1)"));
-        assert!(result.contains("ℹ️ INFO Issues (1)"));
+        assert!(result.contains("[!] CRITICAL Issues (1)"));
+        assert!(result.contains("[H] HIGH Issues (1)"));
+        assert!(result.contains("[M] MEDIUM Issues (1)"));
+        assert!(result.contains("[L] LOW Issues (1)"));
+        assert!(result.contains("[i] INFO Issues (1)"));
         assert!(result.contains("Critical: 1, High: 1, Medium: 1, Low: 1, Info: 1"));
     }
 
