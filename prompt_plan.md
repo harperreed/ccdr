@@ -733,7 +733,7 @@ Acceptance: snapshots stable.
 
 ---
 
-### Prompt 22 — Report: JSON / CSV / JSONL
+### Prompt 22 — Report: JSON / CSV / JSONL ✅ COMPLETED
 
 ```text
 Add `json.rs` and `csv.rs`:
