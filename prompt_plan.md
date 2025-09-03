@@ -793,7 +793,7 @@ Acceptance: `cargo test` passes.
 
 ---
 
-### Prompt 25 — Progress & stats flags
+### Prompt 25 — Progress & stats flags ✅ COMPLETED
 
 ```text
 Add progress bars (indicatif) when stdout is a TTY and `--quiet` is false. Add `--stats` to print summary line to stderr after completion (e.g., "files: N, contacts: M, time: Xms").

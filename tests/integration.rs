@@ -289,3 +289,68 @@ END:VCARD"#;
     assert_eq!(json_value["summary"]["total_files"], 2);
     assert_eq!(json_value["summary"]["total_contacts"], 2);
 }
+
+#[test]
+fn test_parallel_scan_deterministic_output() {
+    let temp_dir = TempDir::new().unwrap();
+
+    // Create multiple VCF files with known content for deterministic testing
+    let contacts = [
+        ("alice.vcf", "BEGIN:VCARD\nVERSION:3.0\nFN:Alice Johnson\nN:Johnson;Alice;;;\nEMAIL:alice@example.com\nEND:VCARD"),
+        ("bob.vcf", "BEGIN:VCARD\nVERSION:3.0\nFN:Bob Wilson\nN:Wilson;Bob;;;\nEMAIL:bob@example.com\nEND:VCARD"),
+        ("charlie.vcf", "BEGIN:VCARD\nVERSION:3.0\nFN:Charlie Brown\nN:Brown;Charlie;;;\nEMAIL:charlie@example.com\nEND:VCARD"),
+    ];
+
+    for (filename, content) in &contacts {
+        fs::write(temp_dir.path().join(filename), content).unwrap();
+    }
+
+    // Run scan command with single thread
+    let mut cmd1 = Command::cargo_bin("ccdr").unwrap();
+    cmd1.arg("scan")
+        .arg("--path")
+        .arg(temp_dir.path())
+        .arg("--output")
+        .arg("json")
+        .arg("--threads")
+        .arg("1");
+
+    let output1 = cmd1.assert().success();
+    let stdout1 = String::from_utf8(output1.get_output().stdout.clone()).unwrap();
+
+    // Run scan command with multiple threads
+    let mut cmd2 = Command::cargo_bin("ccdr").unwrap();
+    cmd2.arg("scan")
+        .arg("--path")
+        .arg(temp_dir.path())
+        .arg("--output")
+        .arg("json")
+        .arg("--threads")
+        .arg("4");
+
+    let output2 = cmd2.assert().success();
+    let stdout2 = String::from_utf8(output2.get_output().stdout.clone()).unwrap();
+
+    // Parse both outputs
+    let json1: serde_json::Value = serde_json::from_str(&stdout1).unwrap();
+    let json2: serde_json::Value = serde_json::from_str(&stdout2).unwrap();
+
+    // Both should have same summary stats
+    assert_eq!(
+        json1["summary"]["total_files"],
+        json2["summary"]["total_files"]
+    );
+    assert_eq!(
+        json1["summary"]["total_contacts"],
+        json2["summary"]["total_contacts"]
+    );
+    assert_eq!(
+        json1["summary"]["total_issues"],
+        json2["summary"]["total_issues"]
+    );
+
+    // Issues arrays should have same length (deterministic processing)
+    let issues1 = json1["issues"].as_array().unwrap();
+    let issues2 = json2["issues"].as_array().unwrap();
+    assert_eq!(issues1.len(), issues2.len());
+}

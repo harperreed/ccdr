@@ -20,6 +20,7 @@ use crate::parser::vcard::ParserConfig;
 use crate::report::{render_csv_string, render_json_string, render_text, write_jsonl, RunStats};
 use crate::scanner::{discover_files, parse_file_to_contacts, ScanOptions};
 use crate::utils::progress::ProgressReporter;
+use rayon::prelude::*;
 
 /// Contact Corruption Detector - Analyze VCF files for data quality issues
 #[derive(Parser)]
@@ -176,7 +177,7 @@ pub async fn run(cli: Cli) -> Result<i32> {
             output,
             out_file,
             config,
-            threads: _threads, // TODO: Use for parallel processing in later prompts
+            threads,
             one_per_file,
             fail_on_high,
             json_lines,
@@ -191,6 +192,7 @@ pub async fn run(cli: Cli) -> Result<i32> {
                 output,
                 out_file,
                 config,
+                threads,
                 one_per_file,
                 fail_on_high,
                 json_lines,
@@ -224,6 +226,7 @@ async fn run_scan_command(
     output: OutputFormat,
     out_file: Option<PathBuf>,
     config_path: Option<PathBuf>,
+    threads: Option<usize>,
     one_per_file: bool,
     fail_on_high: bool,
     json_lines: bool,
@@ -309,20 +312,56 @@ async fn run_scan_command(
     // Create progress bar for file processing
     let progress_bar = progress_reporter.create_scan_progress(files.len());
 
-    // Build contact index
+    // Configure thread pool if requested
+    if let Some(thread_count) = threads {
+        if thread_count == 0 {
+            // Auto-detect based on CPU cores
+            rayon::ThreadPoolBuilder::new()
+                .build_global()
+                .map_err(|e| {
+                    crate::CcdrError::Detection(format!("Failed to configure thread pool: {}", e))
+                })?;
+        } else {
+            rayon::ThreadPoolBuilder::new()
+                .num_threads(thread_count)
+                .build_global()
+                .map_err(|e| {
+                    crate::CcdrError::Detection(format!("Failed to configure thread pool: {}", e))
+                })?;
+        }
+    }
+
+    // Process files in parallel and collect results
+    tracing::info!("Processing files with parallel scanning");
+    let file_results: Vec<(PathBuf, std::result::Result<Vec<_>, crate::CcdrError>)> = files
+        .par_iter()
+        .map(|file_path| {
+            tracing::debug!("Processing file: {:?}", file_path);
+            let result = parse_file_to_contacts(file_path, &parser_config);
+            (file_path.clone(), result)
+        })
+        .collect();
+
+    // Build contact index with deterministic ordering
     let mut contact_index = ContactIndex::new();
 
-    for file_path in &files {
-        run_stats.add_file();
+    // Sort file results by path for deterministic output
+    let mut sorted_results = file_results;
+    sorted_results.sort_by(|a, b| a.0.cmp(&b.0));
 
-        tracing::debug!("Processing file: {:?}", file_path);
-        let contacts = parse_file_to_contacts(file_path, &parser_config)?;
+    for (_file_path, parse_result) in sorted_results {
+        let contacts = parse_result?;
         let contact_count = contacts.len();
 
-        for contact in contacts {
+        // Sort contacts within each file by card index for deterministic ordering
+        let mut sorted_contacts = contacts;
+        sorted_contacts.sort_by_key(|contact| contact.source.card_index);
+
+        for contact in sorted_contacts {
             contact_index.add(contact);
         }
 
+        run_stats.add_file();
         run_stats.add_contacts(contact_count);
 
         // Update progress bar
